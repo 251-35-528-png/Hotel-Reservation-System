@@ -49,9 +49,26 @@ Hotel-Reservation-System:
 - rooms.txt " Room data (auto-generated) "
 - bookings.txt " Booking data (auto-generated) "
 
+##  Testing
+
+Comprehensive test cases have been documented and executed.  
+See [test_cases.txt](test_cases.txt) for detailed test results.
+
+### Test Coverage:
+-  Authentication (Guest & Admin)
+-  Room Management (CRUD operations)
+-  Booking Workflow (Search → Book → Cancel)
+-  Billing & Invoicing
+-  Admin Reporting
+-  Data Persistence
+-  Error Handling
+
+All 16 functional requirements have been successfully tested and verified.
+
 
 ##  Compilation & Execution
 
 ### Using GCC:
 ```bash
 gcc main.c auth.c guest.c admin.c utils.c file_ops.c -o hotel_system
+
