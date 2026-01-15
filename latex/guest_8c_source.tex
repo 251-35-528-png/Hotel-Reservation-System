@@ -1,0 +1,131 @@
+\doxysection{guest.\+c}
+\hypertarget{guest_8c_source}{}\label{guest_8c_source}\mbox{\hyperlink{guest_8c}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{hotel_8h}{hotel.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00003}\mbox{\hyperlink{guest_8c_a4c89caa5ce508a653e32c02f75ffdf5e}{00003}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{guest_8c_a4c89caa5ce508a653e32c02f75ffdf5e}{guestMenu}}(\textcolor{keywordtype}{char}\ *guest\_id)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00004}00004\ \ \ \ \ \textcolor{keywordtype}{int}\ choice;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00005}00005\ \ \ \ \ \textcolor{keywordflow}{do}\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00006}00006\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{hotel_8h_a9d7e8af417b6d543da691e9c0e2f6f9f}{clearScreen}}();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00007}00007\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{hotel_8h_a548181cf61adb053d53cb228c30b6bee}{printHeader}}(\textcolor{stringliteral}{"{}GUEST\ DASHBOARD"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00008}00008\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}Welcome,\ \%s\(\backslash\)n\(\backslash\)n"{}},\ guest\_id);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00009}00009\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}1.\ Search\ Available\ Rooms\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00010}00010\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}2.\ Make\ Reservation\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00011}00011\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}3.\ View\ My\ Bookings\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00012}00012\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}4.\ Cancel\ Booking\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00013}00013\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}5.\ Check\ Out\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00014}00014\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}6.\ Logout\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00015}00015\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ your\ choice:\ "{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00016}00016\ \ \ \ \ \ \ \ \ scanf(\textcolor{stringliteral}{"{}\%d"{}},\ \&choice);\ getchar();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00017}00017\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00018}00018\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{switch}(choice)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00019}00019\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:\ \mbox{\hyperlink{guest_8c_a8057dd4a3e4c3f55227f2328c7610e86}{searchAvailableRooms}}();\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00020}00020\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:\ \mbox{\hyperlink{guest_8c_ad2a4829f15ddc08f6260757632f00f15}{makeReservation}}(guest\_id);\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00021}00021\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:\ \mbox{\hyperlink{guest_8c_a74bd4941f9c7d6fe9d576dab7d2a27c1}{viewMyBookings}}(guest\_id);\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00022}00022\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:\ \mbox{\hyperlink{guest_8c_a8e32d00f91fbff5ee3b88556ef5524bf}{cancelBooking}}(guest\_id);\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00023}00023\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:\ \mbox{\hyperlink{guest_8c_aee28baa7832be1d80850dd90b667fd70}{checkOut}}(guest\_id);\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00024}00024\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 6:\ \mbox{\hyperlink{auth_8c_a1af55df87e37292a150f183f1307ac43}{logout}}();\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00025}00025\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ printf(\textcolor{stringliteral}{"{}Invalid\ choice!\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00026}00026\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00027}00027\ \ \ \ \ \}\ \textcolor{keywordflow}{while}(1);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00028}00028\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00029}00029\ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00030}\mbox{\hyperlink{guest_8c_a8057dd4a3e4c3f55227f2328c7610e86}{00030}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{guest_8c_a8057dd4a3e4c3f55227f2328c7610e86}{searchAvailableRooms}}()\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00031}00031\ \ \ \ \ \textcolor{keywordtype}{char}\ date[11];\ \textcolor{keywordtype}{int}\ found\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00032}00032\ \ \ \ \ \mbox{\hyperlink{hotel_8h_a9d7e8af417b6d543da691e9c0e2f6f9f}{clearScreen}}();\ \mbox{\hyperlink{hotel_8h_a548181cf61adb053d53cb228c30b6bee}{printHeader}}(\textcolor{stringliteral}{"{}SEARCH\ AVAILABLE\ ROOMS"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00033}00033\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00034}00034\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ date\ (DD-\/MM-\/YYYY):\ "{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00035}00035\ \ \ \ \ fgets(date,\ 11,\ stdin);\ date[strcspn(date,\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00036}00036\ \ \ \ \ \textcolor{keywordflow}{if}(!\mbox{\hyperlink{hotel_8h_a4c3da1ea0cc2788590b40b1f6efdb231}{validateDate}}(date))\ \{\ printf(\textcolor{stringliteral}{"{}Invalid\ date!\(\backslash\)n"{}});\ getchar();\ \textcolor{keywordflow}{return};\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00037}00037\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00038}00038\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)n\%-\/10s\ \%-\/15s\ \%-\/15s\(\backslash\)n"{}},\ \textcolor{stringliteral}{"{}Room\ ID"{}},\ \textcolor{stringliteral}{"{}Type"{}},\ \textcolor{stringliteral}{"{}Price/Night"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00039}00039\ \ \ \ \ printf(\textcolor{stringliteral}{"{}-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00040}00040\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ \mbox{\hyperlink{hotel_8h_aaed687bcd6ad217d776d1700ecbedd38}{room\_count}};\ i++)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00041}00041\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].is\_available)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}\%-\/10d\ \%-\/15s\ \$\%-\/14.2f\(\backslash\)n"{}},\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].room\_id,\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].type,\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].price);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ found\ =\ 1;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00044}00044\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00045}00045\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00046}00046\ \ \ \ \ \textcolor{keywordflow}{if}(!found)\ printf(\textcolor{stringliteral}{"{}No\ available\ rooms.\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00047}00047\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)nPress\ Enter\ to\ continue..."{}});\ getchar();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00048}00048\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00049}00049\ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00050}\mbox{\hyperlink{guest_8c_ad2a4829f15ddc08f6260757632f00f15}{00050}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{guest_8c_ad2a4829f15ddc08f6260757632f00f15}{makeReservation}}(\textcolor{keywordtype}{char}\ *guest\_id)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00051}00051\ \ \ \ \ \textcolor{keywordtype}{char}\ check\_in[11],\ check\_out[11];}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00052}00052\ \ \ \ \ \textcolor{keywordtype}{int}\ room\_id,\ room\_index\ =\ -\/1;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00053}00053\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00054}00054\ \ \ \ \ \mbox{\hyperlink{hotel_8h_a9d7e8af417b6d543da691e9c0e2f6f9f}{clearScreen}}();\ \mbox{\hyperlink{hotel_8h_a548181cf61adb053d53cb228c30b6bee}{printHeader}}(\textcolor{stringliteral}{"{}MAKE\ RESERVATION"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00055}00055\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Available\ Rooms:\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00056}00056\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ \mbox{\hyperlink{hotel_8h_aaed687bcd6ad217d776d1700ecbedd38}{room\_count}};\ i++)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00057}00057\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].is\_available)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00058}00058\ \ \ \ \ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}Room\ \%d\ -\/\ \%s\ -\/\ \$\%.2f\ per\ night\(\backslash\)n"{}},\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].room\_id,\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].type,\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].price);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00059}00059\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00060}00060\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00061}00061\ \ \ \ \ printf(\textcolor{stringliteral}{"{}-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00062}00062\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00063}00063\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)nEnter\ Room\ ID\ to\ book:\ "{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00064}00064\ \ \ \ \ scanf(\textcolor{stringliteral}{"{}\%d"{}},\ \&room\_id);\ getchar();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00065}00065\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ \mbox{\hyperlink{hotel_8h_aaed687bcd6ad217d776d1700ecbedd38}{room\_count}};\ i++)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00066}00066\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].room\_id\ ==\ room\_id\ \&\&\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[i].is\_available)\ \{\ room\_index\ =\ i;\ \textcolor{keywordflow}{break};\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00067}00067\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00068}00068\ \ \ \ \ \textcolor{keywordflow}{if}(room\_index\ ==\ -\/1)\ \{\ printf(\textcolor{stringliteral}{"{}Room\ not\ available!\(\backslash\)n"{}});\ getchar();\ \textcolor{keywordflow}{return};\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00069}00069\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00070}00070\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ check-\/in\ date\ (DD-\/MM-\/YYYY):\ "{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00071}00071\ \ \ \ \ fgets(check\_in,\ 11,\ stdin);\ check\_in[strcspn(check\_in,\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00072}00072\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ check-\/out\ date\ (DD-\/MM-\/YYYY):\ "{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00073}00073\ \ \ \ \ fgets(check\_out,\ 11,\ stdin);\ check\_out[strcspn(check\_out,\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00074}00074\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00075}00075\ \ \ \ \ \textcolor{keywordflow}{if}(!\mbox{\hyperlink{hotel_8h_a4c3da1ea0cc2788590b40b1f6efdb231}{validateDate}}(check\_in)\ ||\ !\mbox{\hyperlink{hotel_8h_a4c3da1ea0cc2788590b40b1f6efdb231}{validateDate}}(check\_out))\ \{\ printf(\textcolor{stringliteral}{"{}Invalid\ date!\(\backslash\)n"{}});\ getchar();\ \textcolor{keywordflow}{return};\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00076}00076\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00077}00077\ \ \ \ \ \textcolor{keywordtype}{int}\ nights\ =\ \mbox{\hyperlink{hotel_8h_a86b6517af2c5d04b9c857e9e5541ac45}{countNights}}(check\_in,\ check\_out);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00078}00078\ \ \ \ \ \mbox{\hyperlink{struct_booking}{Booking}}\ new\_booking;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00079}00079\ \ \ \ \ strcpy(new\_booking.\mbox{\hyperlink{struct_booking_a8dfbdb0c2d726bb635cc205566738810}{booking\_id}},\ \mbox{\hyperlink{hotel_8h_a0776fd3d0c61528de483a3b291b3e522}{generateID}}(\textcolor{charliteral}{'B'}));}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00080}00080\ \ \ \ \ strcpy(new\_booking.\mbox{\hyperlink{struct_booking_a4eb6a84c2ed377338f1b4a9bfd262f5f}{guest\_id}},\ guest\_id);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00081}00081\ \ \ \ \ new\_booking.\mbox{\hyperlink{struct_booking_a6658575518c498404086cd29a9ed00c3}{room\_id}}\ =\ room\_id;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00082}00082\ \ \ \ \ strcpy(new\_booking.\mbox{\hyperlink{struct_booking_a1eee0ab8063f96e7ed976a5ac58266bd}{check\_in}},\ check\_in);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00083}00083\ \ \ \ \ strcpy(new\_booking.\mbox{\hyperlink{struct_booking_a494ff4d8795f3e16df000f97fd4e60de}{check\_out}},\ check\_out);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00084}00084\ \ \ \ \ new\_booking.\mbox{\hyperlink{struct_booking_a5a0f18cd891948a994da75a154a1169a}{nights}}\ =\ nights;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00085}00085\ \ \ \ \ new\_booking.\mbox{\hyperlink{struct_booking_ad7863c69d3bdb547477bc53ee604e38b}{room\_charge}}\ =\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[room\_index].price\ *\ nights;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00086}00086\ \ \ \ \ new\_booking.\mbox{\hyperlink{struct_booking_ac8163a93d835742744b9ddbb5fd11f87}{tax}}\ =\ new\_booking.\mbox{\hyperlink{struct_booking_ad7863c69d3bdb547477bc53ee604e38b}{room\_charge}}\ *\ \mbox{\hyperlink{hotel_8h_a9f919f968745335e59b2703ff10d47ac}{TAX\_RATE}};}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00087}00087\ \ \ \ \ new\_booking.\mbox{\hyperlink{struct_booking_a08242bb3bc2be9aa064f8a180122fc1d}{total\_amount}}\ =\ new\_booking.\mbox{\hyperlink{struct_booking_ad7863c69d3bdb547477bc53ee604e38b}{room\_charge}}\ +\ new\_booking.\mbox{\hyperlink{struct_booking_ac8163a93d835742744b9ddbb5fd11f87}{tax}};}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00088}00088\ \ \ \ \ new\_booking.\mbox{\hyperlink{struct_booking_a5005c4ade1121b93a1beb88cdff2841b}{is\_cancelled}}\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00089}00089\ \ \ \ \ strcpy(new\_booking.\mbox{\hyperlink{struct_booking_afefb1775ecbe30c96956752a3ba6f274}{status}},\ \textcolor{stringliteral}{"{}Confirmed"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00090}00090\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00091}00091\ \ \ \ \ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[room\_index].is\_available\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00092}00092\ \ \ \ \ strcpy(\mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[room\_index].booked\_by,\ guest\_id);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00093}00093\ \ \ \ \ strcpy(\mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[room\_index].check\_in,\ check\_in);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00094}00094\ \ \ \ \ strcpy(\mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[room\_index].check\_out,\ check\_out);}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00095}00095\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00096}00096\ \ \ \ \ \mbox{\hyperlink{hotel_8h_a5b28746d739329cadcc85eb6ba7bda0b}{bookings}}[\mbox{\hyperlink{hotel_8h_abe72a1abc231320825cbc0646ae09880}{booking\_count}}++]\ =\ new\_booking;}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00097}00097\ \ \ \ \ \mbox{\hyperlink{file__ops_8c_a1bcfe41effd5f56f20a0964c5cd7593f}{saveRooms}}();\ \mbox{\hyperlink{file__ops_8c_a7b0304ca6562f59fe090425fc3432e52}{saveBookings}}();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00098}00098\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00099}00099\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)n===\ Reservation\ Successful!\ ===\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00100}00100\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Booking\ ID:\ \%s\(\backslash\)n"{}},\ new\_booking.\mbox{\hyperlink{struct_booking_a8dfbdb0c2d726bb635cc205566738810}{booking\_id}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00101}00101\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Total\ amount:\ \$\%.2f\(\backslash\)n"{}},\ new\_booking.\mbox{\hyperlink{struct_booking_a08242bb3bc2be9aa064f8a180122fc1d}{total\_amount}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00102}00102\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)nPress\ Enter\ to\ continue..."{}});\ getchar();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00103}00103\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00104}00104\ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00105}00105\ \textcolor{comment}{//\ Add\ these\ to\ guest.c}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00106}00106\ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00107}\mbox{\hyperlink{guest_8c_a74bd4941f9c7d6fe9d576dab7d2a27c1}{00107}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{guest_8c_a74bd4941f9c7d6fe9d576dab7d2a27c1}{viewMyBookings}}(\textcolor{keywordtype}{char}\ *guest\_id)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00108}00108\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)n===\ MY\ BOOKINGS\ ===\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00109}00109\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Feature\ under\ development...\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00110}00110\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Press\ Enter\ to\ continue..."{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00111}00111\ \ \ \ \ getchar();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00112}00112\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00113}00113\ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00114}\mbox{\hyperlink{guest_8c_a8e32d00f91fbff5ee3b88556ef5524bf}{00114}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{guest_8c_a8e32d00f91fbff5ee3b88556ef5524bf}{cancelBooking}}(\textcolor{keywordtype}{char}\ *guest\_id)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00115}00115\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)n===\ CANCEL\ BOOKING\ ===\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00116}00116\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Feature\ under\ development...\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00117}00117\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Press\ Enter\ to\ continue..."{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00118}00118\ \ \ \ \ getchar();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00119}00119\ \}}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00120}00120\ }
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00121}\mbox{\hyperlink{guest_8c_aee28baa7832be1d80850dd90b667fd70}{00121}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{guest_8c_aee28baa7832be1d80850dd90b667fd70}{checkOut}}(\textcolor{keywordtype}{char}\ *guest\_id)\ \{}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00122}00122\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)n===\ CHECK\ OUT\ ===\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00123}00123\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Feature\ under\ development...\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00124}00124\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Press\ Enter\ to\ continue..."{}});}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00125}00125\ \ \ \ \ getchar();}
+\DoxyCodeLine{\Hypertarget{guest_8c_source_l00126}00126\ \}}
+
+\end{DoxyCode}

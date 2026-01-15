@@ -1,0 +1,109 @@
+\doxysection{utils.\+c File Reference}
+\hypertarget{utils_8c}{}\label{utils_8c}\index{utils.c@{utils.c}}
+{\ttfamily \#include "{}hotel.\+h"{}}\newline
+Include dependency graph for utils.\+c\+:
+% FIG 0
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{utils_8c_a9d7e8af417b6d543da691e9c0e2f6f9f}{clear\+Screen}} ()
+\item 
+void \mbox{\hyperlink{utils_8c_a548181cf61adb053d53cb228c30b6bee}{print\+Header}} (char \texorpdfstring{$\ast$}{*}title)
+\item 
+int \mbox{\hyperlink{utils_8c_a4c3da1ea0cc2788590b40b1f6efdb231}{validate\+Date}} (char \texorpdfstring{$\ast$}{*}date)
+\item 
+int \mbox{\hyperlink{utils_8c_a86b6517af2c5d04b9c857e9e5541ac45}{count\+Nights}} (char \texorpdfstring{$\ast$}{*}check\+\_\+in, char \texorpdfstring{$\ast$}{*}check\+\_\+out)
+\item 
+void \mbox{\hyperlink{utils_8c_afa0a6a3a4c4b614ebc56da0006e9e9ce}{generate\+Invoice}} (\mbox{\hyperlink{struct_booking}{Booking}} booking)
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{utils_8c_a0776fd3d0c61528de483a3b291b3e522}{generate\+ID}} (char type)
+\item 
+void \mbox{\hyperlink{utils_8c_a22d7c3e857afba4903a76181f91ea9fb}{clear\+Input\+Buffer}} ()
+\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{utils_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{utils_8c_a22d7c3e857afba4903a76181f91ea9fb}\index{utils.c@{utils.c}!clearInputBuffer@{clearInputBuffer}}
+\index{clearInputBuffer@{clearInputBuffer}!utils.c@{utils.c}}
+\doxysubsubsection{\texorpdfstring{clearInputBuffer()}{clearInputBuffer()}}
+{\footnotesize\ttfamily \label{utils_8c_a22d7c3e857afba4903a76181f91ea9fb} 
+void clear\+Input\+Buffer (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00047}{47}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+\Hypertarget{utils_8c_a9d7e8af417b6d543da691e9c0e2f6f9f}\index{utils.c@{utils.c}!clearScreen@{clearScreen}}
+\index{clearScreen@{clearScreen}!utils.c@{utils.c}}
+\doxysubsubsection{\texorpdfstring{clearScreen()}{clearScreen()}}
+{\footnotesize\ttfamily \label{utils_8c_a9d7e8af417b6d543da691e9c0e2f6f9f} 
+void clear\+Screen (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00003}{3}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 1
+\Hypertarget{utils_8c_a86b6517af2c5d04b9c857e9e5541ac45}\index{utils.c@{utils.c}!countNights@{countNights}}
+\index{countNights@{countNights}!utils.c@{utils.c}}
+\doxysubsubsection{\texorpdfstring{countNights()}{countNights()}}
+{\footnotesize\ttfamily \label{utils_8c_a86b6517af2c5d04b9c857e9e5541ac45} 
+int count\+Nights (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{check\+\_\+in}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{check\+\_\+out}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00027}{27}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 2
+\Hypertarget{utils_8c_a0776fd3d0c61528de483a3b291b3e522}\index{utils.c@{utils.c}!generateID@{generateID}}
+\index{generateID@{generateID}!utils.c@{utils.c}}
+\doxysubsubsection{\texorpdfstring{generateID()}{generateID()}}
+{\footnotesize\ttfamily \label{utils_8c_a0776fd3d0c61528de483a3b291b3e522} 
+char \texorpdfstring{$\ast$}{*} generate\+ID (\begin{DoxyParamCaption}\item[{char}]{type}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00041}{41}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 3
+\Hypertarget{utils_8c_afa0a6a3a4c4b614ebc56da0006e9e9ce}\index{utils.c@{utils.c}!generateInvoice@{generateInvoice}}
+\index{generateInvoice@{generateInvoice}!utils.c@{utils.c}}
+\doxysubsubsection{\texorpdfstring{generateInvoice()}{generateInvoice()}}
+{\footnotesize\ttfamily \label{utils_8c_afa0a6a3a4c4b614ebc56da0006e9e9ce} 
+void generate\+Invoice (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_booking}{Booking}}}]{booking}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00031}{31}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 4
+\Hypertarget{utils_8c_a548181cf61adb053d53cb228c30b6bee}\index{utils.c@{utils.c}!printHeader@{printHeader}}
+\index{printHeader@{printHeader}!utils.c@{utils.c}}
+\doxysubsubsection{\texorpdfstring{printHeader()}{printHeader()}}
+{\footnotesize\ttfamily \label{utils_8c_a548181cf61adb053d53cb228c30b6bee} 
+void print\+Header (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{title}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00011}{11}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 5
+\Hypertarget{utils_8c_a4c3da1ea0cc2788590b40b1f6efdb231}\index{utils.c@{utils.c}!validateDate@{validateDate}}
+\index{validateDate@{validateDate}!utils.c@{utils.c}}
+\doxysubsubsection{\texorpdfstring{validateDate()}{validateDate()}}
+{\footnotesize\ttfamily \label{utils_8c_a4c3da1ea0cc2788590b40b1f6efdb231} 
+int validate\+Date (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{date}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00017}{17}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 6

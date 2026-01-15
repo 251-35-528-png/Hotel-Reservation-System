@@ -1,0 +1,668 @@
+\doxysection{hotel.\+h File Reference}
+\hypertarget{hotel_8h}{}\label{hotel_8h}\index{hotel.h@{hotel.h}}
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$string.\+h$>$}\newline
+{\ttfamily \#include $<$time.\+h$>$}\newline
+{\ttfamily \#include $<$ctype.\+h$>$}\newline
+Include dependency graph for hotel.\+h\+:
+% FIG 0
+This graph shows which files directly or indirectly include this file\+:
+% FIG 1
+\doxysubsubsection*{Data Structures}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_guest}{Guest}}
+\item 
+struct \mbox{\hyperlink{struct_room}{Room}}
+\item 
+struct \mbox{\hyperlink{struct_booking}{Booking}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{hotel_8h_a412f32d8a9c1c74a762a26b8c56ca282}{MAX\+\_\+\+GUESTS}}~100
+\item 
+\#define \mbox{\hyperlink{hotel_8h_a251d94cd24a2ca3369fc3f8eca8c19ae}{MAX\+\_\+\+ROOMS}}~50
+\item 
+\#define \mbox{\hyperlink{hotel_8h_a440e7db3ca42e4c1994242cbf6af5478}{MAX\+\_\+\+BOOKINGS}}~200
+\item 
+\#define \mbox{\hyperlink{hotel_8h_a9d5cf97c5fbe255c4939d9ce1fd525df}{ADMIN\+\_\+\+USERNAME}}~"{}admin"{}
+\item 
+\#define \mbox{\hyperlink{hotel_8h_a9f138e415290c4392ed3f4c8126376af}{ADMIN\+\_\+\+PASSWORD}}~"{}admin123"{}
+\item 
+\#define \mbox{\hyperlink{hotel_8h_a9f919f968745335e59b2703ff10d47ac}{TAX\+\_\+\+RATE}}~0.\+15
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{hotel_8h_a0277f1e4d72f487470a5406ce8e6ca74}{load\+Guests}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a59401b9d936e06587841a78d0c13ef90}{save\+Guests}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_ab581e6edc211a246b382e40ef613ebd9}{load\+Rooms}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a1bcfe41effd5f56f20a0964c5cd7593f}{save\+Rooms}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_ad857b846a7bdfcd243c4f81b1b09d74e}{load\+Bookings}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a7b0304ca6562f59fe090425fc3432e52}{save\+Bookings}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a5aaa056be61043fa9c6963e4324830f0}{guest\+Registration}} ()
+\item 
+int \mbox{\hyperlink{hotel_8h_aae8e843e879046a09b824cb66a120e95}{guest\+Login}} (char \texorpdfstring{$\ast$}{*}guest\+\_\+id)
+\item 
+int \mbox{\hyperlink{hotel_8h_af68fbe85a35957c18f4d3ad0c867b434}{admin\+Login}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a1af55df87e37292a150f183f1307ac43}{logout}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a4c89caa5ce508a653e32c02f75ffdf5e}{guest\+Menu}} (char \texorpdfstring{$\ast$}{*}guest\+\_\+id)
+\item 
+void \mbox{\hyperlink{hotel_8h_a8057dd4a3e4c3f55227f2328c7610e86}{search\+Available\+Rooms}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_ad2a4829f15ddc08f6260757632f00f15}{make\+Reservation}} (char \texorpdfstring{$\ast$}{*}guest\+\_\+id)
+\item 
+void \mbox{\hyperlink{hotel_8h_a74bd4941f9c7d6fe9d576dab7d2a27c1}{view\+My\+Bookings}} (char \texorpdfstring{$\ast$}{*}guest\+\_\+id)
+\item 
+void \mbox{\hyperlink{hotel_8h_a8e32d00f91fbff5ee3b88556ef5524bf}{cancel\+Booking}} (char \texorpdfstring{$\ast$}{*}guest\+\_\+id)
+\item 
+void \mbox{\hyperlink{hotel_8h_aee28baa7832be1d80850dd90b667fd70}{check\+Out}} (char \texorpdfstring{$\ast$}{*}guest\+\_\+id)
+\item 
+void \mbox{\hyperlink{hotel_8h_a7098fdfb2d7cc68f2153653d514cab02}{admin\+Menu}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_abada50931e9ce675001d7793f82efc5a}{add\+Room}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_aab3c57c869961c52aaf09dc90952e6d1}{update\+Room}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a379059bcf266637b78e0fbb794604edc}{delete\+Room}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a511ca768fd5cc8a514281c6ce6d0742b}{view\+All\+Rooms}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_aa4923c0bca212d2802bc8d590985623d}{view\+All\+Bookings}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a77e1bf75952a9e210551a12703b46a60}{view\+Guest\+Records}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_ac90c448a8017a31b9c501e7837f3cb05}{apply\+Dynamic\+Pricing}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_aae06a210e1a18e26380fbe6b19b993db}{generate\+Report}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a9d7e8af417b6d543da691e9c0e2f6f9f}{clear\+Screen}} ()
+\item 
+void \mbox{\hyperlink{hotel_8h_a548181cf61adb053d53cb228c30b6bee}{print\+Header}} (char \texorpdfstring{$\ast$}{*}title)
+\item 
+int \mbox{\hyperlink{hotel_8h_a4c3da1ea0cc2788590b40b1f6efdb231}{validate\+Date}} (char \texorpdfstring{$\ast$}{*}date)
+\item 
+int \mbox{\hyperlink{hotel_8h_a2bc70074fd651e078431ad3736e7ceab}{compare\+Dates}} (char \texorpdfstring{$\ast$}{*}date1, char \texorpdfstring{$\ast$}{*}date2)
+\item 
+int \mbox{\hyperlink{hotel_8h_a86b6517af2c5d04b9c857e9e5541ac45}{count\+Nights}} (char \texorpdfstring{$\ast$}{*}check\+\_\+in, char \texorpdfstring{$\ast$}{*}check\+\_\+out)
+\item 
+float \mbox{\hyperlink{hotel_8h_af8c5bd365fc3eae0b1213447f39f941a}{calculate\+Total}} (float price, int nights)
+\item 
+void \mbox{\hyperlink{hotel_8h_afa0a6a3a4c4b614ebc56da0006e9e9ce}{generate\+Invoice}} (\mbox{\hyperlink{struct_booking}{Booking}} booking)
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{hotel_8h_a0776fd3d0c61528de483a3b291b3e522}{generate\+ID}} (char type)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{struct_guest}{Guest}} \mbox{\hyperlink{hotel_8h_a091cf57727f888eb32927c39df437392}{guests}} \mbox{[}\mbox{\hyperlink{hotel_8h_a412f32d8a9c1c74a762a26b8c56ca282}{MAX\+\_\+\+GUESTS}}\mbox{]}
+\item 
+\mbox{\hyperlink{struct_room}{Room}} \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}} \mbox{[}\mbox{\hyperlink{hotel_8h_a251d94cd24a2ca3369fc3f8eca8c19ae}{MAX\+\_\+\+ROOMS}}\mbox{]}
+\item 
+\mbox{\hyperlink{struct_booking}{Booking}} \mbox{\hyperlink{hotel_8h_a5b28746d739329cadcc85eb6ba7bda0b}{bookings}} \mbox{[}\mbox{\hyperlink{hotel_8h_a440e7db3ca42e4c1994242cbf6af5478}{MAX\+\_\+\+BOOKINGS}}\mbox{]}
+\item 
+int \mbox{\hyperlink{hotel_8h_a02a6b6f4ceced7d83cb1a9e8bc5c8da7}{guest\+\_\+count}}
+\item 
+int \mbox{\hyperlink{hotel_8h_aaed687bcd6ad217d776d1700ecbedd38}{room\+\_\+count}}
+\item 
+int \mbox{\hyperlink{hotel_8h_abe72a1abc231320825cbc0646ae09880}{booking\+\_\+count}}
+\end{DoxyCompactItemize}
+
+
+\label{doc-define-members}
+\Hypertarget{hotel_8h_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{hotel_8h_a9f138e415290c4392ed3f4c8126376af}\index{hotel.h@{hotel.h}!ADMIN\_PASSWORD@{ADMIN\_PASSWORD}}
+\index{ADMIN\_PASSWORD@{ADMIN\_PASSWORD}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{ADMIN\_PASSWORD}{ADMIN\_PASSWORD}}
+{\footnotesize\ttfamily \label{hotel_8h_a9f138e415290c4392ed3f4c8126376af} 
+\#define ADMIN\+\_\+\+PASSWORD~"{}admin123"{}}
+
+
+
+Definition at line \mbox{\hyperlink{hotel_8h_source_l00014}{14}} of file \mbox{\hyperlink{hotel_8h_source}{hotel.\+h}}.
+
+\Hypertarget{hotel_8h_a9d5cf97c5fbe255c4939d9ce1fd525df}\index{hotel.h@{hotel.h}!ADMIN\_USERNAME@{ADMIN\_USERNAME}}
+\index{ADMIN\_USERNAME@{ADMIN\_USERNAME}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{ADMIN\_USERNAME}{ADMIN\_USERNAME}}
+{\footnotesize\ttfamily \label{hotel_8h_a9d5cf97c5fbe255c4939d9ce1fd525df} 
+\#define ADMIN\+\_\+\+USERNAME~"{}admin"{}}
+
+
+
+Definition at line \mbox{\hyperlink{hotel_8h_source_l00013}{13}} of file \mbox{\hyperlink{hotel_8h_source}{hotel.\+h}}.
+
+\Hypertarget{hotel_8h_a440e7db3ca42e4c1994242cbf6af5478}\index{hotel.h@{hotel.h}!MAX\_BOOKINGS@{MAX\_BOOKINGS}}
+\index{MAX\_BOOKINGS@{MAX\_BOOKINGS}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{MAX\_BOOKINGS}{MAX\_BOOKINGS}}
+{\footnotesize\ttfamily \label{hotel_8h_a440e7db3ca42e4c1994242cbf6af5478} 
+\#define MAX\+\_\+\+BOOKINGS~200}
+
+
+
+Definition at line \mbox{\hyperlink{hotel_8h_source_l00012}{12}} of file \mbox{\hyperlink{hotel_8h_source}{hotel.\+h}}.
+
+\Hypertarget{hotel_8h_a412f32d8a9c1c74a762a26b8c56ca282}\index{hotel.h@{hotel.h}!MAX\_GUESTS@{MAX\_GUESTS}}
+\index{MAX\_GUESTS@{MAX\_GUESTS}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{MAX\_GUESTS}{MAX\_GUESTS}}
+{\footnotesize\ttfamily \label{hotel_8h_a412f32d8a9c1c74a762a26b8c56ca282} 
+\#define MAX\+\_\+\+GUESTS~100}
+
+
+
+Definition at line \mbox{\hyperlink{hotel_8h_source_l00010}{10}} of file \mbox{\hyperlink{hotel_8h_source}{hotel.\+h}}.
+
+\Hypertarget{hotel_8h_a251d94cd24a2ca3369fc3f8eca8c19ae}\index{hotel.h@{hotel.h}!MAX\_ROOMS@{MAX\_ROOMS}}
+\index{MAX\_ROOMS@{MAX\_ROOMS}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{MAX\_ROOMS}{MAX\_ROOMS}}
+{\footnotesize\ttfamily \label{hotel_8h_a251d94cd24a2ca3369fc3f8eca8c19ae} 
+\#define MAX\+\_\+\+ROOMS~50}
+
+
+
+Definition at line \mbox{\hyperlink{hotel_8h_source_l00011}{11}} of file \mbox{\hyperlink{hotel_8h_source}{hotel.\+h}}.
+
+\Hypertarget{hotel_8h_a9f919f968745335e59b2703ff10d47ac}\index{hotel.h@{hotel.h}!TAX\_RATE@{TAX\_RATE}}
+\index{TAX\_RATE@{TAX\_RATE}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{TAX\_RATE}{TAX\_RATE}}
+{\footnotesize\ttfamily \label{hotel_8h_a9f919f968745335e59b2703ff10d47ac} 
+\#define TAX\+\_\+\+RATE~0.\+15}
+
+
+
+Definition at line \mbox{\hyperlink{hotel_8h_source_l00015}{15}} of file \mbox{\hyperlink{hotel_8h_source}{hotel.\+h}}.
+
+
+
+\label{doc-func-members}
+\Hypertarget{hotel_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{hotel_8h_abada50931e9ce675001d7793f82efc5a}\index{hotel.h@{hotel.h}!addRoom@{addRoom}}
+\index{addRoom@{addRoom}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{addRoom()}{addRoom()}}
+{\footnotesize\ttfamily \label{hotel_8h_abada50931e9ce675001d7793f82efc5a} 
+void add\+Room (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00046}{46}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 2
+Here is the caller graph for this function\+:
+% FIG 3
+\Hypertarget{hotel_8h_af68fbe85a35957c18f4d3ad0c867b434}\index{hotel.h@{hotel.h}!adminLogin@{adminLogin}}
+\index{adminLogin@{adminLogin}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{adminLogin()}{adminLogin()}}
+{\footnotesize\ttfamily \label{hotel_8h_af68fbe85a35957c18f4d3ad0c867b434} 
+int admin\+Login (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{auth_8c_source_l00068}{68}} of file \mbox{\hyperlink{auth_8c_source}{auth.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 4
+Here is the caller graph for this function\+:
+% FIG 5
+\Hypertarget{hotel_8h_a7098fdfb2d7cc68f2153653d514cab02}\index{hotel.h@{hotel.h}!adminMenu@{adminMenu}}
+\index{adminMenu@{adminMenu}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{adminMenu()}{adminMenu()}}
+{\footnotesize\ttfamily \label{hotel_8h_a7098fdfb2d7cc68f2153653d514cab02} 
+void admin\+Menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00003}{3}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 6
+Here is the caller graph for this function\+:
+% FIG 7
+\Hypertarget{hotel_8h_ac90c448a8017a31b9c501e7837f3cb05}\index{hotel.h@{hotel.h}!applyDynamicPricing@{applyDynamicPricing}}
+\index{applyDynamicPricing@{applyDynamicPricing}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{applyDynamicPricing()}{applyDynamicPricing()}}
+{\footnotesize\ttfamily \label{hotel_8h_ac90c448a8017a31b9c501e7837f3cb05} 
+void apply\+Dynamic\+Pricing (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00399}{399}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 8
+Here is the caller graph for this function\+:
+% FIG 9
+\Hypertarget{hotel_8h_af8c5bd365fc3eae0b1213447f39f941a}\index{hotel.h@{hotel.h}!calculateTotal@{calculateTotal}}
+\index{calculateTotal@{calculateTotal}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{calculateTotal()}{calculateTotal()}}
+{\footnotesize\ttfamily \label{hotel_8h_af8c5bd365fc3eae0b1213447f39f941a} 
+float calculate\+Total (\begin{DoxyParamCaption}\item[{float}]{price}{, }\item[{int}]{nights}{}\end{DoxyParamCaption})}
+
+\Hypertarget{hotel_8h_a8e32d00f91fbff5ee3b88556ef5524bf}\index{hotel.h@{hotel.h}!cancelBooking@{cancelBooking}}
+\index{cancelBooking@{cancelBooking}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{cancelBooking()}{cancelBooking()}}
+{\footnotesize\ttfamily \label{hotel_8h_a8e32d00f91fbff5ee3b88556ef5524bf} 
+void cancel\+Booking (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{guest\+\_\+id}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{guest_8c_source_l00114}{114}} of file \mbox{\hyperlink{guest_8c_source}{guest.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 10
+\Hypertarget{hotel_8h_aee28baa7832be1d80850dd90b667fd70}\index{hotel.h@{hotel.h}!checkOut@{checkOut}}
+\index{checkOut@{checkOut}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{checkOut()}{checkOut()}}
+{\footnotesize\ttfamily \label{hotel_8h_aee28baa7832be1d80850dd90b667fd70} 
+void check\+Out (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{guest\+\_\+id}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{guest_8c_source_l00121}{121}} of file \mbox{\hyperlink{guest_8c_source}{guest.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 11
+\Hypertarget{hotel_8h_a9d7e8af417b6d543da691e9c0e2f6f9f}\index{hotel.h@{hotel.h}!clearScreen@{clearScreen}}
+\index{clearScreen@{clearScreen}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{clearScreen()}{clearScreen()}}
+{\footnotesize\ttfamily \label{hotel_8h_a9d7e8af417b6d543da691e9c0e2f6f9f} 
+void clear\+Screen (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00003}{3}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 12
+\Hypertarget{hotel_8h_a2bc70074fd651e078431ad3736e7ceab}\index{hotel.h@{hotel.h}!compareDates@{compareDates}}
+\index{compareDates@{compareDates}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{compareDates()}{compareDates()}}
+{\footnotesize\ttfamily \label{hotel_8h_a2bc70074fd651e078431ad3736e7ceab} 
+int compare\+Dates (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{date1}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{date2}{}\end{DoxyParamCaption})}
+
+\Hypertarget{hotel_8h_a86b6517af2c5d04b9c857e9e5541ac45}\index{hotel.h@{hotel.h}!countNights@{countNights}}
+\index{countNights@{countNights}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{countNights()}{countNights()}}
+{\footnotesize\ttfamily \label{hotel_8h_a86b6517af2c5d04b9c857e9e5541ac45} 
+int count\+Nights (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{check\+\_\+in}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{check\+\_\+out}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00027}{27}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 13
+\Hypertarget{hotel_8h_a379059bcf266637b78e0fbb794604edc}\index{hotel.h@{hotel.h}!deleteRoom@{deleteRoom}}
+\index{deleteRoom@{deleteRoom}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{deleteRoom()}{deleteRoom()}}
+{\footnotesize\ttfamily \label{hotel_8h_a379059bcf266637b78e0fbb794604edc} 
+void delete\+Room (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00227}{227}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 14
+Here is the caller graph for this function\+:
+% FIG 15
+\Hypertarget{hotel_8h_a0776fd3d0c61528de483a3b291b3e522}\index{hotel.h@{hotel.h}!generateID@{generateID}}
+\index{generateID@{generateID}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{generateID()}{generateID()}}
+{\footnotesize\ttfamily \label{hotel_8h_a0776fd3d0c61528de483a3b291b3e522} 
+char \texorpdfstring{$\ast$}{*} generate\+ID (\begin{DoxyParamCaption}\item[{char}]{type}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00041}{41}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 16
+\Hypertarget{hotel_8h_afa0a6a3a4c4b614ebc56da0006e9e9ce}\index{hotel.h@{hotel.h}!generateInvoice@{generateInvoice}}
+\index{generateInvoice@{generateInvoice}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{generateInvoice()}{generateInvoice()}}
+{\footnotesize\ttfamily \label{hotel_8h_afa0a6a3a4c4b614ebc56da0006e9e9ce} 
+void generate\+Invoice (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_booking}{Booking}}}]{booking}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00031}{31}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 17
+\Hypertarget{hotel_8h_aae06a210e1a18e26380fbe6b19b993db}\index{hotel.h@{hotel.h}!generateReport@{generateReport}}
+\index{generateReport@{generateReport}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{generateReport()}{generateReport()}}
+{\footnotesize\ttfamily \label{hotel_8h_aae06a210e1a18e26380fbe6b19b993db} 
+void generate\+Report (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00529}{529}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 18
+Here is the caller graph for this function\+:
+% FIG 19
+\Hypertarget{hotel_8h_aae8e843e879046a09b824cb66a120e95}\index{hotel.h@{hotel.h}!guestLogin@{guestLogin}}
+\index{guestLogin@{guestLogin}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{guestLogin()}{guestLogin()}}
+{\footnotesize\ttfamily \label{hotel_8h_aae8e843e879046a09b824cb66a120e95} 
+int guest\+Login (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{guest\+\_\+id}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{auth_8c_source_l00044}{44}} of file \mbox{\hyperlink{auth_8c_source}{auth.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 20
+Here is the caller graph for this function\+:
+% FIG 21
+\Hypertarget{hotel_8h_a4c89caa5ce508a653e32c02f75ffdf5e}\index{hotel.h@{hotel.h}!guestMenu@{guestMenu}}
+\index{guestMenu@{guestMenu}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{guestMenu()}{guestMenu()}}
+{\footnotesize\ttfamily \label{hotel_8h_a4c89caa5ce508a653e32c02f75ffdf5e} 
+void guest\+Menu (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{guest\+\_\+id}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{guest_8c_source_l00003}{3}} of file \mbox{\hyperlink{guest_8c_source}{guest.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 22
+Here is the caller graph for this function\+:
+% FIG 23
+\Hypertarget{hotel_8h_a5aaa056be61043fa9c6963e4324830f0}\index{hotel.h@{hotel.h}!guestRegistration@{guestRegistration}}
+\index{guestRegistration@{guestRegistration}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{guestRegistration()}{guestRegistration()}}
+{\footnotesize\ttfamily \label{hotel_8h_a5aaa056be61043fa9c6963e4324830f0} 
+void guest\+Registration (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{auth_8c_source_l00003}{3}} of file \mbox{\hyperlink{auth_8c_source}{auth.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 24
+Here is the caller graph for this function\+:
+% FIG 25
+\Hypertarget{hotel_8h_ad857b846a7bdfcd243c4f81b1b09d74e}\index{hotel.h@{hotel.h}!loadBookings@{loadBookings}}
+\index{loadBookings@{loadBookings}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{loadBookings()}{loadBookings()}}
+{\footnotesize\ttfamily \label{hotel_8h_ad857b846a7bdfcd243c4f81b1b09d74e} 
+void load\+Bookings (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{file__ops_8c_source_l00150}{150}} of file \mbox{\hyperlink{file__ops_8c_source}{file\+\_\+ops.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 26
+\Hypertarget{hotel_8h_a0277f1e4d72f487470a5406ce8e6ca74}\index{hotel.h@{hotel.h}!loadGuests@{loadGuests}}
+\index{loadGuests@{loadGuests}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{loadGuests()}{loadGuests()}}
+{\footnotesize\ttfamily \label{hotel_8h_a0277f1e4d72f487470a5406ce8e6ca74} 
+void load\+Guests (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{file__ops_8c_source_l00003}{3}} of file \mbox{\hyperlink{file__ops_8c_source}{file\+\_\+ops.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 27
+\Hypertarget{hotel_8h_ab581e6edc211a246b382e40ef613ebd9}\index{hotel.h@{hotel.h}!loadRooms@{loadRooms}}
+\index{loadRooms@{loadRooms}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{loadRooms()}{loadRooms()}}
+{\footnotesize\ttfamily \label{hotel_8h_ab581e6edc211a246b382e40ef613ebd9} 
+void load\+Rooms (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{file__ops_8c_source_l00068}{68}} of file \mbox{\hyperlink{file__ops_8c_source}{file\+\_\+ops.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 28
+\Hypertarget{hotel_8h_a1af55df87e37292a150f183f1307ac43}\index{hotel.h@{hotel.h}!logout@{logout}}
+\index{logout@{logout}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{logout()}{logout()}}
+{\footnotesize\ttfamily \label{hotel_8h_a1af55df87e37292a150f183f1307ac43} 
+void logout (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{auth_8c_source_l00092}{92}} of file \mbox{\hyperlink{auth_8c_source}{auth.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 29
+\Hypertarget{hotel_8h_ad2a4829f15ddc08f6260757632f00f15}\index{hotel.h@{hotel.h}!makeReservation@{makeReservation}}
+\index{makeReservation@{makeReservation}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{makeReservation()}{makeReservation()}}
+{\footnotesize\ttfamily \label{hotel_8h_ad2a4829f15ddc08f6260757632f00f15} 
+void make\+Reservation (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{guest\+\_\+id}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{guest_8c_source_l00050}{50}} of file \mbox{\hyperlink{guest_8c_source}{guest.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 30
+Here is the caller graph for this function\+:
+% FIG 31
+\Hypertarget{hotel_8h_a548181cf61adb053d53cb228c30b6bee}\index{hotel.h@{hotel.h}!printHeader@{printHeader}}
+\index{printHeader@{printHeader}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{printHeader()}{printHeader()}}
+{\footnotesize\ttfamily \label{hotel_8h_a548181cf61adb053d53cb228c30b6bee} 
+void print\+Header (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{title}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00011}{11}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 32
+\Hypertarget{hotel_8h_a7b0304ca6562f59fe090425fc3432e52}\index{hotel.h@{hotel.h}!saveBookings@{saveBookings}}
+\index{saveBookings@{saveBookings}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{saveBookings()}{saveBookings()}}
+{\footnotesize\ttfamily \label{hotel_8h_a7b0304ca6562f59fe090425fc3432e52} 
+void save\+Bookings (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{file__ops_8c_source_l00213}{213}} of file \mbox{\hyperlink{file__ops_8c_source}{file\+\_\+ops.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 33
+\Hypertarget{hotel_8h_a59401b9d936e06587841a78d0c13ef90}\index{hotel.h@{hotel.h}!saveGuests@{saveGuests}}
+\index{saveGuests@{saveGuests}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{saveGuests()}{saveGuests()}}
+{\footnotesize\ttfamily \label{hotel_8h_a59401b9d936e06587841a78d0c13ef90} 
+void save\+Guests (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{file__ops_8c_source_l00048}{48}} of file \mbox{\hyperlink{file__ops_8c_source}{file\+\_\+ops.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 34
+\Hypertarget{hotel_8h_a1bcfe41effd5f56f20a0964c5cd7593f}\index{hotel.h@{hotel.h}!saveRooms@{saveRooms}}
+\index{saveRooms@{saveRooms}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{saveRooms()}{saveRooms()}}
+{\footnotesize\ttfamily \label{hotel_8h_a1bcfe41effd5f56f20a0964c5cd7593f} 
+void save\+Rooms (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{file__ops_8c_source_l00128}{128}} of file \mbox{\hyperlink{file__ops_8c_source}{file\+\_\+ops.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 35
+\Hypertarget{hotel_8h_a8057dd4a3e4c3f55227f2328c7610e86}\index{hotel.h@{hotel.h}!searchAvailableRooms@{searchAvailableRooms}}
+\index{searchAvailableRooms@{searchAvailableRooms}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{searchAvailableRooms()}{searchAvailableRooms()}}
+{\footnotesize\ttfamily \label{hotel_8h_a8057dd4a3e4c3f55227f2328c7610e86} 
+void search\+Available\+Rooms (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{guest_8c_source_l00030}{30}} of file \mbox{\hyperlink{guest_8c_source}{guest.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 36
+Here is the caller graph for this function\+:
+% FIG 37
+\Hypertarget{hotel_8h_aab3c57c869961c52aaf09dc90952e6d1}\index{hotel.h@{hotel.h}!updateRoom@{updateRoom}}
+\index{updateRoom@{updateRoom}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{updateRoom()}{updateRoom()}}
+{\footnotesize\ttfamily \label{hotel_8h_aab3c57c869961c52aaf09dc90952e6d1} 
+void update\+Room (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00138}{138}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 38
+Here is the caller graph for this function\+:
+% FIG 39
+\Hypertarget{hotel_8h_a4c3da1ea0cc2788590b40b1f6efdb231}\index{hotel.h@{hotel.h}!validateDate@{validateDate}}
+\index{validateDate@{validateDate}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{validateDate()}{validateDate()}}
+{\footnotesize\ttfamily \label{hotel_8h_a4c3da1ea0cc2788590b40b1f6efdb231} 
+int validate\+Date (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{date}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{utils_8c_source_l00017}{17}} of file \mbox{\hyperlink{utils_8c_source}{utils.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 40
+\Hypertarget{hotel_8h_aa4923c0bca212d2802bc8d590985623d}\index{hotel.h@{hotel.h}!viewAllBookings@{viewAllBookings}}
+\index{viewAllBookings@{viewAllBookings}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{viewAllBookings()}{viewAllBookings()}}
+{\footnotesize\ttfamily \label{hotel_8h_aa4923c0bca212d2802bc8d590985623d} 
+void view\+All\+Bookings (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00293}{293}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 41
+Here is the caller graph for this function\+:
+% FIG 42
+\Hypertarget{hotel_8h_a511ca768fd5cc8a514281c6ce6d0742b}\index{hotel.h@{hotel.h}!viewAllRooms@{viewAllRooms}}
+\index{viewAllRooms@{viewAllRooms}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{viewAllRooms()}{viewAllRooms()}}
+{\footnotesize\ttfamily \label{hotel_8h_a511ca768fd5cc8a514281c6ce6d0742b} 
+void view\+All\+Rooms (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00104}{104}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 43
+Here is the caller graph for this function\+:
+% FIG 44
+\Hypertarget{hotel_8h_a77e1bf75952a9e210551a12703b46a60}\index{hotel.h@{hotel.h}!viewGuestRecords@{viewGuestRecords}}
+\index{viewGuestRecords@{viewGuestRecords}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{viewGuestRecords()}{viewGuestRecords()}}
+{\footnotesize\ttfamily \label{hotel_8h_a77e1bf75952a9e210551a12703b46a60} 
+void view\+Guest\+Records (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00349}{349}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 45
+Here is the caller graph for this function\+:
+% FIG 46
+\Hypertarget{hotel_8h_a74bd4941f9c7d6fe9d576dab7d2a27c1}\index{hotel.h@{hotel.h}!viewMyBookings@{viewMyBookings}}
+\index{viewMyBookings@{viewMyBookings}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{viewMyBookings()}{viewMyBookings()}}
+{\footnotesize\ttfamily \label{hotel_8h_a74bd4941f9c7d6fe9d576dab7d2a27c1} 
+void view\+My\+Bookings (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{guest\+\_\+id}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{guest_8c_source_l00107}{107}} of file \mbox{\hyperlink{guest_8c_source}{guest.\+c}}.
+
+Here is the caller graph for this function\+:
+% FIG 47
+
+
+\label{doc-var-members}
+\Hypertarget{hotel_8h_doc-var-members}
+\doxysubsection{Variable Documentation}
+\Hypertarget{hotel_8h_abe72a1abc231320825cbc0646ae09880}\index{hotel.h@{hotel.h}!booking\_count@{booking\_count}}
+\index{booking\_count@{booking\_count}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{booking\_count}{booking\_count}}
+{\footnotesize\ttfamily \label{hotel_8h_abe72a1abc231320825cbc0646ae09880} 
+int booking\+\_\+count\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Definition at line \mbox{\hyperlink{main_8c_source_l00008}{8}} of file \mbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+\Hypertarget{hotel_8h_a5b28746d739329cadcc85eb6ba7bda0b}\index{hotel.h@{hotel.h}!bookings@{bookings}}
+\index{bookings@{bookings}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{bookings}{bookings}}
+{\footnotesize\ttfamily \label{hotel_8h_a5b28746d739329cadcc85eb6ba7bda0b} 
+\mbox{\hyperlink{struct_booking}{Booking}} bookings\mbox{[}\mbox{\hyperlink{hotel_8h_a440e7db3ca42e4c1994242cbf6af5478}{MAX\+\_\+\+BOOKINGS}}\mbox{]}\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Definition at line \mbox{\hyperlink{main_8c_source_l00005}{5}} of file \mbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+\Hypertarget{hotel_8h_a02a6b6f4ceced7d83cb1a9e8bc5c8da7}\index{hotel.h@{hotel.h}!guest\_count@{guest\_count}}
+\index{guest\_count@{guest\_count}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{guest\_count}{guest\_count}}
+{\footnotesize\ttfamily \label{hotel_8h_a02a6b6f4ceced7d83cb1a9e8bc5c8da7} 
+int guest\+\_\+count\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Definition at line \mbox{\hyperlink{main_8c_source_l00006}{6}} of file \mbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+\Hypertarget{hotel_8h_a091cf57727f888eb32927c39df437392}\index{hotel.h@{hotel.h}!guests@{guests}}
+\index{guests@{guests}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{guests}{guests}}
+{\footnotesize\ttfamily \label{hotel_8h_a091cf57727f888eb32927c39df437392} 
+\mbox{\hyperlink{struct_guest}{Guest}} guests\mbox{[}\mbox{\hyperlink{hotel_8h_a412f32d8a9c1c74a762a26b8c56ca282}{MAX\+\_\+\+GUESTS}}\mbox{]}\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Definition at line \mbox{\hyperlink{main_8c_source_l00003}{3}} of file \mbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+\Hypertarget{hotel_8h_aaed687bcd6ad217d776d1700ecbedd38}\index{hotel.h@{hotel.h}!room\_count@{room\_count}}
+\index{room\_count@{room\_count}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{room\_count}{room\_count}}
+{\footnotesize\ttfamily \label{hotel_8h_aaed687bcd6ad217d776d1700ecbedd38} 
+int room\+\_\+count\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Definition at line \mbox{\hyperlink{main_8c_source_l00007}{7}} of file \mbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+\Hypertarget{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}\index{hotel.h@{hotel.h}!rooms@{rooms}}
+\index{rooms@{rooms}!hotel.h@{hotel.h}}
+\doxysubsubsection{\texorpdfstring{rooms}{rooms}}
+{\footnotesize\ttfamily \label{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752} 
+\mbox{\hyperlink{struct_room}{Room}} rooms\mbox{[}\mbox{\hyperlink{hotel_8h_a251d94cd24a2ca3369fc3f8eca8c19ae}{MAX\+\_\+\+ROOMS}}\mbox{]}\hspace{0.3cm}{\ttfamily [extern]}}
+
+
+
+Definition at line \mbox{\hyperlink{main_8c_source_l00004}{4}} of file \mbox{\hyperlink{main_8c_source}{main.\+c}}.
+

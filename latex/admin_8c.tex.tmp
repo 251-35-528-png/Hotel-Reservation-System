@@ -1,0 +1,157 @@
+\doxysection{admin.\+c File Reference}
+\hypertarget{admin_8c}{}\label{admin_8c}\index{admin.c@{admin.c}}
+{\ttfamily \#include "{}hotel.\+h"{}}\newline
+Include dependency graph for admin.\+c\+:
+% FIG 0
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{admin_8c_a7098fdfb2d7cc68f2153653d514cab02}{admin\+Menu}} ()
+\item 
+void \mbox{\hyperlink{admin_8c_abada50931e9ce675001d7793f82efc5a}{add\+Room}} ()
+\item 
+void \mbox{\hyperlink{admin_8c_a511ca768fd5cc8a514281c6ce6d0742b}{view\+All\+Rooms}} ()
+\item 
+void \mbox{\hyperlink{admin_8c_aab3c57c869961c52aaf09dc90952e6d1}{update\+Room}} ()
+\item 
+void \mbox{\hyperlink{admin_8c_a379059bcf266637b78e0fbb794604edc}{delete\+Room}} ()
+\item 
+void \mbox{\hyperlink{admin_8c_aa4923c0bca212d2802bc8d590985623d}{view\+All\+Bookings}} ()
+\item 
+void \mbox{\hyperlink{admin_8c_a77e1bf75952a9e210551a12703b46a60}{view\+Guest\+Records}} ()
+\item 
+void \mbox{\hyperlink{admin_8c_ac90c448a8017a31b9c501e7837f3cb05}{apply\+Dynamic\+Pricing}} ()
+\item 
+void \mbox{\hyperlink{admin_8c_aae06a210e1a18e26380fbe6b19b993db}{generate\+Report}} ()
+\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{admin_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{admin_8c_abada50931e9ce675001d7793f82efc5a}\index{admin.c@{admin.c}!addRoom@{addRoom}}
+\index{addRoom@{addRoom}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{addRoom()}{addRoom()}}
+{\footnotesize\ttfamily \label{admin_8c_abada50931e9ce675001d7793f82efc5a} 
+void add\+Room (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00046}{46}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 1
+Here is the caller graph for this function\+:
+% FIG 2
+\Hypertarget{admin_8c_a7098fdfb2d7cc68f2153653d514cab02}\index{admin.c@{admin.c}!adminMenu@{adminMenu}}
+\index{adminMenu@{adminMenu}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{adminMenu()}{adminMenu()}}
+{\footnotesize\ttfamily \label{admin_8c_a7098fdfb2d7cc68f2153653d514cab02} 
+void admin\+Menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00003}{3}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 3
+Here is the caller graph for this function\+:
+% FIG 4
+\Hypertarget{admin_8c_ac90c448a8017a31b9c501e7837f3cb05}\index{admin.c@{admin.c}!applyDynamicPricing@{applyDynamicPricing}}
+\index{applyDynamicPricing@{applyDynamicPricing}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{applyDynamicPricing()}{applyDynamicPricing()}}
+{\footnotesize\ttfamily \label{admin_8c_ac90c448a8017a31b9c501e7837f3cb05} 
+void apply\+Dynamic\+Pricing (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00399}{399}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 5
+Here is the caller graph for this function\+:
+% FIG 6
+\Hypertarget{admin_8c_a379059bcf266637b78e0fbb794604edc}\index{admin.c@{admin.c}!deleteRoom@{deleteRoom}}
+\index{deleteRoom@{deleteRoom}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{deleteRoom()}{deleteRoom()}}
+{\footnotesize\ttfamily \label{admin_8c_a379059bcf266637b78e0fbb794604edc} 
+void delete\+Room (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00227}{227}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 7
+Here is the caller graph for this function\+:
+% FIG 8
+\Hypertarget{admin_8c_aae06a210e1a18e26380fbe6b19b993db}\index{admin.c@{admin.c}!generateReport@{generateReport}}
+\index{generateReport@{generateReport}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{generateReport()}{generateReport()}}
+{\footnotesize\ttfamily \label{admin_8c_aae06a210e1a18e26380fbe6b19b993db} 
+void generate\+Report (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00529}{529}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 9
+Here is the caller graph for this function\+:
+% FIG 10
+\Hypertarget{admin_8c_aab3c57c869961c52aaf09dc90952e6d1}\index{admin.c@{admin.c}!updateRoom@{updateRoom}}
+\index{updateRoom@{updateRoom}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{updateRoom()}{updateRoom()}}
+{\footnotesize\ttfamily \label{admin_8c_aab3c57c869961c52aaf09dc90952e6d1} 
+void update\+Room (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00138}{138}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 11
+Here is the caller graph for this function\+:
+% FIG 12
+\Hypertarget{admin_8c_aa4923c0bca212d2802bc8d590985623d}\index{admin.c@{admin.c}!viewAllBookings@{viewAllBookings}}
+\index{viewAllBookings@{viewAllBookings}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{viewAllBookings()}{viewAllBookings()}}
+{\footnotesize\ttfamily \label{admin_8c_aa4923c0bca212d2802bc8d590985623d} 
+void view\+All\+Bookings (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00293}{293}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 13
+Here is the caller graph for this function\+:
+% FIG 14
+\Hypertarget{admin_8c_a511ca768fd5cc8a514281c6ce6d0742b}\index{admin.c@{admin.c}!viewAllRooms@{viewAllRooms}}
+\index{viewAllRooms@{viewAllRooms}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{viewAllRooms()}{viewAllRooms()}}
+{\footnotesize\ttfamily \label{admin_8c_a511ca768fd5cc8a514281c6ce6d0742b} 
+void view\+All\+Rooms (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00104}{104}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 15
+Here is the caller graph for this function\+:
+% FIG 16
+\Hypertarget{admin_8c_a77e1bf75952a9e210551a12703b46a60}\index{admin.c@{admin.c}!viewGuestRecords@{viewGuestRecords}}
+\index{viewGuestRecords@{viewGuestRecords}!admin.c@{admin.c}}
+\doxysubsubsection{\texorpdfstring{viewGuestRecords()}{viewGuestRecords()}}
+{\footnotesize\ttfamily \label{admin_8c_a77e1bf75952a9e210551a12703b46a60} 
+void view\+Guest\+Records (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{admin_8c_source_l00349}{349}} of file \mbox{\hyperlink{admin_8c_source}{admin.\+c}}.
+
+Here is the call graph for this function\+:
+% FIG 17
+Here is the caller graph for this function\+:
+% FIG 18

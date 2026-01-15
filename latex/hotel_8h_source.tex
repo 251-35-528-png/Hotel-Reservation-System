@@ -1,0 +1,95 @@
+\doxysection{hotel.\+h}
+\hypertarget{hotel_8h_source}{}\label{hotel_8h_source}\mbox{\hyperlink{hotel_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ HOTEL\_H}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ HOTEL\_H}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <stdio.h>}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <stdlib.h>}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <string.h>}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <time.h>}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00008}00008\ \textcolor{preprocessor}{\#include\ <ctype.h>}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00009}00009\ }
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00010}\mbox{\hyperlink{hotel_8h_a412f32d8a9c1c74a762a26b8c56ca282}{00010}}\ \textcolor{preprocessor}{\#define\ MAX\_GUESTS\ 100}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00011}\mbox{\hyperlink{hotel_8h_a251d94cd24a2ca3369fc3f8eca8c19ae}{00011}}\ \textcolor{preprocessor}{\#define\ MAX\_ROOMS\ 50}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00012}\mbox{\hyperlink{hotel_8h_a440e7db3ca42e4c1994242cbf6af5478}{00012}}\ \textcolor{preprocessor}{\#define\ MAX\_BOOKINGS\ 200}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00013}\mbox{\hyperlink{hotel_8h_a9d5cf97c5fbe255c4939d9ce1fd525df}{00013}}\ \textcolor{preprocessor}{\#define\ ADMIN\_USERNAME\ "{}admin"{}}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00014}\mbox{\hyperlink{hotel_8h_a9f138e415290c4392ed3f4c8126376af}{00014}}\ \textcolor{preprocessor}{\#define\ ADMIN\_PASSWORD\ "{}admin123"{}}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00015}\mbox{\hyperlink{hotel_8h_a9f919f968745335e59b2703ff10d47ac}{00015}}\ \textcolor{preprocessor}{\#define\ TAX\_RATE\ 0.15}}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00017}\mbox{\hyperlink{struct_guest}{00017}}\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00018}\mbox{\hyperlink{struct_guest_a4eb6a84c2ed377338f1b4a9bfd262f5f}{00018}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_guest_a4eb6a84c2ed377338f1b4a9bfd262f5f}{guest\_id}}[10];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00019}\mbox{\hyperlink{struct_guest_ae5cb967283dbbdf75cb2032c1fa08fee}{00019}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_guest_ae5cb967283dbbdf75cb2032c1fa08fee}{name}}[50];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00020}\mbox{\hyperlink{struct_guest_a91b1fea49565a85d217b2298fcef6142}{00020}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_guest_a91b1fea49565a85d217b2298fcef6142}{email}}[100];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00021}\mbox{\hyperlink{struct_guest_ae5f90c40e7a22a68f1ce4ff1c1e0c0eb}{00021}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_guest_ae5f90c40e7a22a68f1ce4ff1c1e0c0eb}{phone}}[15];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00022}\mbox{\hyperlink{struct_guest_a57d1f77188562046369c6e8fa24466a3}{00022}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_guest_a57d1f77188562046369c6e8fa24466a3}{password}}[20];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00023}00023\ \}\ \mbox{\hyperlink{struct_guest}{Guest}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00024}00024\ }
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00025}\mbox{\hyperlink{struct_room}{00025}}\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00026}\mbox{\hyperlink{struct_room_a6658575518c498404086cd29a9ed00c3}{00026}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_room_a6658575518c498404086cd29a9ed00c3}{room\_id}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00027}\mbox{\hyperlink{struct_room_a09825adf2850a069612d1ec0532928c7}{00027}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_room_a09825adf2850a069612d1ec0532928c7}{type}}[20];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00028}\mbox{\hyperlink{struct_room_a500426aec97889b7572f25ae45c06a8d}{00028}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_room_a500426aec97889b7572f25ae45c06a8d}{price}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00029}\mbox{\hyperlink{struct_room_a996225a60a6a4b4c833c45619f3b5ee9}{00029}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_room_a996225a60a6a4b4c833c45619f3b5ee9}{is\_available}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00030}\mbox{\hyperlink{struct_room_a7d1f4d02256b557157a4a8a77681e57e}{00030}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_room_a7d1f4d02256b557157a4a8a77681e57e}{booked\_by}}[10];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00031}\mbox{\hyperlink{struct_room_a1eee0ab8063f96e7ed976a5ac58266bd}{00031}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_room_a1eee0ab8063f96e7ed976a5ac58266bd}{check\_in}}[11];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00032}\mbox{\hyperlink{struct_room_a494ff4d8795f3e16df000f97fd4e60de}{00032}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_room_a494ff4d8795f3e16df000f97fd4e60de}{check\_out}}[11];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00033}00033\ \}\ \mbox{\hyperlink{struct_room}{Room}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00034}00034\ }
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00035}\mbox{\hyperlink{struct_booking}{00035}}\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }\{}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00036}\mbox{\hyperlink{struct_booking_a8dfbdb0c2d726bb635cc205566738810}{00036}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_booking_a8dfbdb0c2d726bb635cc205566738810}{booking\_id}}[10];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00037}\mbox{\hyperlink{struct_booking_a4eb6a84c2ed377338f1b4a9bfd262f5f}{00037}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_booking_a4eb6a84c2ed377338f1b4a9bfd262f5f}{guest\_id}}[10];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00038}\mbox{\hyperlink{struct_booking_a6658575518c498404086cd29a9ed00c3}{00038}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_booking_a6658575518c498404086cd29a9ed00c3}{room\_id}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00039}\mbox{\hyperlink{struct_booking_a1eee0ab8063f96e7ed976a5ac58266bd}{00039}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_booking_a1eee0ab8063f96e7ed976a5ac58266bd}{check\_in}}[11];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00040}\mbox{\hyperlink{struct_booking_a494ff4d8795f3e16df000f97fd4e60de}{00040}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_booking_a494ff4d8795f3e16df000f97fd4e60de}{check\_out}}[11];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00041}\mbox{\hyperlink{struct_booking_a5a0f18cd891948a994da75a154a1169a}{00041}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_booking_a5a0f18cd891948a994da75a154a1169a}{nights}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00042}\mbox{\hyperlink{struct_booking_ad7863c69d3bdb547477bc53ee604e38b}{00042}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_booking_ad7863c69d3bdb547477bc53ee604e38b}{room\_charge}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00043}\mbox{\hyperlink{struct_booking_ac8163a93d835742744b9ddbb5fd11f87}{00043}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_booking_ac8163a93d835742744b9ddbb5fd11f87}{tax}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00044}\mbox{\hyperlink{struct_booking_a08242bb3bc2be9aa064f8a180122fc1d}{00044}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{struct_booking_a08242bb3bc2be9aa064f8a180122fc1d}{total\_amount}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00045}\mbox{\hyperlink{struct_booking_a5005c4ade1121b93a1beb88cdff2841b}{00045}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{struct_booking_a5005c4ade1121b93a1beb88cdff2841b}{is\_cancelled}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00046}\mbox{\hyperlink{struct_booking_afefb1775ecbe30c96956752a3ba6f274}{00046}}\ \ \ \ \ \textcolor{keywordtype}{char}\ \mbox{\hyperlink{struct_booking_afefb1775ecbe30c96956752a3ba6f274}{status}}[20];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00047}00047\ \}\ \mbox{\hyperlink{struct_booking}{Booking}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00048}00048\ }
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00049}00049\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a0277f1e4d72f487470a5406ce8e6ca74}{loadGuests}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00050}00050\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a59401b9d936e06587841a78d0c13ef90}{saveGuests}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00051}00051\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_ab581e6edc211a246b382e40ef613ebd9}{loadRooms}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00052}00052\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a1bcfe41effd5f56f20a0964c5cd7593f}{saveRooms}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00053}00053\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_ad857b846a7bdfcd243c4f81b1b09d74e}{loadBookings}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00054}00054\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a7b0304ca6562f59fe090425fc3432e52}{saveBookings}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00055}00055\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a5aaa056be61043fa9c6963e4324830f0}{guestRegistration}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00056}00056\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{hotel_8h_aae8e843e879046a09b824cb66a120e95}{guestLogin}}(\textcolor{keywordtype}{char}\ *guest\_id);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00057}00057\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{hotel_8h_af68fbe85a35957c18f4d3ad0c867b434}{adminLogin}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00058}00058\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a1af55df87e37292a150f183f1307ac43}{logout}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00059}00059\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a4c89caa5ce508a653e32c02f75ffdf5e}{guestMenu}}(\textcolor{keywordtype}{char}\ *guest\_id);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00060}00060\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a8057dd4a3e4c3f55227f2328c7610e86}{searchAvailableRooms}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00061}00061\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_ad2a4829f15ddc08f6260757632f00f15}{makeReservation}}(\textcolor{keywordtype}{char}\ *guest\_id);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00062}00062\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a74bd4941f9c7d6fe9d576dab7d2a27c1}{viewMyBookings}}(\textcolor{keywordtype}{char}\ *guest\_id);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00063}00063\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a8e32d00f91fbff5ee3b88556ef5524bf}{cancelBooking}}(\textcolor{keywordtype}{char}\ *guest\_id);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00064}00064\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_aee28baa7832be1d80850dd90b667fd70}{checkOut}}(\textcolor{keywordtype}{char}\ *guest\_id);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00065}00065\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a7098fdfb2d7cc68f2153653d514cab02}{adminMenu}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00066}00066\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_abada50931e9ce675001d7793f82efc5a}{addRoom}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00067}00067\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_aab3c57c869961c52aaf09dc90952e6d1}{updateRoom}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00068}00068\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a379059bcf266637b78e0fbb794604edc}{deleteRoom}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00069}00069\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a511ca768fd5cc8a514281c6ce6d0742b}{viewAllRooms}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00070}00070\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_aa4923c0bca212d2802bc8d590985623d}{viewAllBookings}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00071}00071\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a77e1bf75952a9e210551a12703b46a60}{viewGuestRecords}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00072}00072\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_ac90c448a8017a31b9c501e7837f3cb05}{applyDynamicPricing}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00073}00073\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_aae06a210e1a18e26380fbe6b19b993db}{generateReport}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00074}00074\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a9d7e8af417b6d543da691e9c0e2f6f9f}{clearScreen}}();}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00075}00075\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_a548181cf61adb053d53cb228c30b6bee}{printHeader}}(\textcolor{keywordtype}{char}\ *title);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00076}00076\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{hotel_8h_a4c3da1ea0cc2788590b40b1f6efdb231}{validateDate}}(\textcolor{keywordtype}{char}\ *date);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00077}\mbox{\hyperlink{hotel_8h_a2bc70074fd651e078431ad3736e7ceab}{00077}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{hotel_8h_a2bc70074fd651e078431ad3736e7ceab}{compareDates}}(\textcolor{keywordtype}{char}\ *date1,\ \textcolor{keywordtype}{char}\ *date2);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00078}00078\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{hotel_8h_a86b6517af2c5d04b9c857e9e5541ac45}{countNights}}(\textcolor{keywordtype}{char}\ *check\_in,\ \textcolor{keywordtype}{char}\ *check\_out);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00079}\mbox{\hyperlink{hotel_8h_af8c5bd365fc3eae0b1213447f39f941a}{00079}}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{hotel_8h_af8c5bd365fc3eae0b1213447f39f941a}{calculateTotal}}(\textcolor{keywordtype}{float}\ price,\ \textcolor{keywordtype}{int}\ nights);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00080}00080\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{hotel_8h_afa0a6a3a4c4b614ebc56da0006e9e9ce}{generateInvoice}}(\mbox{\hyperlink{struct_booking}{Booking}}\ booking);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00081}00081\ \textcolor{keywordtype}{char}*\ \mbox{\hyperlink{hotel_8h_a0776fd3d0c61528de483a3b291b3e522}{generateID}}(\textcolor{keywordtype}{char}\ type);}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00082}00082\ }
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00083}00083\ \textcolor{keyword}{extern}\ \mbox{\hyperlink{struct_guest}{Guest}}\ \mbox{\hyperlink{hotel_8h_a091cf57727f888eb32927c39df437392}{guests}}[\mbox{\hyperlink{hotel_8h_a412f32d8a9c1c74a762a26b8c56ca282}{MAX\_GUESTS}}];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00084}00084\ \textcolor{keyword}{extern}\ \mbox{\hyperlink{struct_room}{Room}}\ \mbox{\hyperlink{hotel_8h_a1d68a3ddb53e6f749e34edcb02934752}{rooms}}[\mbox{\hyperlink{hotel_8h_a251d94cd24a2ca3369fc3f8eca8c19ae}{MAX\_ROOMS}}];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00085}00085\ \textcolor{keyword}{extern}\ \mbox{\hyperlink{struct_booking}{Booking}}\ \mbox{\hyperlink{hotel_8h_a5b28746d739329cadcc85eb6ba7bda0b}{bookings}}[\mbox{\hyperlink{hotel_8h_a440e7db3ca42e4c1994242cbf6af5478}{MAX\_BOOKINGS}}];}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00086}00086\ \textcolor{keyword}{extern}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{hotel_8h_a02a6b6f4ceced7d83cb1a9e8bc5c8da7}{guest\_count}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00087}00087\ \textcolor{keyword}{extern}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{hotel_8h_aaed687bcd6ad217d776d1700ecbedd38}{room\_count}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00088}00088\ \textcolor{keyword}{extern}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{hotel_8h_abe72a1abc231320825cbc0646ae09880}{booking\_count}};}
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00089}00089\ }
+\DoxyCodeLine{\Hypertarget{hotel_8h_source_l00090}00090\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

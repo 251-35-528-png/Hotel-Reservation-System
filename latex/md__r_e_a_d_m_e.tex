@@ -1,0 +1,68 @@
+\chapter{Hotel Reservation Management System }
+\hypertarget{md__r_e_a_d_m_e}{}\label{md__r_e_a_d_m_e}\index{Hotel Reservation Management System@{Hotel Reservation Management System}}
+\label{md__r_e_a_d_m_e_autotoc_md0}%
+\Hypertarget{md__r_e_a_d_m_e_autotoc_md0}%
+\hypertarget{md__r_e_a_d_m_e_autotoc_md1}{}\doxysection{\texorpdfstring{Project Overview}{Project Overview}}\label{md__r_e_a_d_m_e_autotoc_md1}
+A complete hotel management system built in C for the Software Development Capstone Project.\hypertarget{md__r_e_a_d_m_e_autotoc_md2}{}\doxysection{\texorpdfstring{👥 Team Members}{👥 Team Members}}\label{md__r_e_a_d_m_e_autotoc_md2}
+
+\begin{DoxyEnumerate}
+\item {\bfseries{Ahsan Habib Adib}} (Team Leader) -\/ ID\+: 251-\/35-\/528
+\item {\bfseries{Asif Ahmed}} -\/ ID\+: 251-\/35-\/552
+\item {\bfseries{Tasfe Alam}} -\/ ID\+: 251-\/35-\/407
+\end{DoxyEnumerate}
+
+{\bfseries{Batch\+:}} 44 ~\newline
+ {\bfseries{Section\+:}} K1 ~\newline
+ {\bfseries{Course\+:}} SE 133 -\/ Software Development Capstone Project ~\newline
+ {\bfseries{Instructor\+:}} Khalid Masum ~\newline
+ {\bfseries{Group\+:}} Team 04\hypertarget{md__r_e_a_d_m_e_autotoc_md3}{}\doxysection{\texorpdfstring{Features}{Features}}\label{md__r_e_a_d_m_e_autotoc_md3}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md4}{}\doxysubsection{\texorpdfstring{Guest Features\+:}{Guest Features\+:}}\label{md__r_e_a_d_m_e_autotoc_md4}
+
+\begin{DoxyItemize}
+\item User registration and authentication
+\item Search available rooms by date
+\item Make reservations
+\item View booking history
+\item Cancel bookings
+\item Check-\/out with invoice generation
+\end{DoxyItemize}\hypertarget{md__r_e_a_d_m_e_autotoc_md5}{}\doxysubsection{\texorpdfstring{Admin Features\+:}{Admin Features\+:}}\label{md__r_e_a_d_m_e_autotoc_md5}
+
+\begin{DoxyItemize}
+\item Full room management (Add/\+Update/\+Delete)
+\item View all bookings and guest records
+\item Apply dynamic pricing strategies
+\item Generate comprehensive system reports
+\item Monitor occupancy and revenue
+\end{DoxyItemize}\hypertarget{md__r_e_a_d_m_e_autotoc_md6}{}\doxysection{\texorpdfstring{Technical Implementation}{Technical Implementation}}\label{md__r_e_a_d_m_e_autotoc_md6}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md7}{}\doxysubsection{\texorpdfstring{Files Structure\+:}{Files Structure\+:}}\label{md__r_e_a_d_m_e_autotoc_md7}
+Hotel-\/\+Reservation-\/\+System\+:
+\begin{DoxyItemize}
+\item \doxylink{hotel_8h}{hotel.\+h} "{} Header file with declarations "{}
+\item \doxylink{main_8c}{main.\+c} "{} Main program flow "{}
+\item \doxylink{auth_8c}{auth.\+c} "{} Authentication module "{}
+\item \doxylink{guest_8c}{guest.\+c} "{} Guest functionality "{}
+\item \doxylink{admin_8c}{admin.\+c} "{} Admin functionality "{}
+\item \doxylink{utils_8c}{utils.\+c} "{} Utility functions "{}
+\item \doxylink{file__ops_8c}{file\+\_\+ops.\+c} "{} File operations "{}
+\item Makefile "{} Build configuration "{}
+\item \doxylink{_r_e_a_d_m_e_8md}{README.\+md} "{} This file "{}
+\item guests.\+txt "{} Guest data (auto-\/generated) "{}
+\item rooms.\+txt "{} Room data (auto-\/generated) "{}
+\item bookings.\+txt "{} Booking data (auto-\/generated) "{}
+\end{DoxyItemize}\hypertarget{md__r_e_a_d_m_e_autotoc_md8}{}\doxysection{\texorpdfstring{Testing}{Testing}}\label{md__r_e_a_d_m_e_autotoc_md8}
+Comprehensive test cases have been documented and executed. ~\newline
+ See \href{test_cases.txt}{\texttt{test\+\_\+cases.\+txt}} for detailed test results.\hypertarget{md__r_e_a_d_m_e_autotoc_md9}{}\doxysubsection{\texorpdfstring{Test Coverage\+:}{Test Coverage\+:}}\label{md__r_e_a_d_m_e_autotoc_md9}
+
+\begin{DoxyItemize}
+\item Authentication (\doxylink{struct_guest}{Guest} \& Admin)
+\item \doxylink{struct_room}{Room} Management (CRUD operations)
+\item \doxylink{struct_booking}{Booking} Workflow (Search → Book → Cancel)
+\item Billing \& Invoicing
+\item Admin Reporting
+\item Data Persistence
+\item Error Handling
+\end{DoxyItemize}
+
+All 16 functional requirements have been successfully tested and verified.\hypertarget{md__r_e_a_d_m_e_autotoc_md10}{}\doxysection{\texorpdfstring{Compilation \& Execution}{Compilation \& Execution}}\label{md__r_e_a_d_m_e_autotoc_md10}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md11}{}\doxysubsection{\texorpdfstring{Using GCC\+:}{Using GCC\+:}}\label{md__r_e_a_d_m_e_autotoc_md11}
+\`{}\`{}\`{}bash gcc \doxylink{main_8c}{main.\+c} \doxylink{auth_8c}{auth.\+c} \doxylink{guest_8c}{guest.\+c} \doxylink{admin_8c}{admin.\+c} \doxylink{utils_8c}{utils.\+c} \doxylink{file__ops_8c}{file\+\_\+ops.\+c} -\/o hotel\+\_\+system 

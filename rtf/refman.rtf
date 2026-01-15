@@ -1,0 +1,4316 @@
+{\rtf1\ansi\ansicpg1252\uc1 \deff0\deflang1033\deflangfe1033
+{\fonttbl {\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman;}
+{\f1\fswiss\fcharset0\fprq2{\*\panose 020b0604020202020204}Arial;}
+{\f2\fmodern\fcharset0\fprq1{\*\panose 02070309020205020404}Courier New;}
+{\f3\froman\fcharset2\fprq2{\*\panose 05050102010706020507}Symbol;}
+}
+{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;\red255\green255\blue0;\red255\green255\blue255;\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0;\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;\red128\green128\blue128;\red192\green192\blue192;\red0\green128\blue0;\red96\green64\blue32;\rede0\green128\blue0;\red128\green0\blue0;\red128\green96\blue32;\red0\green32\blue128;\red0\green128\blue128;\red255\green0\blue255;\red0\green0\blue0;\red112\green0\blue112;\red255\green0\blue0;}
+{\stylesheet
+{\widctlpar\adjustright \fs20\cgrid \snext0 Normal;}
+{\paperw11900\paperh16840\margl1800\margr1800\margt1440\margb1440\gutter0\ltrsect}
+{\s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid \sbasedon0 \snext0 heading 1;}
+{\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid \sbasedon0 \snext0 heading 2;}
+{\s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid \sbasedon0 \snext0 heading 3;}
+{\s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid \sbasedon0 \snext0 heading 4;}{\*\cs10 \additive Default Paragraph Font;}
+{\s5\sb90\sa30\keepn\widctlpar\adjustright \b\f1\fs16\cgrid \sbasedon0 \snext0 heading 5;}{\*\cs10 \additive Default Paragraph Font;}
+{\s6\sb90\sa30\keepn\widctlpar\adjustright \b\f1\fs12\cgrid \sbasedon0 \snext0 heading 6;}{\*\cs10 \additive Default Paragraph Font;}
+{\s15\qc\sb240\sa60\widctlpar\outlinelevel0\adjustright \b\f1\fs32\kerning28\cgrid \sbasedon0 \snext15 Title;}
+{\s16\qc\sa60\widctlpar\outlinelevel1\adjustright \f1\cgrid \sbasedon0 \snext16 Subtitle;}
+{\s17\sa60\sb30\widctlpar\qj \fs22\cgrid \sbasedon0 \snext17 BodyText;}
+{\s18\widctlpar\fs22\cgrid \sbasedon0 \snext18 DenseText;}
+{\s28\widctlpar\tqc\tx4320\tqr\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext28 header;}
+{\s29\widctlpar\tqc\tx4320\tqr\tx8640\qr\adjustright \fs20\cgrid \sbasedon0 \snext29 footer;}
+{\s30\li360\sa60\sb120\keepn\widctlpar\adjustright \b\f1\fs20\cgrid \sbasedon0 \snext30 GroupHeader;}
+{\s40\li0\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext41 Code Example 0;}
+{\s41\li360\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext42 Code Example 1;}
+{\s42\li720\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext43 Code Example 2;}
+{\s43\li1080\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext44 Code Example 3;}
+{\s44\li1440\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext45 Code Example 4;}
+{\s45\li1800\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext46 Code Example 5;}
+{\s46\li2160\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext47 Code Example 6;}
+{\s47\li2520\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext48 Code Example 7;}
+{\s48\li2880\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext49 Code Example 8;}
+{\s49\li3240\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext50 Code Example 9;}
+{\s50\li3600\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext51 Code Example 10;}
+{\s51\li3960\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext52 Code Example 11;}
+{\s52\li4320\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext53 Code Example 12;}
+{\s53\li4680\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid \sbasedon0 \snext53 Code Example 13;}
+{\s60\li0\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext61 List Continue 0;}
+{\s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext62 List Continue 1;}
+{\s62\li720\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext63 List Continue 2;}
+{\s63\li1080\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext64 List Continue 3;}
+{\s64\li1440\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext65 List Continue 4;}
+{\s65\li1800\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext66 List Continue 5;}
+{\s66\li2160\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext67 List Continue 6;}
+{\s67\li2520\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext68 List Continue 7;}
+{\s68\li2880\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext69 List Continue 8;}
+{\s69\li3240\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext70 List Continue 9;}
+{\s70\li3600\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext71 List Continue 10;}
+{\s71\li3960\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext72 List Continue 11;}
+{\s72\li4320\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext73 List Continue 12;}
+{\s73\li4680\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid \sbasedon0 \snext73 List Continue 13;}
+{\s80\li0\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext81 DescContinue 0;}
+{\s81\li360\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext82 DescContinue 1;}
+{\s82\li720\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext83 DescContinue 2;}
+{\s83\li1080\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext84 DescContinue 3;}
+{\s84\li1440\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext85 DescContinue 4;}
+{\s85\li1800\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext86 DescContinue 5;}
+{\s86\li2160\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext87 DescContinue 6;}
+{\s87\li2520\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext88 DescContinue 7;}
+{\s88\li2880\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext89 DescContinue 8;}
+{\s89\li3240\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext90 DescContinue 9;}
+{\s90\li3600\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext91 DescContinue 10;}
+{\s91\li3960\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext92 DescContinue 11;}
+{\s92\li4320\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext93 DescContinue 12;}
+{\s93\li4680\widctlpar\ql\adjustright \fs20\cgrid \sbasedon0 \snext93 DescContinue 13;}
+{\s100\li0\sa30\sb30\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext101 LatexTOC 0;}
+{\s101\li360\sa27\sb27\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext102 LatexTOC 1;}
+{\s102\li720\sa24\sb24\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext103 LatexTOC 2;}
+{\s103\li1080\sa21\sb21\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext104 LatexTOC 3;}
+{\s104\li1440\sa18\sb18\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext105 LatexTOC 4;}
+{\s105\li1800\sa15\sb15\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext106 LatexTOC 5;}
+{\s106\li2160\sa12\sb12\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext107 LatexTOC 6;}
+{\s107\li2520\sa9\sb9\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext108 LatexTOC 7;}
+{\s108\li2880\sa6\sb6\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext109 LatexTOC 8;}
+{\s109\li3240\sa3\sb3\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext110 LatexTOC 9;}
+{\s110\li3600\sa3\sb3\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext111 LatexTOC 10;}
+{\s111\li3960\sa3\sb3\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext112 LatexTOC 11;}
+{\s112\li4320\sa3\sb3\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext113 LatexTOC 12;}
+{\s113\li4680\sa3\sb3\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid \sbasedon0 \snext113 LatexTOC 13;}
+{\s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext121 \sautoupd List Bullet 0;}
+{\s121\fi-360\li720\widctlpar\jclisttab\tx720{\*\pn \pnlvlbody\ilvl0\ls2\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext122 \sautoupd List Bullet 1;}
+{\s122\fi-360\li1080\widctlpar\jclisttab\tx1080{\*\pn \pnlvlbody\ilvl0\ls3\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext123 \sautoupd List Bullet 2;}
+{\s123\fi-360\li1440\widctlpar\jclisttab\tx1440{\*\pn \pnlvlbody\ilvl0\ls4\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext124 \sautoupd List Bullet 3;}
+{\s124\fi-360\li1800\widctlpar\jclisttab\tx1800{\*\pn \pnlvlbody\ilvl0\ls5\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext125 \sautoupd List Bullet 4;}
+{\s125\fi-360\li2160\widctlpar\jclisttab\tx2160{\*\pn \pnlvlbody\ilvl0\ls6\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext126 \sautoupd List Bullet 5;}
+{\s126\fi-360\li2520\widctlpar\jclisttab\tx2520{\*\pn \pnlvlbody\ilvl0\ls7\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext127 \sautoupd List Bullet 6;}
+{\s127\fi-360\li2880\widctlpar\jclisttab\tx2880{\*\pn \pnlvlbody\ilvl0\ls8\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext128 \sautoupd List Bullet 7;}
+{\s128\fi-360\li3240\widctlpar\jclisttab\tx3240{\*\pn \pnlvlbody\ilvl0\ls9\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext129 \sautoupd List Bullet 8;}
+{\s129\fi-360\li3600\widctlpar\jclisttab\tx3600{\*\pn \pnlvlbody\ilvl0\ls10\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext130 \sautoupd List Bullet 9;}
+{\s130\fi-360\li3960\widctlpar\jclisttab\tx3960{\*\pn \pnlvlbody\ilvl0\ls11\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext131 \sautoupd List Bullet 10;}
+{\s131\fi-360\li4320\widctlpar\jclisttab\tx4320{\*\pn \pnlvlbody\ilvl0\ls12\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext132 \sautoupd List Bullet 11;}
+{\s132\fi-360\li4680\widctlpar\jclisttab\tx4680{\*\pn \pnlvlbody\ilvl0\ls13\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext133 \sautoupd List Bullet 12;}
+{\s133\fi-360\li5040\widctlpar\jclisttab\tx5040{\*\pn \pnlvlbody\ilvl0\ls14\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid \sbasedon0 \snext133 \sautoupd List Bullet 13;}
+{\s140\fi-360\li360\widctlpar\fs20\cgrid \sbasedon0 \snext141 \sautoupd List Enum 0;}
+{\s141\fi-360\li720\widctlpar\fs20\cgrid \sbasedon0 \snext142 \sautoupd List Enum 1;}
+{\s142\fi-360\li1080\widctlpar\fs20\cgrid \sbasedon0 \snext143 \sautoupd List Enum 2;}
+{\s143\fi-360\li1440\widctlpar\fs20\cgrid \sbasedon0 \snext144 \sautoupd List Enum 3;}
+{\s144\fi-360\li1800\widctlpar\fs20\cgrid \sbasedon0 \snext145 \sautoupd List Enum 4;}
+{\s145\fi-360\li2160\widctlpar\fs20\cgrid \sbasedon0 \snext146 \sautoupd List Enum 5;}
+{\s146\fi-360\li2520\widctlpar\fs20\cgrid \sbasedon0 \snext147 \sautoupd List Enum 6;}
+{\s147\fi-360\li2880\widctlpar\fs20\cgrid \sbasedon0 \snext148 \sautoupd List Enum 7;}
+{\s148\fi-360\li3240\widctlpar\fs20\cgrid \sbasedon0 \snext149 \sautoupd List Enum 8;}
+{\s149\fi-360\li3600\widctlpar\fs20\cgrid \sbasedon0 \snext150 \sautoupd List Enum 9;}
+{\s150\fi-360\li3960\widctlpar\fs20\cgrid \sbasedon0 \snext151 \sautoupd List Enum 10;}
+{\s151\fi-360\li4320\widctlpar\fs20\cgrid \sbasedon0 \snext152 \sautoupd List Enum 11;}
+{\s152\fi-360\li4680\widctlpar\fs20\cgrid \sbasedon0 \snext153 \sautoupd List Enum 12;}
+{\s153\fi-360\li5040\widctlpar\fs20\cgrid \sbasedon0 \snext153 \sautoupd List Enum 13;}
+}
+{\*\listtable
+{\list\listtemplateid1
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u8226 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li360 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9702 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li720 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9642 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1080 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u8226 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1440 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9702 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1800 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9642 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2160 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u8662 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2520 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9702 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2880 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9642 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li3600 }
+\listid1}
+{\list\listtemplateid2
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li360 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li720 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1080 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1440 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1800 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2160 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2520 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2880 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9744 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li3600 }
+\listid2}
+{\list\listtemplateid3
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li360 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li720 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1080 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1440 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li1800 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2160 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2520 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li2880 }
+{ \listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9746 ?;}{\levelnumbers;}\f8\dbch\af3\fi-360\li3600 }
+\listid3}
+}
+{\listoverridetable
+{\listoverride\listid1\listoverridecount0\ls1}
+{\listoverride\listid2\listoverridecount0\ls2}
+{\listoverride\listid3\listoverridecount0\ls3}
+}
+{\info 
+{\title {\comment My Project }My Project}
+{\comment Generated by doxygen 1.15.0.}
+}\pard\plain 
+\sectd\pgnlcrm
+{\footer \s29\widctlpar\tqc\tx4320\tqr\tx8640\qr\adjustright \fs20\cgrid {\chpgn}}
+\pard\plain \s16\qc\sa60\widctlpar\outlinelevel1\adjustright \f1\cgrid 
+\vertalc\qc\par\par\par\par\par\par\par
+\pard\plain \s15\qc\sb240\sa60\widctlpar\outlinelevel0\adjustright \b\f1\fs32\kerning28\cgrid 
+{\field\fldedit {\*\fldinst TITLE \\*MERGEFORMAT}{\fldrslt My Project}}\par
+\pard\plain \s16\qc\sa60\widctlpar\outlinelevel1\adjustright \f1\cgrid 
+\par
+\par\par\par\par\par\par\par\par\par\par\par\par
+\pard\plain \s16\qc\sa60\widctlpar\outlinelevel1\adjustright \f1\cgrid 
+{\field\fldedit {\*\fldinst AUTHOR \\*MERGEFORMAT}{\fldrslt AUTHOR}}\par
+Version \par\page\page\vertalt
+\pard\plain 
+\s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid Table of Contents\par
+\pard\plain \par
+{\field\fldedit {\*\fldinst TOC \\f \\*MERGEFORMAT}{\fldrslt Table of contents}}\par
+\pard\plain 
+\sect \sbkpage \pgndec \pgnrestart
+\sect \sectd \sbknone
+{\footer \s29\widctlpar\tqc\tx4320\tqr\tx8640\qr\adjustright \fs20\cgrid {\chpgn}}
+\par \pard\plain 
+\par \pard\plain 
+\pard\plain \s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid 
+{\s17\sa60\sb30\widctlpar\qj \fs22\cgrid 
+Hotel Reservation Management System }\par \pard\plain 
+{\tc\tcl1 \v Hotel Reservation Management System}
+{\xe \v Hotel Reservation Management System}
+{\bkmkstart AAAAAAAAEF}
+{\bkmkend AAAAAAAAEF}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid {\s17\sa60\sb30\widctlpar\qj \fs22\cgrid 
+{\bkmkstart AAAAAAAAEG}
+{\bkmkend AAAAAAAAEG}
+\par
+{\bkmkstart AAAAAAAAEH}
+{\bkmkend AAAAAAAAEH}
+{{\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Project Overview
+\par}
+{\tc\tcl2 \v Project Overview}
+A complete hotel management system built in C for the Software Development Capstone Project.\par}
+{\bkmkstart AAAAAAAAEI}
+{\bkmkend AAAAAAAAEI}
+{{\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\'F0\'9F\'91\'A5 Team Members
+\par}
+{\tc\tcl2 \v \'F0\'9F\'91\'A5 Team Members}
+{
+\par
+\pard\plain \s140\fi-360\li360\widctlpar\fs20\cgrid 
+1.\tab {\b Ahsan Habib Adib}  (Team Leader) - ID: 251-35-528\par
+\pard\plain \s140\fi-360\li360\widctlpar\fs20\cgrid 
+2.\tab {\b Asif Ahmed}  - ID: 251-35-552\par
+\pard\plain \s140\fi-360\li360\widctlpar\fs20\cgrid 
+3.\tab {\b Tasfe Alam}  - ID: 251-35-407\par}
+\par
+{\b Batch:}  44 \par
+ {\b Section:}  K1 \par
+ {\b Course:}  SE 133 - Software Development Capstone Project \par
+ {\b Instructor:}  Khalid Masum \par
+ {\b Group:}  Team 04\par}
+{\bkmkstart AAAAAAAAEJ}
+{\bkmkend AAAAAAAAEJ}
+{{\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Features
+\par}
+{\tc\tcl2 \v Features}
+{\bkmkstart AAAAAAAAEK}
+{\bkmkend AAAAAAAAEK}
+{{\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Guest Features:
+\par}
+{\tc\tcl3 \v Guest Features:}
+{
+\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+User registration and authentication\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Search available rooms by date\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Make reservations\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+View booking history\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Cancel bookings\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Check-out with invoice generation\par}
+\par
+\par}
+{\bkmkstart AAAAAAAAEL}
+{\bkmkend AAAAAAAAEL}
+{{\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Admin Features:
+\par}
+{\tc\tcl3 \v Admin Features:}
+{
+\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Full room management (Add/Update/Delete)\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+View all bookings and guest records\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Apply dynamic pricing strategies\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Generate comprehensive system reports\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Monitor occupancy and revenue\par}
+\par
+\par}
+\par}
+{\bkmkstart AAAAAAAAEM}
+{\bkmkend AAAAAAAAEM}
+{{\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Technical Implementation
+\par}
+{\tc\tcl2 \v Technical Implementation}
+{\bkmkstart AAAAAAAAEN}
+{\bkmkend AAAAAAAAEN}
+{{\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Files Structure:
+\par}
+{\tc\tcl3 \v Files Structure:}
+Hotel-Reservation-System:{
+\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b hotel.h} " Header file with declarations "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b main.c} " Main program flow "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b auth.c} " Authentication module "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b guest.c} " Guest functionality "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b admin.c} " Admin functionality "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b utils.c} " Utility functions "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b file_ops.c} " File operations "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Makefile " Build configuration "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b README.md} " This file "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+guests.txt " Guest data (auto-generated) "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+rooms.txt " Room data (auto-generated) "\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+bookings.txt " Booking data (auto-generated) "\par}
+\par
+\par}
+\par}
+{\bkmkstart AAAAAAAAEO}
+{\bkmkend AAAAAAAAEO}
+{{\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Testing
+\par}
+{\tc\tcl2 \v Testing}
+Comprehensive test cases have been documented and executed. \par
+ See {\f2 test_cases.txt} for detailed test results.\par
+{\bkmkstart AAAAAAAAEP}
+{\bkmkend AAAAAAAAEP}
+{{\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Test Coverage:
+\par}
+{\tc\tcl3 \v Test Coverage:}
+{
+\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Authentication ({\b Guest} & Admin)\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b Room} Management (CRUD operations)\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+{\b Booking} Workflow (Search \'E2\'86\'92 Book \'E2\'86\'92 Cancel)\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Billing & Invoicing\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Admin Reporting\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Data Persistence\par
+\pard\plain {\*\hyphen2\hyphlead2\hyphtrail2\hyphmax0}\nowidctlpar\cf0\hich\af0\langfe2052\dbch\af0\afs24\lang1081\loch\f0\fs24\lang1033{\listtext\pard\plain \hich\af3\dbch\af3\loch\f8 \'01\u8226\tab}\ilvl0\ls1 \li0\ri0\lin0\rin0\fi-360\tx360\li360\ri0\lin360\rin0\fi-360\kerning1\hich\af4\dbch\af5\rtlch \ltrch\loch\fs20
+Error Handling\par}
+\par
+All 16 functional requirements have been successfully tested and verified.\par}
+\par}
+{\bkmkstart AAAAAAAAEQ}
+{\bkmkend AAAAAAAAEQ}
+{{\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Compilation & Execution
+\par}
+{\tc\tcl2 \v Compilation & Execution}
+{\bkmkstart AAAAAAAAER}
+{\bkmkend AAAAAAAAER}
+{{\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Using GCC:
+\par}
+{\tc\tcl3 \v Using GCC:}
+```bash gcc {\b main.c} {\b auth.c} {\b guest.c} {\b admin.c} {\b utils.c} {\b file_ops.c} -o hotel_system \par}
+\par}
+}}
+
+\pard\plain \sect\sbkpage
+\s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid 
+Data Structure Index\par \pard\plain 
+{\tc \v Data Structure Index}
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Data Structures\par \pard\plain 
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Here are the data structures with brief descriptions:}
+{
+\par
+\pard\plain \s101\li360\sa27\sb27\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid 
+{\b {\b Booking} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAAES \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+{\b {\b Guest} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAAFF \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+{\b {\b Room} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAAFM \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+\par}
+\pard\plain \sect\sbkpage
+\s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid 
+File Index\par \pard\plain 
+{\tc \v File Index}
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+File List\par \pard\plain 
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Here is a list of all files with brief descriptions:}
+{
+\par
+\pard\plain \s101\li360\sa27\sb27\widctlpar\tqr\tldot\tx8640\adjustright \fs20\cgrid 
+{\b {\b admin.c} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAAAH \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+{\b {\b auth.c} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAAAS \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+{\b {\b file_ops.c} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAAAY \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+{\b {\b guest.c} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAABG \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+{\b {\b hotel.h} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAABO \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+{\b {\b main.c} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAADL \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+{\b {\b utils.c} } \tab {\field\fldedit {\*\fldinst PAGEREF AAAAAAAADW \\*MERGEFORMAT}{\fldrslt pagenum}}
+\par
+\par}
+\pard\plain \sect\sbkpage
+\s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid 
+Data Structure Documentation{\tc \v Data Structure Documentation}
+\par \pard\plain 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Booking Struct Reference\par \pard\plain 
+{\tc\tcl2 \v Booking}
+{\xe \v Booking}
+{\bkmkstart AAAAAAAAES}
+{\bkmkend AAAAAAAAES}
+\par
+{
+{\f2 #include <hotel.h>}}\par
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Data Fields\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b booking_id} [10]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b guest_id} [10]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b room_id}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b check_in} [11]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b check_out} [11]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b nights}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+float {\b room_charge}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+float {\b tax}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+float {\b total_amount}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b is_cancelled}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b status} [20]\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Detailed Description\par
+\pard\plain 
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid {
+Definition at line {\b 35} of file {\b hotel.h}.}\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAAET}
+{\bkmkend AAAAAAAAET}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Field Documentation\par
+\pard\plain 
+{\xe \v booking_id\:Booking}
+{\xe \v Booking\:booking_id}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char booking_id[10]}}
+\par
+{\bkmkstart AAAAAAAAEU}
+{\bkmkend AAAAAAAAEU}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 36} of file {\b hotel.h}.}\par
+}
+{\xe \v check_in\:Booking}
+{\xe \v Booking\:check_in}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char check_in[11]}}
+\par
+{\bkmkstart AAAAAAAAEV}
+{\bkmkend AAAAAAAAEV}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 39} of file {\b hotel.h}.}\par
+}
+{\xe \v check_out\:Booking}
+{\xe \v Booking\:check_out}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char check_out[11]}}
+\par
+{\bkmkstart AAAAAAAAEW}
+{\bkmkend AAAAAAAAEW}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 40} of file {\b hotel.h}.}\par
+}
+{\xe \v guest_id\:Booking}
+{\xe \v Booking\:guest_id}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char guest_id[10]}}
+\par
+{\bkmkstart AAAAAAAAEX}
+{\bkmkend AAAAAAAAEX}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 37} of file {\b hotel.h}.}\par
+}
+{\xe \v is_cancelled\:Booking}
+{\xe \v Booking\:is_cancelled}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int is_cancelled}}
+\par
+{\bkmkstart AAAAAAAAEY}
+{\bkmkend AAAAAAAAEY}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 45} of file {\b hotel.h}.}\par
+}
+{\xe \v nights\:Booking}
+{\xe \v Booking\:nights}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int nights}}
+\par
+{\bkmkstart AAAAAAAAEZ}
+{\bkmkend AAAAAAAAEZ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 41} of file {\b hotel.h}.}\par
+}
+{\xe \v room_charge\:Booking}
+{\xe \v Booking\:room_charge}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+float room_charge}}
+\par
+{\bkmkstart AAAAAAAAFA}
+{\bkmkend AAAAAAAAFA}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 42} of file {\b hotel.h}.}\par
+}
+{\xe \v room_id\:Booking}
+{\xe \v Booking\:room_id}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int room_id}}
+\par
+{\bkmkstart AAAAAAAAFB}
+{\bkmkend AAAAAAAAFB}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 38} of file {\b hotel.h}.}\par
+}
+{\xe \v status\:Booking}
+{\xe \v Booking\:status}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char status[20]}}
+\par
+{\bkmkstart AAAAAAAAFC}
+{\bkmkend AAAAAAAAFC}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 46} of file {\b hotel.h}.}\par
+}
+{\xe \v tax\:Booking}
+{\xe \v Booking\:tax}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+float tax}}
+\par
+{\bkmkstart AAAAAAAAFD}
+{\bkmkend AAAAAAAAFD}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 43} of file {\b hotel.h}.}\par
+}
+{\xe \v total_amount\:Booking}
+{\xe \v Booking\:total_amount}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+float total_amount}}
+\par
+{\bkmkstart AAAAAAAAFE}
+{\bkmkend AAAAAAAAFE}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 44} of file {\b hotel.h}.}\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+The documentation for this struct was generated from the following file:{\par
+\pard\plain \s121\fi-360\li720\widctlpar\jclisttab\tx720{\*\pn \pnlvlbody\ilvl0\ls2\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b hotel.h}}\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Guest Struct Reference\par \pard\plain 
+{\tc\tcl2 \v Guest}
+{\xe \v Guest}
+{\bkmkstart AAAAAAAAFF}
+{\bkmkend AAAAAAAAFF}
+\par
+{
+{\f2 #include <hotel.h>}}\par
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Data Fields\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b guest_id} [10]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b name} [50]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b email} [100]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b phone} [15]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b password} [20]\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Detailed Description\par
+\pard\plain 
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid {
+Definition at line {\b 17} of file {\b hotel.h}.}\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAAFG}
+{\bkmkend AAAAAAAAFG}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Field Documentation\par
+\pard\plain 
+{\xe \v email\:Guest}
+{\xe \v Guest\:email}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char email[100]}}
+\par
+{\bkmkstart AAAAAAAAFH}
+{\bkmkend AAAAAAAAFH}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 20} of file {\b hotel.h}.}\par
+}
+{\xe \v guest_id\:Guest}
+{\xe \v Guest\:guest_id}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char guest_id[10]}}
+\par
+{\bkmkstart AAAAAAAAFI}
+{\bkmkend AAAAAAAAFI}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 18} of file {\b hotel.h}.}\par
+}
+{\xe \v name\:Guest}
+{\xe \v Guest\:name}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char name[50]}}
+\par
+{\bkmkstart AAAAAAAAFJ}
+{\bkmkend AAAAAAAAFJ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 19} of file {\b hotel.h}.}\par
+}
+{\xe \v password\:Guest}
+{\xe \v Guest\:password}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char password[20]}}
+\par
+{\bkmkstart AAAAAAAAFK}
+{\bkmkend AAAAAAAAFK}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 22} of file {\b hotel.h}.}\par
+}
+{\xe \v phone\:Guest}
+{\xe \v Guest\:phone}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char phone[15]}}
+\par
+{\bkmkstart AAAAAAAAFL}
+{\bkmkend AAAAAAAAFL}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 21} of file {\b hotel.h}.}\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+The documentation for this struct was generated from the following file:{\par
+\pard\plain \s121\fi-360\li720\widctlpar\jclisttab\tx720{\*\pn \pnlvlbody\ilvl0\ls2\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b hotel.h}}\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+Room Struct Reference\par \pard\plain 
+{\tc\tcl2 \v Room}
+{\xe \v Room}
+{\bkmkstart AAAAAAAAFM}
+{\bkmkend AAAAAAAAFM}
+\par
+{
+{\f2 #include <hotel.h>}}\par
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Data Fields\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b room_id}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b type} [20]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+float {\b price}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b is_available}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b booked_by} [10]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b check_in} [11]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char {\b check_out} [11]\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Detailed Description\par
+\pard\plain 
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid {
+Definition at line {\b 25} of file {\b hotel.h}.}\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAAFN}
+{\bkmkend AAAAAAAAFN}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Field Documentation\par
+\pard\plain 
+{\xe \v booked_by\:Room}
+{\xe \v Room\:booked_by}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char booked_by[10]}}
+\par
+{\bkmkstart AAAAAAAAFO}
+{\bkmkend AAAAAAAAFO}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 30} of file {\b hotel.h}.}\par
+}
+{\xe \v check_in\:Room}
+{\xe \v Room\:check_in}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char check_in[11]}}
+\par
+{\bkmkstart AAAAAAAAFP}
+{\bkmkend AAAAAAAAFP}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 31} of file {\b hotel.h}.}\par
+}
+{\xe \v check_out\:Room}
+{\xe \v Room\:check_out}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char check_out[11]}}
+\par
+{\bkmkstart AAAAAAAAFQ}
+{\bkmkend AAAAAAAAFQ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 32} of file {\b hotel.h}.}\par
+}
+{\xe \v is_available\:Room}
+{\xe \v Room\:is_available}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int is_available}}
+\par
+{\bkmkstart AAAAAAAAFR}
+{\bkmkend AAAAAAAAFR}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 29} of file {\b hotel.h}.}\par
+}
+{\xe \v price\:Room}
+{\xe \v Room\:price}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+float price}}
+\par
+{\bkmkstart AAAAAAAAFS}
+{\bkmkend AAAAAAAAFS}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 28} of file {\b hotel.h}.}\par
+}
+{\xe \v room_id\:Room}
+{\xe \v Room\:room_id}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int room_id}}
+\par
+{\bkmkstart AAAAAAAAFT}
+{\bkmkend AAAAAAAAFT}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 26} of file {\b hotel.h}.}\par
+}
+{\xe \v type\:Room}
+{\xe \v Room\:type}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char type[20]}}
+\par
+{\bkmkstart AAAAAAAAFU}
+{\bkmkend AAAAAAAAFU}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 27} of file {\b hotel.h}.}\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+The documentation for this struct was generated from the following file:{\par
+\pard\plain \s121\fi-360\li720\widctlpar\jclisttab\tx720{\*\pn \pnlvlbody\ilvl0\ls2\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b hotel.h}}
+\pard\plain \sect\sbkpage
+\s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid 
+File Documentation{\tc \v File Documentation}
+\par \pard\plain 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+admin.c File Reference\par \pard\plain 
+{\tc\tcl2 \v admin.c}
+{\xe \v admin.c}
+{\bkmkstart AAAAAAAAAH}
+{\bkmkend AAAAAAAAAH}
+{
+\pard\plain \s18\widctlpar\fs22\cgrid {\f2 #include "hotel.h"}\par
+}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Include dependency graph for admin.c:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c__incl.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Functions\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b adminMenu} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b addRoom} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b viewAllRooms} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b updateRoom} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b deleteRoom} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b viewAllBookings} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b viewGuestRecords} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b applyDynamicPricing} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b generateReport} ()\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAAAI}
+{\bkmkend AAAAAAAAAI}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Function Documentation\par
+\pard\plain 
+{\xe \v addRoom\:admin.c}
+{\xe \v admin.c\:addRoom}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void addRoom ()}}
+\par
+{\bkmkstart AAAAAAAAAJ}
+{\bkmkend AAAAAAAAAJ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 46} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_abada50931e9ce675001d7793f82efc5a_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_abada50931e9ce675001d7793f82efc5a_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v adminMenu\:admin.c}
+{\xe \v admin.c\:adminMenu}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void adminMenu ()}}
+\par
+{\bkmkstart AAAAAAAAAK}
+{\bkmkend AAAAAAAAAK}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_a7098fdfb2d7cc68f2153653d514cab02_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_a7098fdfb2d7cc68f2153653d514cab02_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v applyDynamicPricing\:admin.c}
+{\xe \v admin.c\:applyDynamicPricing}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void applyDynamicPricing ()}}
+\par
+{\bkmkstart AAAAAAAAAL}
+{\bkmkend AAAAAAAAAL}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 399} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_ac90c448a8017a31b9c501e7837f3cb05_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_ac90c448a8017a31b9c501e7837f3cb05_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v deleteRoom\:admin.c}
+{\xe \v admin.c\:deleteRoom}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void deleteRoom ()}}
+\par
+{\bkmkstart AAAAAAAAAM}
+{\bkmkend AAAAAAAAAM}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 227} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_a379059bcf266637b78e0fbb794604edc_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_a379059bcf266637b78e0fbb794604edc_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v generateReport\:admin.c}
+{\xe \v admin.c\:generateReport}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void generateReport ()}}
+\par
+{\bkmkstart AAAAAAAAAN}
+{\bkmkend AAAAAAAAAN}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 529} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_aae06a210e1a18e26380fbe6b19b993db_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_aae06a210e1a18e26380fbe6b19b993db_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v updateRoom\:admin.c}
+{\xe \v admin.c\:updateRoom}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void updateRoom ()}}
+\par
+{\bkmkstart AAAAAAAAAO}
+{\bkmkend AAAAAAAAAO}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 138} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_aab3c57c869961c52aaf09dc90952e6d1_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_aab3c57c869961c52aaf09dc90952e6d1_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v viewAllBookings\:admin.c}
+{\xe \v admin.c\:viewAllBookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void viewAllBookings ()}}
+\par
+{\bkmkstart AAAAAAAAAP}
+{\bkmkend AAAAAAAAAP}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 293} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_aa4923c0bca212d2802bc8d590985623d_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_aa4923c0bca212d2802bc8d590985623d_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v viewAllRooms\:admin.c}
+{\xe \v admin.c\:viewAllRooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void viewAllRooms ()}}
+\par
+{\bkmkstart AAAAAAAAAQ}
+{\bkmkend AAAAAAAAAQ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 104} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_a511ca768fd5cc8a514281c6ce6d0742b_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_a511ca768fd5cc8a514281c6ce6d0742b_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v viewGuestRecords\:admin.c}
+{\xe \v admin.c\:viewGuestRecords}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void viewGuestRecords ()}}
+\par
+{\bkmkstart AAAAAAAAAR}
+{\bkmkend AAAAAAAAAR}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 349} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_a77e1bf75952a9e210551a12703b46a60_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "admin_8c_a77e1bf75952a9e210551a12703b46a60_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+admin.c\par \pard\plain 
+{\bkmkstart AAAAAAAAAA}
+{\bkmkend AAAAAAAAAA}
+Go to the documentation of this file.\par
+{
+\par
+\pard\plain \s40\li0\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid 00001 {\cf21 #include "hotel.h"}\par
+00002 \par
+00003 {\cf18 void} adminMenu() \{\par
+00004     {\cf18 int} choice;\par
+00005     \par
+00006     {\cf19 do} \{\par
+00007         clearScreen();\par
+00008         printHeader({\cf22 "ADMINISTRATION PANEL"});\par
+00009         \par
+00010         printf({\cf22 "1. View All Rooms\\n"});\par
+00011         printf({\cf22 "2. Add New Room\\n"});\par
+00012         printf({\cf22 "3. Update Room Details\\n"});\par
+00013         printf({\cf22 "4. Delete Room\\n"});\par
+00014         printf({\cf22 "5. View All Bookings\\n"});\par
+00015         printf({\cf22 "6. View Guest Records\\n"});\par
+00016         printf({\cf22 "7. Apply Dynamic Pricing\\n"});\par
+00017         printf({\cf22 "8. Generate Reports\\n"});\par
+00018         printf({\cf22 "9. Logout\\n"});\par
+00019         printf({\cf22 "Enter your choice: "});\par
+00020         \par
+00021         {\cf19 if}(scanf({\cf22 "%d"}, &choice) != 1) \{\par
+00022             printf({\cf22 "Invalid input!\\n"});\par
+00023             {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00024             {\cf19 continue};\par
+00025         \}\par
+00026         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00027         \par
+00028         {\cf19 switch}(choice) \{\par
+00029             {\cf19 case} 1: viewAllRooms(); {\cf19 break};\par
+00030             {\cf19 case} 2: addRoom(); {\cf19 break};\par
+00031             {\cf19 case} 3: updateRoom(); {\cf19 break};\par
+00032             {\cf19 case} 4: deleteRoom(); {\cf19 break};\par
+00033             {\cf19 case} 5: viewAllBookings(); {\cf19 break};\par
+00034             {\cf19 case} 6: viewGuestRecords(); {\cf19 break};\par
+00035             {\cf19 case} 7: applyDynamicPricing(); {\cf19 break};\par
+00036             {\cf19 case} 8: generateReport(); {\cf19 break};\par
+00037             {\cf19 case} 9: logout(); {\cf19 return};\par
+00038             {\cf19 default}: \par
+00039                 printf({\cf22 "Invalid choice!\\n"});\par
+00040                 printf({\cf22 "Press Enter to continue..."});\par
+00041                 getchar();\par
+00042         \}\par
+00043     \} {\cf19 while}(1);\par
+00044 \}\par
+00045 \par
+00046 {\cf18 void} addRoom() \{\par
+00047     Room new_room;\par
+00048     \par
+00049     clearScreen();\par
+00050     printHeader({\cf22 "ADD NEW ROOM"});\par
+00051     \par
+00052     printf({\cf22 "Enter Room ID: "});\par
+00053     {\cf19 if}(scanf({\cf22 "%d"}, &new_room.room_id) != 1) \{\par
+00054         printf({\cf22 "Invalid input!\\n"});\par
+00055         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00056         {\cf19 return};\par
+00057     \}\par
+00058     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00059     \par
+00060     {\cf20 // Check if room exists}\par
+00061     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00062         {\cf19 if}(rooms[i].room_id == new_room.room_id) \{\par
+00063             printf({\cf22 "Room ID %d already exists!\\n"}, new_room.room_id);\par
+00064             printf({\cf22 "Press Enter to continue..."});\par
+00065             getchar();\par
+00066             {\cf19 return};\par
+00067         \}\par
+00068     \}\par
+00069     \par
+00070     printf({\cf22 "Enter room type (Single/Double/Suite): "});\par
+00071     fgets(new_room.type, 20, stdin);\par
+00072     new_room.type[strcspn(new_room.type, {\cf22 "\\n"})] = 0;\par
+00073     \par
+00074     printf({\cf22 "Enter price per night: "});\par
+00075     {\cf19 if}(scanf({\cf22 "%f"}, &new_room.price) != 1) \{\par
+00076         printf({\cf22 "Invalid price!\\n"});\par
+00077         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00078         {\cf19 return};\par
+00079     \}\par
+00080     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00081     \par
+00082     new_room.is_available = 1;\par
+00083     strcpy(new_room.booked_by, {\cf22 ""});\par
+00084     strcpy(new_room.check_in, {\cf22 ""});\par
+00085     strcpy(new_room.check_out, {\cf22 ""});\par
+00086     \par
+00087     {\cf19 if}(room_count < MAX_ROOMS) \{\par
+00088         rooms[room_count] = new_room;\par
+00089         room_count++;\par
+00090         saveRooms();\par
+00091         \par
+00092         printf({\cf22 "\\n=== Room Added Successfully! ===\\n"});\par
+00093         printf({\cf22 "Room ID: %d\\n"}, new_room.room_id);\par
+00094         printf({\cf22 "Type: %s\\n"}, new_room.type);\par
+00095         printf({\cf22 "Price: $%.2f per night\\n"}, new_room.price);\par
+00096     \} {\cf19 else} \{\par
+00097         printf({\cf22 "\\nMaximum room limit reached!\\n"});\par
+00098     \}\par
+00099     \par
+00100     printf({\cf22 "Press Enter to continue..."});\par
+00101     getchar();\par
+00102 \}\par
+00103 \par
+00104 {\cf18 void} viewAllRooms() \{\par
+00105     clearScreen();\par
+00106     printHeader({\cf22 "ALL ROOMS"});\par
+00107     \par
+00108     printf({\cf22 "Total Rooms: %d\\n\\n"}, room_count);\par
+00109     \par
+00110     {\cf19 if}(room_count == 0) \{\par
+00111         printf({\cf22 "No rooms available. Add rooms first.\\n"});\par
+00112     \} {\cf19 else} \{\par
+00113         printf({\cf22 "%-10s %-15s %-15s %-15s %-15s\\n"}, \par
+00114                {\cf22 "Room ID"}, {\cf22 "Type"}, {\cf22 "Price/Night"}, {\cf22 "Status"}, {\cf22 "Booked By"});\par
+00115         printf({\cf22 "----------------------------------------------------------------\\n"});\par
+00116         \par
+00117         {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00118             printf({\cf22 "%-10d %-15s $%-14.2f %-15s %-15s\\n"},\par
+00119                    rooms[i].room_id,\par
+00120                    rooms[i].type,\par
+00121                    rooms[i].price,\par
+00122                    rooms[i].is_available ? {\cf22 "Available"} : {\cf22 "Booked"},\par
+00123                    rooms[i].is_available ? {\cf22 "-"} : rooms[i].booked_by);\par
+00124         \}\par
+00125         \par
+00126         {\cf20 // Statistics}\par
+00127         {\cf18 int} available = 0;\par
+00128         {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00129             {\cf19 if}(rooms[i].is_available) available++;\par
+00130         \}\par
+00131         printf({\cf22 "\\nAvailable: %d | Booked: %d\\n"}, available, room_count - available);\par
+00132     \}\par
+00133     \par
+00134     printf({\cf22 "\\nPress Enter to continue..."});\par
+00135     getchar();\par
+00136 \}\par
+00137 \par
+00138 {\cf18 void} updateRoom() \{\par
+00139     clearScreen();\par
+00140     printHeader({\cf22 "UPDATE ROOM"});\par
+00141     \par
+00142     {\cf19 if}(room_count == 0) \{\par
+00143         printf({\cf22 "No rooms to update. Add rooms first.\\n"});\par
+00144         printf({\cf22 "Press Enter to continue..."});\par
+00145         getchar();\par
+00146         {\cf19 return};\par
+00147     \}\par
+00148     \par
+00149     viewAllRooms();\par
+00150     \par
+00151     printf({\cf22 "\\nEnter Room ID to update: "});\par
+00152     {\cf18 int} room_id;\par
+00153     {\cf19 if}(scanf({\cf22 "%d"}, &room_id) != 1) \{\par
+00154         printf({\cf22 "Invalid input!\\n"});\par
+00155         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00156         {\cf19 return};\par
+00157     \}\par
+00158     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00159     \par
+00160     {\cf18 int} found = -1;\par
+00161     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00162         {\cf19 if}(rooms[i].room_id == room_id) \{\par
+00163             found = i;\par
+00164             {\cf19 break};\par
+00165         \}\par
+00166     \}\par
+00167     \par
+00168     {\cf19 if}(found == -1) \{\par
+00169         printf({\cf22 "Room ID %d not found!\\n"}, room_id);\par
+00170         printf({\cf22 "Press Enter to continue..."});\par
+00171         getchar();\par
+00172         {\cf19 return};\par
+00173     \}\par
+00174     \par
+00175     printf({\cf22 "\\nCurrent details of Room %d:\\n"}, room_id);\par
+00176     printf({\cf22 "Type: %s\\n"}, rooms[found].type);\par
+00177     printf({\cf22 "Price: $%.2f\\n"}, rooms[found].price);\par
+00178     printf({\cf22 "Status: %s\\n"}, rooms[found].is_available ? {\cf22 "Available"} : {\cf22 "Booked"});\par
+00179     \par
+00180     printf({\cf22 "\\nWhat would you like to update?\\n"});\par
+00181     printf({\cf22 "1. Room Type\\n"});\par
+00182     printf({\cf22 "2. Price\\n"});\par
+00183     printf({\cf22 "3. Both\\n"});\par
+00184     printf({\cf22 "Enter choice: "});\par
+00185     \par
+00186     {\cf18 int} choice;\par
+00187     {\cf19 if}(scanf({\cf22 "%d"}, &choice) != 1) \{\par
+00188         printf({\cf22 "Invalid input!\\n"});\par
+00189         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00190         {\cf19 return};\par
+00191     \}\par
+00192     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00193     \par
+00194     {\cf19 switch}(choice) \{\par
+00195         {\cf19 case} 1:\par
+00196             printf({\cf22 "Enter new room type: "});\par
+00197             fgets(rooms[found].type, 20, stdin);\par
+00198             rooms[found].type[strcspn(rooms[found].type, {\cf22 "\\n"})] = 0;\par
+00199             {\cf19 break};\par
+00200         {\cf19 case} 2:\par
+00201             printf({\cf22 "Enter new price: "});\par
+00202             scanf({\cf22 "%f"}, &rooms[found].price);\par
+00203             {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00204             {\cf19 break};\par
+00205         {\cf19 case} 3:\par
+00206             printf({\cf22 "Enter new room type: "});\par
+00207             fgets(rooms[found].type, 20, stdin);\par
+00208             rooms[found].type[strcspn(rooms[found].type, {\cf22 "\\n"})] = 0;\par
+00209             \par
+00210             printf({\cf22 "Enter new price: "});\par
+00211             scanf({\cf22 "%f"}, &rooms[found].price);\par
+00212             {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00213             {\cf19 break};\par
+00214         {\cf19 default}:\par
+00215             printf({\cf22 "Invalid choice!\\n"});\par
+00216             printf({\cf22 "Press Enter to continue..."});\par
+00217             getchar();\par
+00218             {\cf19 return};\par
+00219     \}\par
+00220     \par
+00221     saveRooms();\par
+00222     printf({\cf22 "\\n=== Room Updated Successfully! ===\\n"});\par
+00223     printf({\cf22 "Press Enter to continue..."});\par
+00224     getchar();\par
+00225 \}\par
+00226 \par
+00227 {\cf18 void} deleteRoom() \{\par
+00228     clearScreen();\par
+00229     printHeader({\cf22 "DELETE ROOM"});\par
+00230     \par
+00231     {\cf19 if}(room_count == 0) \{\par
+00232         printf({\cf22 "No rooms to delete. Add rooms first.\\n"});\par
+00233         printf({\cf22 "Press Enter to continue..."});\par
+00234         getchar();\par
+00235         {\cf19 return};\par
+00236     \}\par
+00237     \par
+00238     viewAllRooms();\par
+00239     \par
+00240     printf({\cf22 "\\nEnter Room ID to delete: "});\par
+00241     {\cf18 int} room_id;\par
+00242     {\cf19 if}(scanf({\cf22 "%d"}, &room_id) != 1) \{\par
+00243         printf({\cf22 "Invalid input!\\n"});\par
+00244         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00245         {\cf19 return};\par
+00246     \}\par
+00247     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00248     \par
+00249     {\cf18 int} found = -1;\par
+00250     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00251         {\cf19 if}(rooms[i].room_id == room_id) \{\par
+00252             found = i;\par
+00253             {\cf19 break};\par
+00254         \}\par
+00255     \}\par
+00256     \par
+00257     {\cf19 if}(found == -1) \{\par
+00258         printf({\cf22 "Room ID %d not found!\\n"}, room_id);\par
+00259         printf({\cf22 "Press Enter to continue..."});\par
+00260         getchar();\par
+00261         {\cf19 return};\par
+00262     \}\par
+00263     \par
+00264     {\cf19 if}(!rooms[found].is_available) \{\par
+00265         printf({\cf22 "Cannot delete! Room %d is currently booked.\\n"}, room_id);\par
+00266         printf({\cf22 "Press Enter to continue..."});\par
+00267         getchar();\par
+00268         {\cf19 return};\par
+00269     \}\par
+00270     \par
+00271     printf({\cf22 "\\nAre you sure you want to delete Room %d? (y/n): "}, room_id);\par
+00272     {\cf18 char} confirm;\par
+00273     scanf({\cf22 "%c"}, &confirm);\par
+00274     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00275     \par
+00276     {\cf19 if}(confirm == {\cf23 'y'} || confirm == {\cf23 'Y'}) \{\par
+00277         {\cf20 // Shift array}\par
+00278         {\cf19 for}({\cf18 int} i = found; i < room_count - 1; i++) \{\par
+00279             rooms[i] = rooms[i + 1];\par
+00280         \}\par
+00281         room_count--;\par
+00282         \par
+00283         saveRooms();\par
+00284         printf({\cf22 "\\n=== Room Deleted Successfully! ===\\n"});\par
+00285     \} {\cf19 else} \{\par
+00286         printf({\cf22 "\\nDeletion cancelled.\\n"});\par
+00287     \}\par
+00288     \par
+00289     printf({\cf22 "Press Enter to continue..."});\par
+00290     getchar();\par
+00291 \}\par
+00292 \par
+00293 {\cf18 void} viewAllBookings() \{\par
+00294     clearScreen();\par
+00295     printHeader({\cf22 "ALL BOOKINGS"});\par
+00296     \par
+00297     printf({\cf22 "Total Bookings: %d\\n\\n"}, booking_count);\par
+00298     \par
+00299     {\cf19 if}(booking_count == 0) \{\par
+00300         printf({\cf22 "No bookings found.\\n"});\par
+00301         printf({\cf22 "Tip: Make some reservations as a guest first.\\n"});\par
+00302     \} {\cf19 else} \{\par
+00303         printf({\cf22 "%-12s %-10s %-10s %-12s %-12s %-8s %-10s %-12s\\n"},\par
+00304                {\cf22 "Booking ID"}, {\cf22 "Guest ID"}, {\cf22 "Room"}, {\cf22 "Check-in"}, {\cf22 "Check-out"}, {\cf22 "Nights"}, \par
+00305                {\cf22 "Amount"}, {\cf22 "Status"});\par
+00306         printf({\cf22 "---------------------------------------------------------------------------\\n"});\par
+00307         \par
+00308         {\cf19 for}({\cf18 int} i = 0; i < booking_count; i++) \{\par
+00309             printf({\cf22 "%-12s %-10s %-10d %-12s %-12s %-8d $%-9.2f %-12s\\n"},\par
+00310                    bookings[i].booking_id,\par
+00311                    bookings[i].guest_id,\par
+00312                    bookings[i].room_id,\par
+00313                    bookings[i].check_in,\par
+00314                    bookings[i].check_out,\par
+00315                    bookings[i].nights,\par
+00316                    bookings[i].total_amount,\par
+00317                    bookings[i].status);\par
+00318         \}\par
+00319         \par
+00320         {\cf20 // Statistics}\par
+00321         printf({\cf22 "\\n=== BOOKING STATISTICS ===\\n"});\par
+00322         {\cf18 int} confirmed = 0, cancelled = 0, checked_out = 0;\par
+00323         {\cf18 float} total_revenue = 0;\par
+00324         \par
+00325         {\cf19 for}({\cf18 int} i = 0; i < booking_count; i++) \{\par
+00326             {\cf19 if}(strcmp(bookings[i].status, {\cf22 "Confirmed"}) == 0) confirmed++;\par
+00327             {\cf19 else} {\cf19 if}(strcmp(bookings[i].status, {\cf22 "Cancelled"}) == 0) cancelled++;\par
+00328             {\cf19 else} {\cf19 if}(strcmp(bookings[i].status, {\cf22 "Checked-out"}) == 0) \{\par
+00329                 checked_out++;\par
+00330                 total_revenue += bookings[i].total_amount;\par
+00331             \}\par
+00332         \}\par
+00333         \par
+00334         printf({\cf22 "Confirmed: %d\\n"}, confirmed);\par
+00335         printf({\cf22 "Cancelled: %d (%.1f%%)\\n"}, cancelled,\par
+00336                booking_count > 0 ? ({\cf18 float})cancelled/booking_count*100 : 0);\par
+00337         printf({\cf22 "Checked-out: %d\\n"}, checked_out);\par
+00338         printf({\cf22 "Total Revenue: $%.2f\\n"}, total_revenue);\par
+00339         \par
+00340         {\cf19 if}(checked_out > 0) \{\par
+00341             printf({\cf22 "Average Booking Value: $%.2f\\n"}, total_revenue/checked_out);\par
+00342         \}\par
+00343     \}\par
+00344     \par
+00345     printf({\cf22 "\\nPress Enter to continue..."});\par
+00346     getchar();\par
+00347 \}\par
+00348 \par
+00349 {\cf18 void} viewGuestRecords() \{\par
+00350     clearScreen();\par
+00351     printHeader({\cf22 "GUEST RECORDS"});\par
+00352     \par
+00353     printf({\cf22 "Total Guests: %d\\n\\n"}, guest_count);\par
+00354     \par
+00355     {\cf19 if}(guest_count == 0) \{\par
+00356         printf({\cf22 "No guests registered yet.\\n"});\par
+00357         printf({\cf22 "Tip: Register some guests first.\\n"});\par
+00358     \} {\cf19 else} \{\par
+00359         printf({\cf22 "%-10s %-20s %-25s %-15s\\n"}, \par
+00360                {\cf22 "Guest ID"}, {\cf22 "Name"}, {\cf22 "Email"}, {\cf22 "Phone"});\par
+00361         printf({\cf22 "--------------------------------------------------------------\\n"});\par
+00362         \par
+00363         {\cf19 for}({\cf18 int} i = 0; i < guest_count; i++) \{\par
+00364             printf({\cf22 "%-10s %-20s %-25s %-15s\\n"},\par
+00365                    guests[i].guest_id,\par
+00366                    guests[i].name,\par
+00367                    guests[i].email,\par
+00368                    guests[i].phone);\par
+00369         \}\par
+00370         \par
+00371         {\cf20 // Statistics}\par
+00372         printf({\cf22 "\\n=== GUEST STATISTICS ===\\n"});\par
+00373         printf({\cf22 "Total Registered Guests: %d\\n"}, guest_count);\par
+00374         \par
+00375         {\cf20 // Count guests with bookings}\par
+00376         {\cf18 int} guests_with_bookings = 0;\par
+00377         {\cf19 for}({\cf18 int} i = 0; i < guest_count; i++) \{\par
+00378             {\cf18 int} has_booking = 0;\par
+00379             {\cf19 for}({\cf18 int} j = 0; j < booking_count; j++) \{\par
+00380                 {\cf19 if}(strcmp(guests[i].guest_id, bookings[j].guest_id) == 0) \{\par
+00381                     has_booking = 1;\par
+00382                     {\cf19 break};\par
+00383                 \}\par
+00384             \}\par
+00385             {\cf19 if}(has_booking) guests_with_bookings++;\par
+00386         \}\par
+00387         \par
+00388         printf({\cf22 "Guests with bookings: %d (%.1f%%)\\n"}, guests_with_bookings,\par
+00389                guest_count > 0 ? ({\cf18 float})guests_with_bookings/guest_count*100 : 0);\par
+00390         printf({\cf22 "Guests without bookings: %d (%.1f%%)\\n"}, \par
+00391                guest_count - guests_with_bookings,\par
+00392                guest_count > 0 ? ({\cf18 float})(guest_count - guests_with_bookings)/guest_count*100 : 0);\par
+00393     \}\par
+00394     \par
+00395     printf({\cf22 "\\nPress Enter to continue..."});\par
+00396     getchar();\par
+00397 \}\par
+00398 \par
+00399 {\cf18 void} applyDynamicPricing() \{\par
+00400     clearScreen();\par
+00401     printHeader({\cf22 "APPLY DYNAMIC PRICING"});\par
+00402     \par
+00403     {\cf19 if}(room_count == 0) \{\par
+00404         printf({\cf22 "No rooms available. Add rooms first.\\n"});\par
+00405         printf({\cf22 "Press Enter to continue..."});\par
+00406         getchar();\par
+00407         {\cf19 return};\par
+00408     \}\par
+00409     \par
+00410     printf({\cf22 "Current Room Prices:\\n"});\par
+00411     printf({\cf22 "--------------------------------\\n"});\par
+00412     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00413         printf({\cf22 "%d. Room %d (%s): $%.2f per night\\n"}, \par
+00414                i+1, rooms[i].room_id, rooms[i].type, rooms[i].price);\par
+00415     \}\par
+00416     printf({\cf22 "--------------------------------\\n"});\par
+00417     \par
+00418     printf({\cf22 "\\nEnter Room ID to adjust price: "});\par
+00419     {\cf18 int} room_id;\par
+00420     {\cf19 if}(scanf({\cf22 "%d"}, &room_id) != 1) \{\par
+00421         printf({\cf22 "Invalid input!\\n"});\par
+00422         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00423         {\cf19 return};\par
+00424     \}\par
+00425     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00426     \par
+00427     {\cf18 int} found = -1;\par
+00428     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00429         {\cf19 if}(rooms[i].room_id == room_id) \{\par
+00430             found = i;\par
+00431             {\cf19 break};\par
+00432         \}\par
+00433     \}\par
+00434     \par
+00435     {\cf19 if}(found == -1) \{\par
+00436         printf({\cf22 "Room ID %d not found!\\n"}, room_id);\par
+00437         printf({\cf22 "Press Enter to continue..."});\par
+00438         getchar();\par
+00439         {\cf19 return};\par
+00440     \}\par
+00441     \par
+00442     printf({\cf22 "\\nRoom %d: %s\\n"}, rooms[found].room_id, rooms[found].type);\par
+00443     printf({\cf22 "Current price: $%.2f per night\\n\\n"}, rooms[found].price);\par
+00444     \par
+00445     printf({\cf22 "Select pricing adjustment:\\n"});\par
+00446     printf({\cf22 "1. Set specific price\\n"});\par
+00447     printf({\cf22 "2. Increase by percentage\\n"});\par
+00448     printf({\cf22 "3. Decrease by percentage\\n"});\par
+00449     printf({\cf22 "4. Set seasonal rate\\n"});\par
+00450     printf({\cf22 "Enter choice: "});\par
+00451     \par
+00452     {\cf18 int} choice;\par
+00453     {\cf19 if}(scanf({\cf22 "%d"}, &choice) != 1) \{\par
+00454         printf({\cf22 "Invalid input!\\n"});\par
+00455         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00456         {\cf19 return};\par
+00457     \}\par
+00458     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00459     \par
+00460     {\cf18 float} old_price = rooms[found].price;\par
+00461     \par
+00462     {\cf19 switch}(choice) \{\par
+00463         {\cf19 case} 1: \{\par
+00464             printf({\cf22 "Enter new price: $"});\par
+00465             scanf({\cf22 "%f"}, &rooms[found].price);\par
+00466             {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00467             {\cf19 break};\par
+00468         \}\par
+00469         {\cf19 case} 2: \{\par
+00470             printf({\cf22 "Enter percentage increase (e.g., 10 for 10%%): "});\par
+00471             {\cf18 float} percentage;\par
+00472             scanf({\cf22 "%f"}, &percentage);\par
+00473             {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00474             rooms[found].price *= (1 + percentage/100.0);\par
+00475             {\cf19 break};\par
+00476         \}\par
+00477         {\cf19 case} 3: \{\par
+00478             printf({\cf22 "Enter percentage decrease (e.g., 10 for 10%%): "});\par
+00479             {\cf18 float} percentage;\par
+00480             scanf({\cf22 "%f"}, &percentage);\par
+00481             {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00482             rooms[found].price *= (1 - percentage/100.0);\par
+00483             {\cf19 break};\par
+00484         \}\par
+00485         {\cf19 case} 4: \{\par
+00486             printf({\cf22 "\\nSelect season:\\n"});\par
+00487             printf({\cf22 "1. Peak Season (+50%%)\\n"});\par
+00488             printf({\cf22 "2. Off Season (-30%%)\\n"});\par
+00489             printf({\cf22 "3. Holiday Season (+100%%)\\n"});\par
+00490             printf({\cf22 "4. Weekend Rate (+25%%)\\n"});\par
+00491             printf({\cf22 "Enter choice: "});\par
+00492             {\cf18 int} season;\par
+00493             scanf({\cf22 "%d"}, &season);\par
+00494             {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00495             \par
+00496             {\cf19 switch}(season) \{\par
+00497                 {\cf19 case} 1: rooms[found].price *= 1.5; {\cf19 break};\par
+00498                 {\cf19 case} 2: rooms[found].price *= 0.7; {\cf19 break};\par
+00499                 {\cf19 case} 3: rooms[found].price *= 2.0; {\cf19 break};\par
+00500                 {\cf19 case} 4: rooms[found].price *= 1.25; {\cf19 break};\par
+00501                 {\cf19 default}: \par
+00502                     printf({\cf22 "Invalid season choice. Price unchanged.\\n"});\par
+00503                     printf({\cf22 "Press Enter to continue..."});\par
+00504                     getchar();\par
+00505                     {\cf19 return};\par
+00506             \}\par
+00507             {\cf19 break};\par
+00508         \}\par
+00509         {\cf19 default}:\par
+00510             printf({\cf22 "Invalid choice! Price unchanged.\\n"});\par
+00511             printf({\cf22 "Press Enter to continue..."});\par
+00512             getchar();\par
+00513             {\cf19 return};\par
+00514     \}\par
+00515     \par
+00516     saveRooms();\par
+00517     \par
+00518     printf({\cf22 "\\n=== Price Updated Successfully! ===\\n"});\par
+00519     printf({\cf22 "Old price: $%.2f\\n"}, old_price);\par
+00520     printf({\cf22 "New price: $%.2f\\n"}, rooms[found].price);\par
+00521     printf({\cf22 "Change: $%.2f (%.1f%%)\\n"}, \par
+00522            rooms[found].price - old_price,\par
+00523            ((rooms[found].price - old_price) / old_price) * 100);\par
+00524     \par
+00525     printf({\cf22 "\\nPress Enter to continue..."});\par
+00526     getchar();\par
+00527 \}\par
+00528 \par
+00529 {\cf18 void} generateReport() \{\par
+00530     clearScreen();\par
+00531     printHeader({\cf22 "SYSTEM REPORT"});\par
+00532     \par
+00533     printf({\cf22 "=== HOTEL MANAGEMENT SYSTEM REPORT ===\\n"});\par
+00534     printf({\cf22 "Report generated on: %s\\n"}, __DATE__);\par
+00535     printf({\cf22 "======================================\\n\\n"});\par
+00536     \par
+00537     {\cf20 // Guest Statistics}\par
+00538     printf({\cf22 "=== GUEST STATISTICS ===\\n"});\par
+00539     printf({\cf22 "Total Registered Guests: %d\\n\\n"}, guest_count);\par
+00540     \par
+00541     {\cf20 // Room Statistics}\par
+00542     printf({\cf22 "=== ROOM STATISTICS ===\\n"});\par
+00543     printf({\cf22 "Total Rooms: %d\\n"}, room_count);\par
+00544     \par
+00545     {\cf19 if}(room_count > 0) \{\par
+00546         {\cf18 int} available = 0, booked = 0;\par
+00547         {\cf18 int} single = 0, double_r = 0, suite = 0;\par
+00548         \par
+00549         {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00550             {\cf19 if}(rooms[i].is_available) available++;\par
+00551             {\cf19 else} booked++;\par
+00552             \par
+00553             {\cf19 if}(strcmp(rooms[i].type, {\cf22 "Single"}) == 0) single++;\par
+00554             {\cf19 else} {\cf19 if}(strcmp(rooms[i].type, {\cf22 "Double"}) == 0) double_r++;\par
+00555             {\cf19 else} {\cf19 if}(strcmp(rooms[i].type, {\cf22 "Suite"}) == 0) suite++;\par
+00556         \}\par
+00557         \par
+00558         printf({\cf22 "Available Rooms: %d (%.1f%%)\\n"}, available, \par
+00559                ({\cf18 float})available/room_count*100);\par
+00560         printf({\cf22 "Booked Rooms: %d (%.1f%%)\\n"}, booked,\par
+00561                ({\cf18 float})booked/room_count*100);\par
+00562         \par
+00563         printf({\cf22 "\\nRoom Type Distribution:\\n"});\par
+00564         printf({\cf22 "Single Rooms: %d (%.1f%%)\\n"}, single,\par
+00565                ({\cf18 float})single/room_count*100);\par
+00566         printf({\cf22 "Double Rooms: %d (%.1f%%)\\n"}, double_r,\par
+00567                ({\cf18 float})double_r/room_count*100);\par
+00568         printf({\cf22 "Suite Rooms: %d (%.1f%%)\\n"}, suite,\par
+00569                ({\cf18 float})suite/room_count*100);\par
+00570     \}\par
+00571     \par
+00572     {\cf20 // Booking Statistics}\par
+00573     printf({\cf22 "\\n=== BOOKING STATISTICS ===\\n"});\par
+00574     printf({\cf22 "Total Bookings: %d\\n"}, booking_count);\par
+00575     \par
+00576     {\cf19 if}(booking_count > 0) \{\par
+00577         {\cf18 int} confirmed = 0, cancelled = 0, checked_out = 0;\par
+00578         {\cf18 float} total_revenue = 0;\par
+00579         \par
+00580         {\cf19 for}({\cf18 int} i = 0; i < booking_count; i++) \{\par
+00581             {\cf19 if}(strcmp(bookings[i].status, {\cf22 "Confirmed"}) == 0) confirmed++;\par
+00582             {\cf19 else} {\cf19 if}(strcmp(bookings[i].status, {\cf22 "Cancelled"}) == 0) cancelled++;\par
+00583             {\cf19 else} {\cf19 if}(strcmp(bookings[i].status, {\cf22 "Checked-out"}) == 0) \{\par
+00584                 checked_out++;\par
+00585                 total_revenue += bookings[i].total_amount;\par
+00586             \}\par
+00587         \}\par
+00588         \par
+00589         printf({\cf22 "Confirmed Bookings: %d (%.1f%%)\\n"}, confirmed,\par
+00590                ({\cf18 float})confirmed/booking_count*100);\par
+00591         printf({\cf22 "Cancelled Bookings: %d (%.1f%%)\\n"}, cancelled,\par
+00592                ({\cf18 float})cancelled/booking_count*100);\par
+00593         printf({\cf22 "Checked-out Bookings: %d (%.1f%%)\\n"}, checked_out,\par
+00594                ({\cf18 float})checked_out/booking_count*100);\par
+00595         \par
+00596         {\cf19 if}(checked_out > 0) \{\par
+00597             printf({\cf22 "Total Revenue: $%.2f\\n"}, total_revenue);\par
+00598             printf({\cf22 "Average Booking Value: $%.2f\\n"}, total_revenue/checked_out);\par
+00599             printf({\cf22 "Estimated Tax Collected: $%.2f\\n"}, total_revenue * 0.15);\par
+00600             printf({\cf22 "Net Revenue: $%.2f\\n"}, total_revenue * 0.85);\par
+00601         \}\par
+00602         \par
+00603         {\cf20 // Popular room types}\par
+00604         printf({\cf22 "\\n=== POPULAR ROOM TYPES ===\\n"});\par
+00605         {\cf18 int} single_bookings = 0, double_bookings = 0, suite_bookings = 0;\par
+00606         \par
+00607         {\cf19 for}({\cf18 int} i = 0; i < booking_count; i++) \{\par
+00608             {\cf19 for}({\cf18 int} j = 0; j < room_count; j++) \{\par
+00609                 {\cf19 if}(rooms[j].room_id == bookings[i].room_id) \{\par
+00610                     {\cf19 if}(strcmp(rooms[j].type, {\cf22 "Single"}) == 0) single_bookings++;\par
+00611                     {\cf19 else} {\cf19 if}(strcmp(rooms[j].type, {\cf22 "Double"}) == 0) double_bookings++;\par
+00612                     {\cf19 else} {\cf19 if}(strcmp(rooms[j].type, {\cf22 "Suite"}) == 0) suite_bookings++;\par
+00613                     {\cf19 break};\par
+00614                 \}\par
+00615             \}\par
+00616         \}\par
+00617         \par
+00618         {\cf18 int} total = single_bookings + double_bookings + suite_bookings;\par
+00619         {\cf19 if}(total > 0) \{\par
+00620             printf({\cf22 "Single Room Bookings: %d (%.1f%%)\\n"}, single_bookings,\par
+00621                    ({\cf18 float})single_bookings/total*100);\par
+00622             printf({\cf22 "Double Room Bookings: %d (%.1f%%)\\n"}, double_bookings,\par
+00623                    ({\cf18 float})double_bookings/total*100);\par
+00624             printf({\cf22 "Suite Bookings: %d (%.1f%%)\\n"}, suite_bookings,\par
+00625                    ({\cf18 float})suite_bookings/total*100);\par
+00626         \}\par
+00627     \}\par
+00628     \par
+00629     printf({\cf22 "\\n=== SYSTEM STATUS ===\\n"});\par
+00630     printf({\cf22 "Data files: \\n"});\par
+00631     printf({\cf22 "- guests.txt: %s\\n"}, guest_count > 0 ? {\cf22 "\'E2\'9C\'93 Has data"} : {\cf22 "\'E2\'9C\'97 Empty"});\par
+00632     printf({\cf22 "- rooms.txt: %s\\n"}, room_count > 0 ? {\cf22 "\'E2\'9C\'93 Has data"} : {\cf22 "\'E2\'9C\'97 Empty"});\par
+00633     printf({\cf22 "- bookings.txt: %s\\n"}, booking_count > 0 ? {\cf22 "\'E2\'9C\'93 Has data"} : {\cf22 "\'E2\'9C\'97 Empty"});\par
+00634     \par
+00635     printf({\cf22 "\\n=== RECOMMENDATIONS ===\\n"});\par
+00636     {\cf19 if}(guest_count == 0) \{\par
+00637         printf({\cf22 "1. Register more guests to increase bookings\\n"});\par
+00638     \}\par
+00639     {\cf19 if}(room_count < 10) \{\par
+00640         printf({\cf22 "2. Consider adding more rooms for variety\\n"});\par
+00641     \}\par
+00642     {\cf19 if}(booking_count > 0) \{\par
+00643         printf({\cf22 "3. Analyze booking patterns for marketing\\n"});\par
+00644     \}\par
+00645     \par
+00646     printf({\cf22 "\\n=== END OF REPORT ===\\n"});\par
+00647     printf({\cf22 "\\nPress Enter to continue..."});\par
+00648     getchar();\par
+00649 \}\par
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+auth.c File Reference\par \pard\plain 
+{\tc\tcl2 \v auth.c}
+{\xe \v auth.c}
+{\bkmkstart AAAAAAAAAS}
+{\bkmkend AAAAAAAAAS}
+{
+\pard\plain \s18\widctlpar\fs22\cgrid {\f2 #include "hotel.h"}\par
+}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Include dependency graph for auth.c:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "auth_8c__incl.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Functions\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b guestRegistration} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b guestLogin} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b adminLogin} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b logout} ()\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAAAT}
+{\bkmkend AAAAAAAAAT}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Function Documentation\par
+\pard\plain 
+{\xe \v adminLogin\:auth.c}
+{\xe \v auth.c\:adminLogin}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int adminLogin ()}}
+\par
+{\bkmkstart AAAAAAAAAU}
+{\bkmkend AAAAAAAAAU}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 68} of file {\b auth.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "auth_8c_af68fbe85a35957c18f4d3ad0c867b434_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "auth_8c_af68fbe85a35957c18f4d3ad0c867b434_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v guestLogin\:auth.c}
+{\xe \v auth.c\:guestLogin}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int guestLogin (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAAAV}
+{\bkmkend AAAAAAAAAV}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 44} of file {\b auth.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "auth_8c_aae8e843e879046a09b824cb66a120e95_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "auth_8c_aae8e843e879046a09b824cb66a120e95_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v guestRegistration\:auth.c}
+{\xe \v auth.c\:guestRegistration}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void guestRegistration ()}}
+\par
+{\bkmkstart AAAAAAAAAW}
+{\bkmkend AAAAAAAAAW}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b auth.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "auth_8c_a5aaa056be61043fa9c6963e4324830f0_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "auth_8c_a5aaa056be61043fa9c6963e4324830f0_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v logout\:auth.c}
+{\xe \v auth.c\:logout}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void logout ()}}
+\par
+{\bkmkstart AAAAAAAAAX}
+{\bkmkend AAAAAAAAAX}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 92} of file {\b auth.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "auth_8c_a1af55df87e37292a150f183f1307ac43_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+auth.c\par \pard\plain 
+{\bkmkstart AAAAAAAAAB}
+{\bkmkend AAAAAAAAAB}
+Go to the documentation of this file.\par
+{
+\par
+\pard\plain \s40\li0\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid 00001 {\cf21 #include "hotel.h"}\par
+00002 \par
+00003 {\cf18 void} guestRegistration() \{\par
+00004     Guest new_guest;\par
+00005     \par
+00006     printHeader({\cf22 "GUEST REGISTRATION"});\par
+00007     \par
+00008     printf({\cf22 "Enter your full name: "});\par
+00009     fgets(new_guest.name, 50, stdin);\par
+00010     new_guest.name[strcspn(new_guest.name, {\cf22 "\\n"})] = 0;\par
+00011     \par
+00012     printf({\cf22 "Enter email address: "});\par
+00013     fgets(new_guest.email, 100, stdin);\par
+00014     new_guest.email[strcspn(new_guest.email, {\cf22 "\\n"})] = 0;\par
+00015     \par
+00016     printf({\cf22 "Enter phone number: "});\par
+00017     fgets(new_guest.phone, 15, stdin);\par
+00018     new_guest.phone[strcspn(new_guest.phone, {\cf22 "\\n"})] = 0;\par
+00019     \par
+00020     printf({\cf22 "Choose a password: "});\par
+00021     fgets(new_guest.password, 20, stdin);\par
+00022     new_guest.password[strcspn(new_guest.password, {\cf22 "\\n"})] = 0;\par
+00023     \par
+00024     {\cf20 // Generate guest ID}\par
+00025     strcpy(new_guest.guest_id, generateID({\cf23 'G'}));\par
+00026     \par
+00027     {\cf20 // Add to array}\par
+00028     {\cf19 if}(guest_count < MAX_GUESTS) \{\par
+00029         guests[guest_count] = new_guest;\par
+00030         guest_count++;\par
+00031         saveGuests();\par
+00032         \par
+00033         printf({\cf22 "\\n=== Registration successful! ===\\n"});\par
+00034         printf({\cf22 "Your Guest ID: %s\\n"}, new_guest.guest_id);\par
+00035         printf({\cf22 "Please remember your ID and password.\\n"});\par
+00036     \} {\cf19 else} \{\par
+00037         printf({\cf22 "\\nMaximum guest limit reached!\\n"});\par
+00038     \}\par
+00039     \par
+00040     printf({\cf22 "Press Enter to continue..."});\par
+00041     getchar();\par
+00042 \}\par
+00043 \par
+00044 {\cf18 int} guestLogin({\cf18 char} *guest_id) \{\par
+00045     {\cf18 char} input_id[20], input_pass[50];\par
+00046     \par
+00047     printHeader({\cf22 "GUEST LOGIN"});\par
+00048     \par
+00049     printf({\cf22 "Enter Guest ID: "});\par
+00050     fgets(input_id, 20, stdin);\par
+00051     input_id[strcspn(input_id, {\cf22 "\\n"})] = 0;\par
+00052     \par
+00053     printf({\cf22 "Enter Password: "});\par
+00054     fgets(input_pass, 50, stdin);\par
+00055     input_pass[strcspn(input_pass, {\cf22 "\\n"})] = 0;\par
+00056     \par
+00057     {\cf19 for}({\cf18 int} i = 0; i < guest_count; i++) \{\par
+00058         {\cf19 if}(strcmp(guests[i].guest_id, input_id) == 0 && \par
+00059            strcmp(guests[i].password, input_pass) == 0) \{\par
+00060             strcpy(guest_id, input_id);\par
+00061             {\cf19 return} 1;\par
+00062         \}\par
+00063     \}\par
+00064     \par
+00065     {\cf19 return} 0;\par
+00066 \}\par
+00067 \par
+00068 {\cf18 int} adminLogin() \{\par
+00069     {\cf18 char} username[50], password[50];\par
+00070     \par
+00071     printHeader({\cf22 "ADMIN LOGIN"});\par
+00072     \par
+00073     printf({\cf22 "Enter Admin Username: "});\par
+00074     fgets(username, 50, stdin);\par
+00075     username[strcspn(username, {\cf22 "\\n"})] = 0;\par
+00076     \par
+00077     printf({\cf22 "Enter Admin Password: "});\par
+00078     fgets(password, 50, stdin);\par
+00079     password[strcspn(password, {\cf22 "\\n"})] = 0;\par
+00080     \par
+00081     {\cf20 // Debug output}\par
+00082     printf({\cf22 "\\nDEBUG: You entered -> Username: '%s', Password: '%s'\\n"}, username, password);\par
+00083     printf({\cf22 "DEBUG: Expected -> Username: 'admin', Password: 'admin123'\\n"});\par
+00084     \par
+00085     {\cf19 if}(strcmp(username, {\cf22 "admin"}) == 0 && strcmp(password, {\cf22 "admin123"}) == 0) \{\par
+00086         {\cf19 return} 1;\par
+00087     \}\par
+00088     \par
+00089     {\cf19 return} 0;\par
+00090 \}\par
+00091 \par
+00092 {\cf18 void} logout() \{\par
+00093     printf({\cf22 "\\nLogging out...\\n"});\par
+00094     printf({\cf22 "Press Enter to continue..."});\par
+00095     getchar();\par
+00096 \}\par
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+file_ops.c File Reference\par \pard\plain 
+{\tc\tcl2 \v file_ops.c}
+{\xe \v file_ops.c}
+{\bkmkstart AAAAAAAAAY}
+{\bkmkend AAAAAAAAAY}
+{
+\pard\plain \s18\widctlpar\fs22\cgrid {\f2 #include "hotel.h"}\par
+}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Include dependency graph for file_ops.c:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "file__ops_8c__incl.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Functions\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b loadGuests} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b saveGuests} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b loadRooms} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b saveRooms} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b loadBookings} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b saveBookings} ()\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAAAZ}
+{\bkmkend AAAAAAAAAZ}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Function Documentation\par
+\pard\plain 
+{\xe \v loadBookings\:file_ops.c}
+{\xe \v file_ops.c\:loadBookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void loadBookings ()}}
+\par
+{\bkmkstart AAAAAAAABA}
+{\bkmkend AAAAAAAABA}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 150} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "file__ops_8c_ad857b846a7bdfcd243c4f81b1b09d74e_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v loadGuests\:file_ops.c}
+{\xe \v file_ops.c\:loadGuests}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void loadGuests ()}}
+\par
+{\bkmkstart AAAAAAAABB}
+{\bkmkend AAAAAAAABB}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "file__ops_8c_a0277f1e4d72f487470a5406ce8e6ca74_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v loadRooms\:file_ops.c}
+{\xe \v file_ops.c\:loadRooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void loadRooms ()}}
+\par
+{\bkmkstart AAAAAAAABC}
+{\bkmkend AAAAAAAABC}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 68} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "file__ops_8c_ab581e6edc211a246b382e40ef613ebd9_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v saveBookings\:file_ops.c}
+{\xe \v file_ops.c\:saveBookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void saveBookings ()}}
+\par
+{\bkmkstart AAAAAAAABD}
+{\bkmkend AAAAAAAABD}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 213} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "file__ops_8c_a7b0304ca6562f59fe090425fc3432e52_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v saveGuests\:file_ops.c}
+{\xe \v file_ops.c\:saveGuests}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void saveGuests ()}}
+\par
+{\bkmkstart AAAAAAAABE}
+{\bkmkend AAAAAAAABE}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 48} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "file__ops_8c_a59401b9d936e06587841a78d0c13ef90_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v saveRooms\:file_ops.c}
+{\xe \v file_ops.c\:saveRooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void saveRooms ()}}
+\par
+{\bkmkstart AAAAAAAABF}
+{\bkmkend AAAAAAAABF}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 128} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "file__ops_8c_a1bcfe41effd5f56f20a0964c5cd7593f_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+file_ops.c\par \pard\plain 
+{\bkmkstart AAAAAAAAAC}
+{\bkmkend AAAAAAAAAC}
+Go to the documentation of this file.\par
+{
+\par
+\pard\plain \s40\li0\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid 00001 {\cf21 #include "hotel.h"}\par
+00002 \par
+00003 {\cf18 void} loadGuests() \{\par
+00004     FILE *file = fopen({\cf22 "guests.txt"}, {\cf22 "r"});\par
+00005     {\cf19 if}(file == NULL) \{\par
+00006         {\cf20 // Create empty file}\par
+00007         file = fopen({\cf22 "guests.txt"}, {\cf22 "w"});\par
+00008         {\cf19 if}(file) \{\par
+00009             fclose(file);\par
+00010         \}\par
+00011         guest_count = 0;\par
+00012         printf({\cf22 "DEBUG: Created new guests.txt file\\n"});\par
+00013         {\cf19 return};\par
+00014     \}\par
+00015     \par
+00016     guest_count = 0;\par
+00017     {\cf18 char} line[256];\par
+00018     \par
+00019     {\cf19 while}(fgets(line, {\cf17 sizeof}(line), file) && guest_count < MAX_GUESTS) \{\par
+00020         {\cf20 // Remove newline}\par
+00021         line[strcspn(line, {\cf22 "\\n"})] = 0;\par
+00022         \par
+00023         {\cf20 // Parse CSV line}\par
+00024         {\cf18 char} *token = strtok(line, {\cf22 ","});\par
+00025         {\cf19 if}(token == NULL) {\cf19 continue};\par
+00026         \par
+00027         strcpy(guests[guest_count].guest_id, token);\par
+00028         \par
+00029         token = strtok(NULL, {\cf22 ","});\par
+00030         {\cf19 if}(token) strcpy(guests[guest_count].name, token);\par
+00031         \par
+00032         token = strtok(NULL, {\cf22 ","});\par
+00033         {\cf19 if}(token) strcpy(guests[guest_count].email, token);\par
+00034         \par
+00035         token = strtok(NULL, {\cf22 ","});\par
+00036         {\cf19 if}(token) strcpy(guests[guest_count].phone, token);\par
+00037         \par
+00038         token = strtok(NULL, {\cf22 ","});\par
+00039         {\cf19 if}(token) strcpy(guests[guest_count].password, token);\par
+00040         \par
+00041         guest_count++;\par
+00042     \}\par
+00043     \par
+00044     fclose(file);\par
+00045     printf({\cf22 "DEBUG: Loaded %d guests from file\\n"}, guest_count);\par
+00046 \}\par
+00047 \par
+00048 {\cf18 void} saveGuests() \{\par
+00049     FILE *file = fopen({\cf22 "guests.txt"}, {\cf22 "w"});\par
+00050     {\cf19 if}(file == NULL) \{\par
+00051         printf({\cf22 "Error: Cannot save guests data!\\n"});\par
+00052         {\cf19 return};\par
+00053     \}\par
+00054     \par
+00055     {\cf19 for}({\cf18 int} i = 0; i < guest_count; i++) \{\par
+00056         fprintf(file, {\cf22 "%s,%s,%s,%s,%s\\n"},\par
+00057                 guests[i].guest_id,\par
+00058                 guests[i].name,\par
+00059                 guests[i].email,\par
+00060                 guests[i].phone,\par
+00061                 guests[i].password);\par
+00062     \}\par
+00063     \par
+00064     fclose(file);\par
+00065     printf({\cf22 "DEBUG: Saved %d guests to file\\n"}, guest_count);\par
+00066 \}\par
+00067 \par
+00068 {\cf18 void} loadRooms() \{\par
+00069     FILE *file = fopen({\cf22 "rooms.txt"}, {\cf22 "r"});\par
+00070     {\cf19 if}(file == NULL) \{\par
+00071         {\cf20 // Create default rooms}\par
+00072         file = fopen({\cf22 "rooms.txt"}, {\cf22 "w"});\par
+00073         {\cf19 if}(file) \{\par
+00074             fprintf(file, {\cf22 "101,Single,100.00,1, , , \\n"});\par
+00075             fprintf(file, {\cf22 "102,Double,150.00,1, , , \\n"});\par
+00076             fprintf(file, {\cf22 "103,Suite,300.00,1, , , \\n"});\par
+00077             fprintf(file, {\cf22 "201,Single,100.00,1, , , \\n"});\par
+00078             fprintf(file, {\cf22 "202,Double,150.00,1, , , \\n"});\par
+00079             fclose(file);\par
+00080         \}\par
+00081         \par
+00082         {\cf20 // Reload}\par
+00083         file = fopen({\cf22 "rooms.txt"}, {\cf22 "r"});\par
+00084         {\cf19 if}(file == NULL) \{\par
+00085             room_count = 0;\par
+00086             {\cf19 return};\par
+00087         \}\par
+00088     \}\par
+00089     \par
+00090     room_count = 0;\par
+00091     {\cf18 char} line[256];\par
+00092     \par
+00093     {\cf19 while}(fgets(line, {\cf17 sizeof}(line), file) && room_count < MAX_ROOMS) \{\par
+00094         {\cf20 // Remove newline}\par
+00095         line[strcspn(line, {\cf22 "\\n"})] = 0;\par
+00096         \par
+00097         {\cf20 // Parse CSV line}\par
+00098         {\cf18 char} *token = strtok(line, {\cf22 ","});\par
+00099         {\cf19 if}(token == NULL) {\cf19 continue};\par
+00100         \par
+00101         rooms[room_count].room_id = atoi(token);\par
+00102         \par
+00103         token = strtok(NULL, {\cf22 ","});\par
+00104         {\cf19 if}(token) strcpy(rooms[room_count].type, token);\par
+00105         \par
+00106         token = strtok(NULL, {\cf22 ","});\par
+00107         {\cf19 if}(token) rooms[room_count].price = atof(token);\par
+00108         \par
+00109         token = strtok(NULL, {\cf22 ","});\par
+00110         {\cf19 if}(token) rooms[room_count].is_available = atoi(token);\par
+00111         \par
+00112         token = strtok(NULL, {\cf22 ","});\par
+00113         {\cf19 if}(token) strcpy(rooms[room_count].booked_by, token);\par
+00114         \par
+00115         token = strtok(NULL, {\cf22 ","});\par
+00116         {\cf19 if}(token) strcpy(rooms[room_count].check_in, token);\par
+00117         \par
+00118         token = strtok(NULL, {\cf22 ","});\par
+00119         {\cf19 if}(token) strcpy(rooms[room_count].check_out, token);\par
+00120         \par
+00121         room_count++;\par
+00122     \}\par
+00123     \par
+00124     fclose(file);\par
+00125     printf({\cf22 "DEBUG: Loaded %d rooms from file\\n"}, room_count);\par
+00126 \}\par
+00127 \par
+00128 {\cf18 void} saveRooms() \{\par
+00129     FILE *file = fopen({\cf22 "rooms.txt"}, {\cf22 "w"});\par
+00130     {\cf19 if}(file == NULL) \{\par
+00131         printf({\cf22 "Error: Cannot save rooms data!\\n"});\par
+00132         {\cf19 return};\par
+00133     \}\par
+00134     \par
+00135     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00136         fprintf(file, {\cf22 "%d,%s,%.2f,%d,%s,%s,%s\\n"},\par
+00137                 rooms[i].room_id,\par
+00138                 rooms[i].type,\par
+00139                 rooms[i].price,\par
+00140                 rooms[i].is_available,\par
+00141                 rooms[i].booked_by,\par
+00142                 rooms[i].check_in,\par
+00143                 rooms[i].check_out);\par
+00144     \}\par
+00145     \par
+00146     fclose(file);\par
+00147     printf({\cf22 "DEBUG: Saved %d rooms to file\\n"}, room_count);\par
+00148 \}\par
+00149 \par
+00150 {\cf18 void} loadBookings() \{\par
+00151     FILE *file = fopen({\cf22 "bookings.txt"}, {\cf22 "r"});\par
+00152     {\cf19 if}(file == NULL) \{\par
+00153         {\cf20 // Create empty file}\par
+00154         file = fopen({\cf22 "bookings.txt"}, {\cf22 "w"});\par
+00155         {\cf19 if}(file) \{\par
+00156             fclose(file);\par
+00157         \}\par
+00158         booking_count = 0;\par
+00159         printf({\cf22 "DEBUG: Created new bookings.txt file\\n"});\par
+00160         {\cf19 return};\par
+00161     \}\par
+00162     \par
+00163     booking_count = 0;\par
+00164     {\cf18 char} line[256];\par
+00165     \par
+00166     {\cf19 while}(fgets(line, {\cf17 sizeof}(line), file) && booking_count < MAX_BOOKINGS) \{\par
+00167         {\cf20 // Remove newline}\par
+00168         line[strcspn(line, {\cf22 "\\n"})] = 0;\par
+00169         \par
+00170         {\cf20 // Parse CSV line}\par
+00171         {\cf18 char} *token = strtok(line, {\cf22 ","});\par
+00172         {\cf19 if}(token == NULL) {\cf19 continue};\par
+00173         \par
+00174         strcpy(bookings[booking_count].booking_id, token);\par
+00175         \par
+00176         token = strtok(NULL, {\cf22 ","});\par
+00177         {\cf19 if}(token) strcpy(bookings[booking_count].guest_id, token);\par
+00178         \par
+00179         token = strtok(NULL, {\cf22 ","});\par
+00180         {\cf19 if}(token) bookings[booking_count].room_id = atoi(token);\par
+00181         \par
+00182         token = strtok(NULL, {\cf22 ","});\par
+00183         {\cf19 if}(token) strcpy(bookings[booking_count].check_in, token);\par
+00184         \par
+00185         token = strtok(NULL, {\cf22 ","});\par
+00186         {\cf19 if}(token) strcpy(bookings[booking_count].check_out, token);\par
+00187         \par
+00188         token = strtok(NULL, {\cf22 ","});\par
+00189         {\cf19 if}(token) bookings[booking_count].nights = atoi(token);\par
+00190         \par
+00191         token = strtok(NULL, {\cf22 ","});\par
+00192         {\cf19 if}(token) bookings[booking_count].room_charge = atof(token);\par
+00193         \par
+00194         token = strtok(NULL, {\cf22 ","});\par
+00195         {\cf19 if}(token) bookings[booking_count].tax = atof(token);\par
+00196         \par
+00197         token = strtok(NULL, {\cf22 ","});\par
+00198         {\cf19 if}(token) bookings[booking_count].total_amount = atof(token);\par
+00199         \par
+00200         token = strtok(NULL, {\cf22 ","});\par
+00201         {\cf19 if}(token) bookings[booking_count].is_cancelled = atoi(token);\par
+00202         \par
+00203         token = strtok(NULL, {\cf22 ","});\par
+00204         {\cf19 if}(token) strcpy(bookings[booking_count].status, token);\par
+00205         \par
+00206         booking_count++;\par
+00207     \}\par
+00208     \par
+00209     fclose(file);\par
+00210     printf({\cf22 "DEBUG: Loaded %d bookings from file\\n"}, booking_count);\par
+00211 \}\par
+00212 \par
+00213 {\cf18 void} saveBookings() \{\par
+00214     FILE *file = fopen({\cf22 "bookings.txt"}, {\cf22 "w"});\par
+00215     {\cf19 if}(file == NULL) \{\par
+00216         printf({\cf22 "Error: Cannot save bookings data!\\n"});\par
+00217         {\cf19 return};\par
+00218     \}\par
+00219     \par
+00220     {\cf19 for}({\cf18 int} i = 0; i < booking_count; i++) \{\par
+00221         fprintf(file, {\cf22 "%s,%s,%d,%s,%s,%d,%.2f,%.2f,%.2f,%d,%s\\n"},\par
+00222                 bookings[i].booking_id,\par
+00223                 bookings[i].guest_id,\par
+00224                 bookings[i].room_id,\par
+00225                 bookings[i].check_in,\par
+00226                 bookings[i].check_out,\par
+00227                 bookings[i].nights,\par
+00228                 bookings[i].room_charge,\par
+00229                 bookings[i].tax,\par
+00230                 bookings[i].total_amount,\par
+00231                 bookings[i].is_cancelled,\par
+00232                 bookings[i].status);\par
+00233     \}\par
+00234     \par
+00235     fclose(file);\par
+00236     printf({\cf22 "DEBUG: Saved %d bookings to file\\n"}, booking_count);\par
+00237 \}\par
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+guest.c File Reference\par \pard\plain 
+{\tc\tcl2 \v guest.c}
+{\xe \v guest.c}
+{\bkmkstart AAAAAAAABG}
+{\bkmkend AAAAAAAABG}
+{
+\pard\plain \s18\widctlpar\fs22\cgrid {\f2 #include "hotel.h"}\par
+}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Include dependency graph for guest.c:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c__incl.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Functions\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b guestMenu} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b searchAvailableRooms} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b makeReservation} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b viewMyBookings} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b cancelBooking} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b checkOut} (char *guest_id)\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAABH}
+{\bkmkend AAAAAAAABH}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Function Documentation\par
+\pard\plain 
+{\xe \v cancelBooking\:guest.c}
+{\xe \v guest.c\:cancelBooking}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void cancelBooking (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAABI}
+{\bkmkend AAAAAAAABI}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 114} of file {\b guest.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_a8e32d00f91fbff5ee3b88556ef5524bf_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v checkOut\:guest.c}
+{\xe \v guest.c\:checkOut}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void checkOut (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAABJ}
+{\bkmkend AAAAAAAABJ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 121} of file {\b guest.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_aee28baa7832be1d80850dd90b667fd70_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v guestMenu\:guest.c}
+{\xe \v guest.c\:guestMenu}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void guestMenu (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAABK}
+{\bkmkend AAAAAAAABK}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b guest.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_a4c89caa5ce508a653e32c02f75ffdf5e_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_a4c89caa5ce508a653e32c02f75ffdf5e_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v makeReservation\:guest.c}
+{\xe \v guest.c\:makeReservation}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void makeReservation (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAABL}
+{\bkmkend AAAAAAAABL}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 50} of file {\b guest.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_ad2a4829f15ddc08f6260757632f00f15_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_ad2a4829f15ddc08f6260757632f00f15_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v searchAvailableRooms\:guest.c}
+{\xe \v guest.c\:searchAvailableRooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void searchAvailableRooms ()}}
+\par
+{\bkmkstart AAAAAAAABM}
+{\bkmkend AAAAAAAABM}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 30} of file {\b guest.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_a8057dd4a3e4c3f55227f2328c7610e86_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_a8057dd4a3e4c3f55227f2328c7610e86_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v viewMyBookings\:guest.c}
+{\xe \v guest.c\:viewMyBookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void viewMyBookings (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAABN}
+{\bkmkend AAAAAAAABN}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 107} of file {\b guest.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "guest_8c_a74bd4941f9c7d6fe9d576dab7d2a27c1_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+guest.c\par \pard\plain 
+{\bkmkstart AAAAAAAAAD}
+{\bkmkend AAAAAAAAAD}
+Go to the documentation of this file.\par
+{
+\par
+\pard\plain \s40\li0\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid 00001 {\cf21 #include "hotel.h"}\par
+00002 \par
+00003 {\cf18 void} guestMenu({\cf18 char} *guest_id) \{\par
+00004     {\cf18 int} choice;\par
+00005     {\cf19 do} \{\par
+00006         clearScreen();\par
+00007         printHeader({\cf22 "GUEST DASHBOARD"});\par
+00008         printf({\cf22 "Welcome, %s\\n\\n"}, guest_id);\par
+00009         printf({\cf22 "1. Search Available Rooms\\n"});\par
+00010         printf({\cf22 "2. Make Reservation\\n"});\par
+00011         printf({\cf22 "3. View My Bookings\\n"});\par
+00012         printf({\cf22 "4. Cancel Booking\\n"});\par
+00013         printf({\cf22 "5. Check Out\\n"});\par
+00014         printf({\cf22 "6. Logout\\n"});\par
+00015         printf({\cf22 "Enter your choice: "});\par
+00016         scanf({\cf22 "%d"}, &choice); getchar();\par
+00017         \par
+00018         {\cf19 switch}(choice) \{\par
+00019             {\cf19 case} 1: searchAvailableRooms(); {\cf19 break};\par
+00020             {\cf19 case} 2: makeReservation(guest_id); {\cf19 break};\par
+00021             {\cf19 case} 3: viewMyBookings(guest_id); {\cf19 break};\par
+00022             {\cf19 case} 4: cancelBooking(guest_id); {\cf19 break};\par
+00023             {\cf19 case} 5: checkOut(guest_id); {\cf19 break};\par
+00024             {\cf19 case} 6: logout(); {\cf19 return};\par
+00025             {\cf19 default}: printf({\cf22 "Invalid choice!\\n"});\par
+00026         \}\par
+00027     \} {\cf19 while}(1);\par
+00028 \}\par
+00029 \par
+00030 {\cf18 void} searchAvailableRooms() \{\par
+00031     {\cf18 char} date[11]; {\cf18 int} found = 0;\par
+00032     clearScreen(); printHeader({\cf22 "SEARCH AVAILABLE ROOMS"});\par
+00033     \par
+00034     printf({\cf22 "Enter date (DD-MM-YYYY): "});\par
+00035     fgets(date, 11, stdin); date[strcspn(date, {\cf22 "\\n"})] = 0;\par
+00036     {\cf19 if}(!validateDate(date)) \{ printf({\cf22 "Invalid date!\\n"}); getchar(); {\cf19 return}; \}\par
+00037     \par
+00038     printf({\cf22 "\\n%-10s %-15s %-15s\\n"}, {\cf22 "Room ID"}, {\cf22 "Type"}, {\cf22 "Price/Night"});\par
+00039     printf({\cf22 "-----------------------------------\\n"});\par
+00040     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00041         {\cf19 if}(rooms[i].is_available) \{\par
+00042             printf({\cf22 "%-10d %-15s $%-14.2f\\n"}, rooms[i].room_id, rooms[i].type, rooms[i].price);\par
+00043             found = 1;\par
+00044         \}\par
+00045     \}\par
+00046     {\cf19 if}(!found) printf({\cf22 "No available rooms.\\n"});\par
+00047     printf({\cf22 "\\nPress Enter to continue..."}); getchar();\par
+00048 \}\par
+00049 \par
+00050 {\cf18 void} makeReservation({\cf18 char} *guest_id) \{\par
+00051     {\cf18 char} check_in[11], check_out[11];\par
+00052     {\cf18 int} room_id, room_index = -1;\par
+00053     \par
+00054     clearScreen(); printHeader({\cf22 "MAKE RESERVATION"});\par
+00055     printf({\cf22 "Available Rooms:\\n"});\par
+00056     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00057         {\cf19 if}(rooms[i].is_available) \{\par
+00058             printf({\cf22 "Room %d - %s - $%.2f per night\\n"}, rooms[i].room_id, rooms[i].type, rooms[i].price);\par
+00059         \}\par
+00060     \}\par
+00061     printf({\cf22 "-----------------------------------\\n"});\par
+00062     \par
+00063     printf({\cf22 "\\nEnter Room ID to book: "});\par
+00064     scanf({\cf22 "%d"}, &room_id); getchar();\par
+00065     {\cf19 for}({\cf18 int} i = 0; i < room_count; i++) \{\par
+00066         {\cf19 if}(rooms[i].room_id == room_id && rooms[i].is_available) \{ room_index = i; {\cf19 break}; \}\par
+00067     \}\par
+00068     {\cf19 if}(room_index == -1) \{ printf({\cf22 "Room not available!\\n"}); getchar(); {\cf19 return}; \}\par
+00069     \par
+00070     printf({\cf22 "Enter check-in date (DD-MM-YYYY): "});\par
+00071     fgets(check_in, 11, stdin); check_in[strcspn(check_in, {\cf22 "\\n"})] = 0;\par
+00072     printf({\cf22 "Enter check-out date (DD-MM-YYYY): "});\par
+00073     fgets(check_out, 11, stdin); check_out[strcspn(check_out, {\cf22 "\\n"})] = 0;\par
+00074     \par
+00075     {\cf19 if}(!validateDate(check_in) || !validateDate(check_out)) \{ printf({\cf22 "Invalid date!\\n"}); getchar(); {\cf19 return}; \}\par
+00076     \par
+00077     {\cf18 int} nights = countNights(check_in, check_out);\par
+00078     Booking new_booking;\par
+00079     strcpy(new_booking.booking_id, generateID({\cf23 'B'}));\par
+00080     strcpy(new_booking.guest_id, guest_id);\par
+00081     new_booking.room_id = room_id;\par
+00082     strcpy(new_booking.check_in, check_in);\par
+00083     strcpy(new_booking.check_out, check_out);\par
+00084     new_booking.nights = nights;\par
+00085     new_booking.room_charge = rooms[room_index].price * nights;\par
+00086     new_booking.tax = new_booking.room_charge * TAX_RATE;\par
+00087     new_booking.total_amount = new_booking.room_charge + new_booking.tax;\par
+00088     new_booking.is_cancelled = 0;\par
+00089     strcpy(new_booking.status, {\cf22 "Confirmed"});\par
+00090     \par
+00091     rooms[room_index].is_available = 0;\par
+00092     strcpy(rooms[room_index].booked_by, guest_id);\par
+00093     strcpy(rooms[room_index].check_in, check_in);\par
+00094     strcpy(rooms[room_index].check_out, check_out);\par
+00095     \par
+00096     bookings[booking_count++] = new_booking;\par
+00097     saveRooms(); saveBookings();\par
+00098     \par
+00099     printf({\cf22 "\\n=== Reservation Successful! ===\\n"});\par
+00100     printf({\cf22 "Booking ID: %s\\n"}, new_booking.booking_id);\par
+00101     printf({\cf22 "Total amount: $%.2f\\n"}, new_booking.total_amount);\par
+00102     printf({\cf22 "\\nPress Enter to continue..."}); getchar();\par
+00103 \}\par
+00104 \par
+00105 {\cf20 // Add these to guest.c}\par
+00106 \par
+00107 {\cf18 void} viewMyBookings({\cf18 char} *guest_id) \{\par
+00108     printf({\cf22 "\\n=== MY BOOKINGS ===\\n"});\par
+00109     printf({\cf22 "Feature under development...\\n"});\par
+00110     printf({\cf22 "Press Enter to continue..."});\par
+00111     getchar();\par
+00112 \}\par
+00113 \par
+00114 {\cf18 void} cancelBooking({\cf18 char} *guest_id) \{\par
+00115     printf({\cf22 "\\n=== CANCEL BOOKING ===\\n"});\par
+00116     printf({\cf22 "Feature under development...\\n"});\par
+00117     printf({\cf22 "Press Enter to continue..."});\par
+00118     getchar();\par
+00119 \}\par
+00120 \par
+00121 {\cf18 void} checkOut({\cf18 char} *guest_id) \{\par
+00122     printf({\cf22 "\\n=== CHECK OUT ===\\n"});\par
+00123     printf({\cf22 "Feature under development...\\n"});\par
+00124     printf({\cf22 "Press Enter to continue..."});\par
+00125     getchar();\par
+00126 \}\par
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+hotel.h File Reference\par \pard\plain 
+{\tc\tcl2 \v hotel.h}
+{\xe \v hotel.h}
+{\bkmkstart AAAAAAAABO}
+{\bkmkend AAAAAAAABO}
+{
+\pard\plain \s18\widctlpar\fs22\cgrid {\f2 #include <stdio.h>}\par
+{\f2 #include <stdlib.h>}\par
+{\f2 #include <string.h>}\par
+{\f2 #include <time.h>}\par
+{\f2 #include <ctype.h>}\par
+}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Include dependency graph for hotel.h:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h__incl.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+\par
+}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid This graph shows which files directly or indirectly include this file:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h__dep__incl.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Data Structures\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+struct {\b Guest}\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+struct {\b Room}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+struct {\b Booking}\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Macros\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+#define {\b MAX_GUESTS}\~ 100\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+#define {\b MAX_ROOMS}\~ 50\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+#define {\b MAX_BOOKINGS}\~ 200\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+#define {\b ADMIN_USERNAME}\~ "admin"\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+#define {\b ADMIN_PASSWORD}\~ "admin123"\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+#define {\b TAX_RATE}\~ 0.15\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Functions\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b loadGuests} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b saveGuests} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b loadRooms} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b saveRooms} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b loadBookings} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b saveBookings} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b guestRegistration} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b guestLogin} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b adminLogin} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b logout} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b guestMenu} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b searchAvailableRooms} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b makeReservation} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b viewMyBookings} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b cancelBooking} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b checkOut} (char *guest_id)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b adminMenu} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b addRoom} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b updateRoom} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b deleteRoom} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b viewAllRooms} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b viewAllBookings} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b viewGuestRecords} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b applyDynamicPricing} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b generateReport} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b clearScreen} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b printHeader} (char *title)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b validateDate} (char *date)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b compareDates} (char *date1, char *date2)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b countNights} (char *check_in, char *check_out)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+float {\b calculateTotal} (float price, int nights)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b generateInvoice} ({\b Booking} booking)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char * {\b generateID} (char type)\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Variables\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b Guest} {\b guests} [{\b MAX_GUESTS}]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b Room} {\b rooms} [{\b MAX_ROOMS}]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b Booking} {\b bookings} [{\b MAX_BOOKINGS}]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b guest_count}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b room_count}\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b booking_count}\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAABP}
+{\bkmkend AAAAAAAABP}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Macro Definition Documentation\par
+\pard\plain 
+{\xe \v ADMIN_PASSWORD\:hotel.h}
+{\xe \v hotel.h\:ADMIN_PASSWORD}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+#define ADMIN_PASSWORD\~ "admin123"}}
+\par
+{\bkmkstart AAAAAAAABQ}
+{\bkmkend AAAAAAAABQ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 14} of file {\b hotel.h}.}\par
+}
+{\xe \v ADMIN_USERNAME\:hotel.h}
+{\xe \v hotel.h\:ADMIN_USERNAME}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+#define ADMIN_USERNAME\~ "admin"}}
+\par
+{\bkmkstart AAAAAAAABR}
+{\bkmkend AAAAAAAABR}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 13} of file {\b hotel.h}.}\par
+}
+{\xe \v MAX_BOOKINGS\:hotel.h}
+{\xe \v hotel.h\:MAX_BOOKINGS}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+#define MAX_BOOKINGS\~ 200}}
+\par
+{\bkmkstart AAAAAAAABS}
+{\bkmkend AAAAAAAABS}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 12} of file {\b hotel.h}.}\par
+}
+{\xe \v MAX_GUESTS\:hotel.h}
+{\xe \v hotel.h\:MAX_GUESTS}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+#define MAX_GUESTS\~ 100}}
+\par
+{\bkmkstart AAAAAAAABT}
+{\bkmkend AAAAAAAABT}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 10} of file {\b hotel.h}.}\par
+}
+{\xe \v MAX_ROOMS\:hotel.h}
+{\xe \v hotel.h\:MAX_ROOMS}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+#define MAX_ROOMS\~ 50}}
+\par
+{\bkmkstart AAAAAAAABU}
+{\bkmkend AAAAAAAABU}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 11} of file {\b hotel.h}.}\par
+}
+{\xe \v TAX_RATE\:hotel.h}
+{\xe \v hotel.h\:TAX_RATE}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+#define TAX_RATE\~ 0.15}}
+\par
+{\bkmkstart AAAAAAAABV}
+{\bkmkend AAAAAAAABV}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 15} of file {\b hotel.h}.}\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAABW}
+{\bkmkend AAAAAAAABW}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Function Documentation\par
+\pard\plain 
+{\xe \v addRoom\:hotel.h}
+{\xe \v hotel.h\:addRoom}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void addRoom ()}}
+\par
+{\bkmkstart AAAAAAAABX}
+{\bkmkend AAAAAAAABX}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 46} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_abada50931e9ce675001d7793f82efc5a_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_abada50931e9ce675001d7793f82efc5a_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v adminLogin\:hotel.h}
+{\xe \v hotel.h\:adminLogin}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int adminLogin ()}}
+\par
+{\bkmkstart AAAAAAAABY}
+{\bkmkend AAAAAAAABY}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 68} of file {\b auth.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_af68fbe85a35957c18f4d3ad0c867b434_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_af68fbe85a35957c18f4d3ad0c867b434_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v adminMenu\:hotel.h}
+{\xe \v hotel.h\:adminMenu}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void adminMenu ()}}
+\par
+{\bkmkstart AAAAAAAABZ}
+{\bkmkend AAAAAAAABZ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a7098fdfb2d7cc68f2153653d514cab02_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a7098fdfb2d7cc68f2153653d514cab02_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v applyDynamicPricing\:hotel.h}
+{\xe \v hotel.h\:applyDynamicPricing}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void applyDynamicPricing ()}}
+\par
+{\bkmkstart AAAAAAAACA}
+{\bkmkend AAAAAAAACA}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 399} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_ac90c448a8017a31b9c501e7837f3cb05_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_ac90c448a8017a31b9c501e7837f3cb05_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v calculateTotal\:hotel.h}
+{\xe \v hotel.h\:calculateTotal}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+float calculateTotal (float price, int nights)}}
+\par
+{\bkmkstart AAAAAAAACB}
+{\bkmkend AAAAAAAACB}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+}
+{\xe \v cancelBooking\:hotel.h}
+{\xe \v hotel.h\:cancelBooking}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void cancelBooking (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAACC}
+{\bkmkend AAAAAAAACC}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 114} of file {\b guest.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a8e32d00f91fbff5ee3b88556ef5524bf_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v checkOut\:hotel.h}
+{\xe \v hotel.h\:checkOut}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void checkOut (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAACD}
+{\bkmkend AAAAAAAACD}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 121} of file {\b guest.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aee28baa7832be1d80850dd90b667fd70_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v clearScreen\:hotel.h}
+{\xe \v hotel.h\:clearScreen}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void clearScreen ()}}
+\par
+{\bkmkstart AAAAAAAACE}
+{\bkmkend AAAAAAAACE}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a9d7e8af417b6d543da691e9c0e2f6f9f_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v compareDates\:hotel.h}
+{\xe \v hotel.h\:compareDates}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int compareDates (char * date1, char * date2)}}
+\par
+{\bkmkstart AAAAAAAACF}
+{\bkmkend AAAAAAAACF}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+}
+{\xe \v countNights\:hotel.h}
+{\xe \v hotel.h\:countNights}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int countNights (char * check_in, char * check_out)}}
+\par
+{\bkmkstart AAAAAAAACG}
+{\bkmkend AAAAAAAACG}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 27} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a86b6517af2c5d04b9c857e9e5541ac45_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v deleteRoom\:hotel.h}
+{\xe \v hotel.h\:deleteRoom}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void deleteRoom ()}}
+\par
+{\bkmkstart AAAAAAAACH}
+{\bkmkend AAAAAAAACH}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 227} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a379059bcf266637b78e0fbb794604edc_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a379059bcf266637b78e0fbb794604edc_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v generateID\:hotel.h}
+{\xe \v hotel.h\:generateID}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char * generateID (char type)}}
+\par
+{\bkmkstart AAAAAAAACI}
+{\bkmkend AAAAAAAACI}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 41} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a0776fd3d0c61528de483a3b291b3e522_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v generateInvoice\:hotel.h}
+{\xe \v hotel.h\:generateInvoice}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void generateInvoice ({\b Booking} booking)}}
+\par
+{\bkmkstart AAAAAAAACJ}
+{\bkmkend AAAAAAAACJ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 31} of file {\b utils.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_afa0a6a3a4c4b614ebc56da0006e9e9ce_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v generateReport\:hotel.h}
+{\xe \v hotel.h\:generateReport}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void generateReport ()}}
+\par
+{\bkmkstart AAAAAAAACK}
+{\bkmkend AAAAAAAACK}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 529} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aae06a210e1a18e26380fbe6b19b993db_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aae06a210e1a18e26380fbe6b19b993db_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v guestLogin\:hotel.h}
+{\xe \v hotel.h\:guestLogin}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int guestLogin (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAACL}
+{\bkmkend AAAAAAAACL}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 44} of file {\b auth.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aae8e843e879046a09b824cb66a120e95_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aae8e843e879046a09b824cb66a120e95_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v guestMenu\:hotel.h}
+{\xe \v hotel.h\:guestMenu}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void guestMenu (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAACM}
+{\bkmkend AAAAAAAACM}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b guest.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a4c89caa5ce508a653e32c02f75ffdf5e_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a4c89caa5ce508a653e32c02f75ffdf5e_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v guestRegistration\:hotel.h}
+{\xe \v hotel.h\:guestRegistration}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void guestRegistration ()}}
+\par
+{\bkmkstart AAAAAAAACN}
+{\bkmkend AAAAAAAACN}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b auth.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a5aaa056be61043fa9c6963e4324830f0_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a5aaa056be61043fa9c6963e4324830f0_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v loadBookings\:hotel.h}
+{\xe \v hotel.h\:loadBookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void loadBookings ()}}
+\par
+{\bkmkstart AAAAAAAACO}
+{\bkmkend AAAAAAAACO}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 150} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_ad857b846a7bdfcd243c4f81b1b09d74e_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v loadGuests\:hotel.h}
+{\xe \v hotel.h\:loadGuests}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void loadGuests ()}}
+\par
+{\bkmkstart AAAAAAAACP}
+{\bkmkend AAAAAAAACP}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a0277f1e4d72f487470a5406ce8e6ca74_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v loadRooms\:hotel.h}
+{\xe \v hotel.h\:loadRooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void loadRooms ()}}
+\par
+{\bkmkstart AAAAAAAACQ}
+{\bkmkend AAAAAAAACQ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 68} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_ab581e6edc211a246b382e40ef613ebd9_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v logout\:hotel.h}
+{\xe \v hotel.h\:logout}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void logout ()}}
+\par
+{\bkmkstart AAAAAAAACR}
+{\bkmkend AAAAAAAACR}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 92} of file {\b auth.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a1af55df87e37292a150f183f1307ac43_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v makeReservation\:hotel.h}
+{\xe \v hotel.h\:makeReservation}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void makeReservation (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAACS}
+{\bkmkend AAAAAAAACS}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 50} of file {\b guest.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_ad2a4829f15ddc08f6260757632f00f15_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_ad2a4829f15ddc08f6260757632f00f15_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v printHeader\:hotel.h}
+{\xe \v hotel.h\:printHeader}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void printHeader (char * title)}}
+\par
+{\bkmkstart AAAAAAAACT}
+{\bkmkend AAAAAAAACT}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 11} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a548181cf61adb053d53cb228c30b6bee_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v saveBookings\:hotel.h}
+{\xe \v hotel.h\:saveBookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void saveBookings ()}}
+\par
+{\bkmkstart AAAAAAAACU}
+{\bkmkend AAAAAAAACU}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 213} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a7b0304ca6562f59fe090425fc3432e52_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v saveGuests\:hotel.h}
+{\xe \v hotel.h\:saveGuests}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void saveGuests ()}}
+\par
+{\bkmkstart AAAAAAAACV}
+{\bkmkend AAAAAAAACV}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 48} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a59401b9d936e06587841a78d0c13ef90_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v saveRooms\:hotel.h}
+{\xe \v hotel.h\:saveRooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void saveRooms ()}}
+\par
+{\bkmkstart AAAAAAAACW}
+{\bkmkend AAAAAAAACW}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 128} of file {\b file_ops.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a1bcfe41effd5f56f20a0964c5cd7593f_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v searchAvailableRooms\:hotel.h}
+{\xe \v hotel.h\:searchAvailableRooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void searchAvailableRooms ()}}
+\par
+{\bkmkstart AAAAAAAACX}
+{\bkmkend AAAAAAAACX}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 30} of file {\b guest.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a8057dd4a3e4c3f55227f2328c7610e86_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a8057dd4a3e4c3f55227f2328c7610e86_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v updateRoom\:hotel.h}
+{\xe \v hotel.h\:updateRoom}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void updateRoom ()}}
+\par
+{\bkmkstart AAAAAAAACY}
+{\bkmkend AAAAAAAACY}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 138} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aab3c57c869961c52aaf09dc90952e6d1_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aab3c57c869961c52aaf09dc90952e6d1_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v validateDate\:hotel.h}
+{\xe \v hotel.h\:validateDate}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int validateDate (char * date)}}
+\par
+{\bkmkstart AAAAAAAACZ}
+{\bkmkend AAAAAAAACZ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 17} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a4c3da1ea0cc2788590b40b1f6efdb231_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v viewAllBookings\:hotel.h}
+{\xe \v hotel.h\:viewAllBookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void viewAllBookings ()}}
+\par
+{\bkmkstart AAAAAAAADA}
+{\bkmkend AAAAAAAADA}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 293} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aa4923c0bca212d2802bc8d590985623d_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_aa4923c0bca212d2802bc8d590985623d_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v viewAllRooms\:hotel.h}
+{\xe \v hotel.h\:viewAllRooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void viewAllRooms ()}}
+\par
+{\bkmkstart AAAAAAAADB}
+{\bkmkend AAAAAAAADB}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 104} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a511ca768fd5cc8a514281c6ce6d0742b_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a511ca768fd5cc8a514281c6ce6d0742b_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v viewGuestRecords\:hotel.h}
+{\xe \v hotel.h\:viewGuestRecords}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void viewGuestRecords ()}}
+\par
+{\bkmkstart AAAAAAAADC}
+{\bkmkend AAAAAAAADC}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 349} of file {\b admin.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a77e1bf75952a9e210551a12703b46a60_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a77e1bf75952a9e210551a12703b46a60_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v viewMyBookings\:hotel.h}
+{\xe \v hotel.h\:viewMyBookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void viewMyBookings (char * guest_id)}}
+\par
+{\bkmkstart AAAAAAAADD}
+{\bkmkend AAAAAAAADD}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 107} of file {\b guest.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "hotel_8h_a74bd4941f9c7d6fe9d576dab7d2a27c1_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAADE}
+{\bkmkend AAAAAAAADE}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Variable Documentation\par
+\pard\plain 
+{\xe \v booking_count\:hotel.h}
+{\xe \v hotel.h\:booking_count}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int booking_count{\f2 [extern]}}}
+\par
+{\bkmkstart AAAAAAAADF}
+{\bkmkend AAAAAAAADF}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 8} of file {\b main.c}.}\par
+}
+{\xe \v bookings\:hotel.h}
+{\xe \v hotel.h\:bookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+{\b Booking} bookings[{\b MAX_BOOKINGS}]{\f2 [extern]}}}
+\par
+{\bkmkstart AAAAAAAADG}
+{\bkmkend AAAAAAAADG}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 5} of file {\b main.c}.}\par
+}
+{\xe \v guest_count\:hotel.h}
+{\xe \v hotel.h\:guest_count}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int guest_count{\f2 [extern]}}}
+\par
+{\bkmkstart AAAAAAAADH}
+{\bkmkend AAAAAAAADH}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 6} of file {\b main.c}.}\par
+}
+{\xe \v guests\:hotel.h}
+{\xe \v hotel.h\:guests}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+{\b Guest} guests[{\b MAX_GUESTS}]{\f2 [extern]}}}
+\par
+{\bkmkstart AAAAAAAADI}
+{\bkmkend AAAAAAAADI}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b main.c}.}\par
+}
+{\xe \v room_count\:hotel.h}
+{\xe \v hotel.h\:room_count}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int room_count{\f2 [extern]}}}
+\par
+{\bkmkstart AAAAAAAADJ}
+{\bkmkend AAAAAAAADJ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 7} of file {\b main.c}.}\par
+}
+{\xe \v rooms\:hotel.h}
+{\xe \v hotel.h\:rooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+{\b Room} rooms[{\b MAX_ROOMS}]{\f2 [extern]}}}
+\par
+{\bkmkstart AAAAAAAADK}
+{\bkmkend AAAAAAAADK}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 4} of file {\b main.c}.}\par
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+hotel.h\par \pard\plain 
+{\bkmkstart AAAAAAAAAE}
+{\bkmkend AAAAAAAAAE}
+Go to the documentation of this file.\par
+{
+\par
+\pard\plain \s40\li0\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid 00001 {\cf21 #ifndef HOTEL_H}\par
+00002 {\cf21 #define HOTEL_H}\par
+00003 \par
+00004 {\cf21 #include <stdio.h>}\par
+00005 {\cf21 #include <stdlib.h>}\par
+00006 {\cf21 #include <string.h>}\par
+00007 {\cf21 #include <time.h>}\par
+00008 {\cf21 #include <ctype.h>}\par
+00009 \par
+00010 {\cf21 #define MAX_GUESTS 100}\par
+00011 {\cf21 #define MAX_ROOMS 50}\par
+00012 {\cf21 #define MAX_BOOKINGS 200}\par
+00013 {\cf21 #define ADMIN_USERNAME "admin"}\par
+00014 {\cf21 #define ADMIN_PASSWORD "admin123"}\par
+00015 {\cf21 #define TAX_RATE 0.15}\par
+00016 \par
+00017 {\cf17 typedef} {\cf17 struct }\{\par
+00018     {\cf18 char} guest_id[10];\par
+00019     {\cf18 char} name[50];\par
+00020     {\cf18 char} email[100];\par
+00021     {\cf18 char} phone[15];\par
+00022     {\cf18 char} password[20];\par
+00023 \} Guest;\par
+00024 \par
+00025 {\cf17 typedef} {\cf17 struct }\{\par
+00026     {\cf18 int} room_id;\par
+00027     {\cf18 char} type[20];\par
+00028     {\cf18 float} price;\par
+00029     {\cf18 int} is_available;\par
+00030     {\cf18 char} booked_by[10];\par
+00031     {\cf18 char} check_in[11];\par
+00032     {\cf18 char} check_out[11];\par
+00033 \} Room;\par
+00034 \par
+00035 {\cf17 typedef} {\cf17 struct }\{\par
+00036     {\cf18 char} booking_id[10];\par
+00037     {\cf18 char} guest_id[10];\par
+00038     {\cf18 int} room_id;\par
+00039     {\cf18 char} check_in[11];\par
+00040     {\cf18 char} check_out[11];\par
+00041     {\cf18 int} nights;\par
+00042     {\cf18 float} room_charge;\par
+00043     {\cf18 float} tax;\par
+00044     {\cf18 float} total_amount;\par
+00045     {\cf18 int} is_cancelled;\par
+00046     {\cf18 char} status[20];\par
+00047 \} Booking;\par
+00048 \par
+00049 {\cf18 void} loadGuests();\par
+00050 {\cf18 void} saveGuests();\par
+00051 {\cf18 void} loadRooms();\par
+00052 {\cf18 void} saveRooms();\par
+00053 {\cf18 void} loadBookings();\par
+00054 {\cf18 void} saveBookings();\par
+00055 {\cf18 void} guestRegistration();\par
+00056 {\cf18 int} guestLogin({\cf18 char} *guest_id);\par
+00057 {\cf18 int} adminLogin();\par
+00058 {\cf18 void} logout();\par
+00059 {\cf18 void} guestMenu({\cf18 char} *guest_id);\par
+00060 {\cf18 void} searchAvailableRooms();\par
+00061 {\cf18 void} makeReservation({\cf18 char} *guest_id);\par
+00062 {\cf18 void} viewMyBookings({\cf18 char} *guest_id);\par
+00063 {\cf18 void} cancelBooking({\cf18 char} *guest_id);\par
+00064 {\cf18 void} checkOut({\cf18 char} *guest_id);\par
+00065 {\cf18 void} adminMenu();\par
+00066 {\cf18 void} addRoom();\par
+00067 {\cf18 void} updateRoom();\par
+00068 {\cf18 void} deleteRoom();\par
+00069 {\cf18 void} viewAllRooms();\par
+00070 {\cf18 void} viewAllBookings();\par
+00071 {\cf18 void} viewGuestRecords();\par
+00072 {\cf18 void} applyDynamicPricing();\par
+00073 {\cf18 void} generateReport();\par
+00074 {\cf18 void} clearScreen();\par
+00075 {\cf18 void} printHeader({\cf18 char} *title);\par
+00076 {\cf18 int} validateDate({\cf18 char} *date);\par
+00077 {\cf18 int} compareDates({\cf18 char} *date1, {\cf18 char} *date2);\par
+00078 {\cf18 int} countNights({\cf18 char} *check_in, {\cf18 char} *check_out);\par
+00079 {\cf18 float} calculateTotal({\cf18 float} price, {\cf18 int} nights);\par
+00080 {\cf18 void} generateInvoice(Booking booking);\par
+00081 {\cf18 char}* generateID({\cf18 char} type);\par
+00082 \par
+00083 {\cf17 extern} Guest guests[MAX_GUESTS];\par
+00084 {\cf17 extern} Room rooms[MAX_ROOMS];\par
+00085 {\cf17 extern} Booking bookings[MAX_BOOKINGS];\par
+00086 {\cf17 extern} {\cf18 int} guest_count;\par
+00087 {\cf17 extern} {\cf18 int} room_count;\par
+00088 {\cf17 extern} {\cf18 int} booking_count;\par
+00089 \par
+00090 {\cf21 #endif}\par
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+main.c File Reference\par \pard\plain 
+{\tc\tcl2 \v main.c}
+{\xe \v main.c}
+{\bkmkstart AAAAAAAADL}
+{\bkmkend AAAAAAAADL}
+{
+\pard\plain \s18\widctlpar\fs22\cgrid {\f2 #include "hotel.h"}\par
+}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Include dependency graph for main.c:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "main_8c__incl.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Functions\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b main} ()\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Variables\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b Guest} {\b guests} [{\b MAX_GUESTS}]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b Room} {\b rooms} [{\b MAX_ROOMS}]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+{\b Booking} {\b bookings} [{\b MAX_BOOKINGS}]\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b guest_count} = 0\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b room_count} = 0\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b booking_count} = 0\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAADM}
+{\bkmkend AAAAAAAADM}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Function Documentation\par
+\pard\plain 
+{\xe \v main\:main.c}
+{\xe \v main.c\:main}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int main ()}}
+\par
+{\bkmkstart AAAAAAAADN}
+{\bkmkend AAAAAAAADN}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 10} of file {\b main.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "main_8c_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAADO}
+{\bkmkend AAAAAAAADO}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Variable Documentation\par
+\pard\plain 
+{\xe \v booking_count\:main.c}
+{\xe \v main.c\:booking_count}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int booking_count = 0}}
+\par
+{\bkmkstart AAAAAAAADP}
+{\bkmkend AAAAAAAADP}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 8} of file {\b main.c}.}\par
+}
+{\xe \v bookings\:main.c}
+{\xe \v main.c\:bookings}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+{\b Booking} bookings[{\b MAX_BOOKINGS}]}}
+\par
+{\bkmkstart AAAAAAAADQ}
+{\bkmkend AAAAAAAADQ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 5} of file {\b main.c}.}\par
+}
+{\xe \v guest_count\:main.c}
+{\xe \v main.c\:guest_count}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int guest_count = 0}}
+\par
+{\bkmkstart AAAAAAAADR}
+{\bkmkend AAAAAAAADR}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 6} of file {\b main.c}.}\par
+}
+{\xe \v guests\:main.c}
+{\xe \v main.c\:guests}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+{\b Guest} guests[{\b MAX_GUESTS}]}}
+\par
+{\bkmkstart AAAAAAAADS}
+{\bkmkend AAAAAAAADS}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b main.c}.}\par
+}
+{\xe \v room_count\:main.c}
+{\xe \v main.c\:room_count}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int room_count = 0}}
+\par
+{\bkmkstart AAAAAAAADT}
+{\bkmkend AAAAAAAADT}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 7} of file {\b main.c}.}\par
+}
+{\xe \v rooms\:main.c}
+{\xe \v main.c\:rooms}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+{\b Room} rooms[{\b MAX_ROOMS}]}}
+\par
+{\bkmkstart AAAAAAAADU}
+{\bkmkend AAAAAAAADU}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 4} of file {\b main.c}.}\par
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+main.c\par \pard\plain 
+{\bkmkstart AAAAAAAAAF}
+{\bkmkend AAAAAAAAAF}
+Go to the documentation of this file.\par
+{
+\par
+\pard\plain \s40\li0\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid 00001 {\cf21 #include "hotel.h"}\par
+00002 \par
+00003 Guest guests[MAX_GUESTS];\par
+00004 Room rooms[MAX_ROOMS];\par
+00005 Booking bookings[MAX_BOOKINGS];\par
+00006 {\cf18 int} guest_count = 0;\par
+00007 {\cf18 int} room_count = 0;\par
+00008 {\cf18 int} booking_count = 0;\par
+00009 \par
+00010 {\cf18 int} main() \{\par
+00011     {\cf18 int} choice;\par
+00012     {\cf18 char} guest_id[10];\par
+00013     {\cf18 int} logged_in = 0;\par
+00014     {\cf18 int} is_admin = 0;\par
+00015     \par
+00016     {\cf20 // Load data}\par
+00017     loadGuests();\par
+00018     loadRooms();\par
+00019     loadBookings();\par
+00020     \par
+00021     srand(time(NULL));\par
+00022     \par
+00023     clearScreen();\par
+00024     printHeader({\cf22 "HOTEL RESERVATION MANAGEMENT SYSTEM"});\par
+00025     \par
+00026     {\cf19 while}(1) \{\par
+00027         {\cf19 if}(!logged_in) \{\par
+00028             printf({\cf22 "\\n=== MAIN MENU ===\\n"});\par
+00029             printf({\cf22 "1. Register as Guest\\n"});\par
+00030             printf({\cf22 "2. Login\\n"});\par
+00031             printf({\cf22 "3. View Available Rooms\\n"});\par
+00032             printf({\cf22 "4. Exit System\\n"});\par
+00033             printf({\cf22 "Enter your choice: "});\par
+00034             \par
+00035             {\cf19 if}(scanf({\cf22 "%d"}, &choice) != 1) \{\par
+00036                 printf({\cf22 "Invalid input!\\n"});\par
+00037                 {\cf19 while}(getchar() != {\cf23 '\\n'}); {\cf20 // Clear buffer}\par
+00038                 {\cf19 continue};\par
+00039             \}\par
+00040             {\cf19 while}(getchar() != {\cf23 '\\n'}); {\cf20 // Clear buffer}\par
+00041             \par
+00042             {\cf19 switch}(choice) \{\par
+00043                 {\cf19 case} 1:\par
+00044                     guestRegistration();\par
+00045                     {\cf19 break};\par
+00046                 {\cf19 case} 2:\par
+00047                     printf({\cf22 "\\n1. Login as Guest\\n"});\par
+00048                     printf({\cf22 "2. Login as Administrator\\n"});\par
+00049                     printf({\cf22 "Enter choice: "});\par
+00050                     \par
+00051                     {\cf19 if}(scanf({\cf22 "%d"}, &choice) != 1) \{\par
+00052                         printf({\cf22 "Invalid input!\\n"});\par
+00053                         {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00054                         {\cf19 break};\par
+00055                     \}\par
+00056                     {\cf19 while}(getchar() != {\cf23 '\\n'});\par
+00057                     \par
+00058                     {\cf19 if}(choice == 1) \{\par
+00059                         {\cf19 if}(guestLogin(guest_id)) \{\par
+00060                             logged_in = 1;\par
+00061                             is_admin = 0;\par
+00062                             printf({\cf22 "\\n=== Login successful! ===\\n"});\par
+00063                         \} {\cf19 else} \{\par
+00064                             printf({\cf22 "\\nLogin failed! Invalid credentials.\\n"});\par
+00065                         \}\par
+00066                     \} {\cf19 else} {\cf19 if}(choice == 2) \{\par
+00067                         {\cf19 if}(adminLogin()) \{\par
+00068                             logged_in = 1;\par
+00069                             is_admin = 1;\par
+00070                             printf({\cf22 "\\n=== Admin login successful! ===\\n"});\par
+00071                         \} {\cf19 else} \{\par
+00072                             printf({\cf22 "\\nAdmin login failed!\\n"});\par
+00073                         \}\par
+00074                     \}\par
+00075                     {\cf19 break};\par
+00076                 {\cf19 case} 3:\par
+00077                     searchAvailableRooms();\par
+00078                     {\cf19 break};\par
+00079                 {\cf19 case} 4:\par
+00080                     printf({\cf22 "\\nSaving data...\\n"});\par
+00081                     saveGuests();\par
+00082                     saveRooms();\par
+00083                     saveBookings();\par
+00084                     printf({\cf22 "Thank you for using our system!\\n"});\par
+00085                     exit(0);\par
+00086                 {\cf19 default}:\par
+00087                     printf({\cf22 "\\nInvalid choice! Please try again.\\n"});\par
+00088             \}\par
+00089         \} {\cf19 else} \{\par
+00090             {\cf19 if}(is_admin) \{\par
+00091                 adminMenu();\par
+00092                 logged_in = 0;\par
+00093             \} {\cf19 else} \{\par
+00094                 guestMenu(guest_id);\par
+00095                 logged_in = 0;\par
+00096             \}\par
+00097         \}\par
+00098     \}\par
+00099     \par
+00100     {\cf19 return} 0;\par
+00101 \}\par
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+README.md File Reference\par \pard\plain 
+{\tc\tcl2 \v README.md}
+{\xe \v README.md}
+{\bkmkstart AAAAAAAADV}
+{\bkmkend AAAAAAAADV}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+utils.c File Reference\par \pard\plain 
+{\tc\tcl2 \v utils.c}
+{\xe \v utils.c}
+{\bkmkstart AAAAAAAADW}
+{\bkmkend AAAAAAAADW}
+{
+\pard\plain \s18\widctlpar\fs22\cgrid {\f2 #include "hotel.h"}\par
+}
+{
+\pard\plain \s17\sa60\sb30\widctlpar\qj \fs22\cgrid Include dependency graph for utils.c:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "utils_8c__incl.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+\par
+}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Functions\par
+\pard\plain 
+
+{
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b clearScreen} ()\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b printHeader} (char *title)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b validateDate} (char *date)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+int {\b countNights} (char *check_in, char *check_out)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b generateInvoice} ({\b Booking} booking)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+char * {\b generateID} (char type)\par
+\pard\plain \s120\fi-360\li360\widctlpar\jclisttab\tx360{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec }\ls1\adjustright \fs20\cgrid 
+void {\b clearInputBuffer} ()\par
+}
+{\pard\widctlpar\brdrb\brdrs\brdrw5\brsp20 \adjustright \par}
+{\bkmkstart AAAAAAAADX}
+{\bkmkend AAAAAAAADX}
+\pard\plain \s3\sb240\sa60\keepn\widctlpar\adjustright \b\f1\cgrid 
+Function Documentation\par
+\pard\plain 
+{\xe \v clearInputBuffer\:utils.c}
+{\xe \v utils.c\:clearInputBuffer}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void clearInputBuffer ()}}
+\par
+{\bkmkstart AAAAAAAADY}
+{\bkmkend AAAAAAAADY}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 47} of file {\b utils.c}.}\par
+}
+{\xe \v clearScreen\:utils.c}
+{\xe \v utils.c\:clearScreen}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void clearScreen ()}}
+\par
+{\bkmkstart AAAAAAAADZ}
+{\bkmkend AAAAAAAADZ}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 3} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "utils_8c_a9d7e8af417b6d543da691e9c0e2f6f9f_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v countNights\:utils.c}
+{\xe \v utils.c\:countNights}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int countNights (char * check_in, char * check_out)}}
+\par
+{\bkmkstart AAAAAAAAEA}
+{\bkmkend AAAAAAAAEA}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 27} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "utils_8c_a86b6517af2c5d04b9c857e9e5541ac45_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v generateID\:utils.c}
+{\xe \v utils.c\:generateID}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+char * generateID (char type)}}
+\par
+{\bkmkstart AAAAAAAAEB}
+{\bkmkend AAAAAAAAEB}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 41} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "utils_8c_a0776fd3d0c61528de483a3b291b3e522_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v generateInvoice\:utils.c}
+{\xe \v utils.c\:generateInvoice}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void generateInvoice ({\b Booking} booking)}}
+\par
+{\bkmkstart AAAAAAAAEC}
+{\bkmkend AAAAAAAAEC}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 31} of file {\b utils.c}.}\par
+Here is the call graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "utils_8c_afa0a6a3a4c4b614ebc56da0006e9e9ce_cgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v printHeader\:utils.c}
+{\xe \v utils.c\:printHeader}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+void printHeader (char * title)}}
+\par
+{\bkmkstart AAAAAAAAED}
+{\bkmkend AAAAAAAAED}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 11} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "utils_8c_a548181cf61adb053d53cb228c30b6bee_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+{\xe \v validateDate\:utils.c}
+{\xe \v utils.c\:validateDate}
+\pard\plain \s4\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs20\cgrid {
+{\b 
+int validateDate (char * date)}}
+\par
+{\bkmkstart AAAAAAAAEE}
+{\bkmkend AAAAAAAAEE}
+{
+\pard\plain \s61\li360\sa60\sb30\qj\widctlpar\qj\adjustright \fs20\cgrid 
+\par
+{
+Definition at line {\b 17} of file {\b utils.c}.}\par
+Here is the caller graph for this function:{
+\pard\plain 
+\par\pard \qc {\field\flddirty {\*\fldinst INCLUDEPICTURE "utils_8c_a4c3da1ea0cc2788590b40b1f6efdb231_icgraph.png" \\d \\*MERGEFORMAT}{\fldrslt IMAGE}}\par
+}
+}
+\par \pard\plain 
+
+\pard\plain \sect\sbkpage
+\s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+\pard\plain \s2\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs28\kerning28\cgrid 
+utils.c\par \pard\plain 
+{\bkmkstart AAAAAAAAAG}
+{\bkmkend AAAAAAAAAG}
+Go to the documentation of this file.\par
+{
+\par
+\pard\plain \s40\li0\widctlpar\adjustright \shading1000\cbpat8 \f2\fs16\cgrid 00001 {\cf21 #include "hotel.h"}\par
+00002 \par
+00003 {\cf18 void} clearScreen() \{\par
+00004 {\cf21     #ifdef _WIN32}\par
+00005         system({\cf22 "cls"});\par
+00006 {\cf21     #else}\par
+00007         system({\cf22 "clear"});\par
+00008 {\cf21     #endif}\par
+00009 \}\par
+00010 \par
+00011 {\cf18 void} printHeader({\cf18 char} *title) \{\par
+00012     printf({\cf22 "\\n========================================\\n"});\par
+00013     printf({\cf22 "    %s\\n"}, title);\par
+00014     printf({\cf22 "========================================\\n"});\par
+00015 \}\par
+00016 \par
+00017 {\cf18 int} validateDate({\cf18 char} *date) \{\par
+00018     {\cf19 if}(strlen(date) != 10) {\cf19 return} 0;\par
+00019     {\cf19 if}(date[2] != {\cf23 '-'} || date[5] != {\cf23 '-'}) {\cf19 return} 0;\par
+00020     {\cf19 for}({\cf18 int} i = 0; i < 10; i++) \{\par
+00021         {\cf19 if}(i == 2 || i == 5) {\cf19 continue};\par
+00022         {\cf19 if}(!isdigit(date[i])) {\cf19 return} 0;\par
+00023     \}\par
+00024     {\cf19 return} 1;\par
+00025 \}\par
+00026 \par
+00027 {\cf18 int} countNights({\cf18 char} *check_in, {\cf18 char} *check_out) \{\par
+00028     {\cf19 return} 1 + rand() % 7;\par
+00029 \}\par
+00030 \par
+00031 {\cf18 void} generateInvoice(Booking booking) \{\par
+00032     clearScreen(); printHeader({\cf22 "INVOICE"});\par
+00033     printf({\cf22 "Booking ID: %s\\n"}, booking.booking_id);\par
+00034     printf({\cf22 "Guest ID: %s\\n"}, booking.guest_id);\par
+00035     printf({\cf22 "Room ID: %d\\n"}, booking.room_id);\par
+00036     printf({\cf22 "Nights: %d\\n"}, booking.nights);\par
+00037     printf({\cf22 "Total: $%.2f\\n"}, booking.total_amount);\par
+00038     printf({\cf22 "\\nThank you for your stay!\\n"});\par
+00039 \}\par
+00040 \par
+00041 {\cf18 char}* generateID({\cf18 char} type) \{\par
+00042     {\cf17 static} {\cf18 char} {\cf18 id}[10];\par
+00043     sprintf({\cf18 id}, {\cf22 "%c%03d"}, type, 100 + rand() % 900);\par
+00044     {\cf19 return} id;\par
+00045 \}\par
+00046 \par
+00047 {\cf18 void} clearInputBuffer() \{\par
+00048     {\cf18 int} c;\par
+00049     {\cf19 while} ((c = getchar()) != {\cf23 '\\n'} && c != EOF);\par
+00050 \}\par
+}
+
+\pard\plain \sect\sbkpage
+\s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid 
+\s1\sb240\sa60\keepn\widctlpar\adjustright \b\f1\fs36\kerning36\cgrid Index\par 
+\pard\plain 
+{\tc \v Index}
+{\field\fldedit {\*\fldinst INDEX \\c2 \\*MERGEFORMAT}{\fldrslt INDEX}}
+}

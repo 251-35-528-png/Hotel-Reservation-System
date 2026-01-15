@@ -1,0 +1,101 @@
+\doxysection{auth.\+c}
+\hypertarget{auth_8c_source}{}\label{auth_8c_source}\mbox{\hyperlink{auth_8c}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{hotel_8h}{hotel.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00003}\mbox{\hyperlink{auth_8c_a5aaa056be61043fa9c6963e4324830f0}{00003}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{auth_8c_a5aaa056be61043fa9c6963e4324830f0}{guestRegistration}}()\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00004}00004\ \ \ \ \ \mbox{\hyperlink{struct_guest}{Guest}}\ new\_guest;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00005}00005\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00006}00006\ \ \ \ \ \mbox{\hyperlink{hotel_8h_a548181cf61adb053d53cb228c30b6bee}{printHeader}}(\textcolor{stringliteral}{"{}GUEST\ REGISTRATION"{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00007}00007\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00008}00008\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ your\ full\ name:\ "{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00009}00009\ \ \ \ \ fgets(new\_guest.\mbox{\hyperlink{struct_guest_ae5cb967283dbbdf75cb2032c1fa08fee}{name}},\ 50,\ stdin);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00010}00010\ \ \ \ \ new\_guest.\mbox{\hyperlink{struct_guest_ae5cb967283dbbdf75cb2032c1fa08fee}{name}}[strcspn(new\_guest.\mbox{\hyperlink{struct_guest_ae5cb967283dbbdf75cb2032c1fa08fee}{name}},\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00011}00011\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00012}00012\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ email\ address:\ "{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00013}00013\ \ \ \ \ fgets(new\_guest.\mbox{\hyperlink{struct_guest_a91b1fea49565a85d217b2298fcef6142}{email}},\ 100,\ stdin);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00014}00014\ \ \ \ \ new\_guest.\mbox{\hyperlink{struct_guest_a91b1fea49565a85d217b2298fcef6142}{email}}[strcspn(new\_guest.\mbox{\hyperlink{struct_guest_a91b1fea49565a85d217b2298fcef6142}{email}},\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00015}00015\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00016}00016\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ phone\ number:\ "{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00017}00017\ \ \ \ \ fgets(new\_guest.\mbox{\hyperlink{struct_guest_ae5f90c40e7a22a68f1ce4ff1c1e0c0eb}{phone}},\ 15,\ stdin);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00018}00018\ \ \ \ \ new\_guest.\mbox{\hyperlink{struct_guest_ae5f90c40e7a22a68f1ce4ff1c1e0c0eb}{phone}}[strcspn(new\_guest.\mbox{\hyperlink{struct_guest_ae5f90c40e7a22a68f1ce4ff1c1e0c0eb}{phone}},\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00019}00019\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00020}00020\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Choose\ a\ password:\ "{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00021}00021\ \ \ \ \ fgets(new\_guest.\mbox{\hyperlink{struct_guest_a57d1f77188562046369c6e8fa24466a3}{password}},\ 20,\ stdin);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00022}00022\ \ \ \ \ new\_guest.\mbox{\hyperlink{struct_guest_a57d1f77188562046369c6e8fa24466a3}{password}}[strcspn(new\_guest.\mbox{\hyperlink{struct_guest_a57d1f77188562046369c6e8fa24466a3}{password}},\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00023}00023\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00024}00024\ \ \ \ \ \textcolor{comment}{//\ Generate\ guest\ ID}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00025}00025\ \ \ \ \ strcpy(new\_guest.\mbox{\hyperlink{struct_guest_a4eb6a84c2ed377338f1b4a9bfd262f5f}{guest\_id}},\ \mbox{\hyperlink{hotel_8h_a0776fd3d0c61528de483a3b291b3e522}{generateID}}(\textcolor{charliteral}{'G'}));}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00026}00026\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00027}00027\ \ \ \ \ \textcolor{comment}{//\ Add\ to\ array}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00028}00028\ \ \ \ \ \textcolor{keywordflow}{if}(\mbox{\hyperlink{hotel_8h_a02a6b6f4ceced7d83cb1a9e8bc5c8da7}{guest\_count}}\ <\ \mbox{\hyperlink{hotel_8h_a412f32d8a9c1c74a762a26b8c56ca282}{MAX\_GUESTS}})\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00029}00029\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{hotel_8h_a091cf57727f888eb32927c39df437392}{guests}}[\mbox{\hyperlink{hotel_8h_a02a6b6f4ceced7d83cb1a9e8bc5c8da7}{guest\_count}}]\ =\ new\_guest;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00030}00030\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{hotel_8h_a02a6b6f4ceced7d83cb1a9e8bc5c8da7}{guest\_count}}++;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00031}00031\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{file__ops_8c_a59401b9d936e06587841a78d0c13ef90}{saveGuests}}();}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00032}00032\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00033}00033\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)n===\ Registration\ successful!\ ===\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00034}00034\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}Your\ Guest\ ID:\ \%s\(\backslash\)n"{}},\ new\_guest.\mbox{\hyperlink{struct_guest_a4eb6a84c2ed377338f1b4a9bfd262f5f}{guest\_id}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00035}00035\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}Please\ remember\ your\ ID\ and\ password.\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00036}00036\ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00037}00037\ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)nMaximum\ guest\ limit\ reached!\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00038}00038\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00039}00039\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00040}00040\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Press\ Enter\ to\ continue..."{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00041}00041\ \ \ \ \ getchar();}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00042}00042\ \}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00043}00043\ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00044}\mbox{\hyperlink{auth_8c_aae8e843e879046a09b824cb66a120e95}{00044}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{auth_8c_aae8e843e879046a09b824cb66a120e95}{guestLogin}}(\textcolor{keywordtype}{char}\ *guest\_id)\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00045}00045\ \ \ \ \ \textcolor{keywordtype}{char}\ input\_id[20],\ input\_pass[50];}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00046}00046\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00047}00047\ \ \ \ \ \mbox{\hyperlink{hotel_8h_a548181cf61adb053d53cb228c30b6bee}{printHeader}}(\textcolor{stringliteral}{"{}GUEST\ LOGIN"{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00048}00048\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00049}00049\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ Guest\ ID:\ "{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00050}00050\ \ \ \ \ fgets(input\_id,\ 20,\ stdin);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00051}00051\ \ \ \ \ input\_id[strcspn(input\_id,\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00052}00052\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00053}00053\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ Password:\ "{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00054}00054\ \ \ \ \ fgets(input\_pass,\ 50,\ stdin);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00055}00055\ \ \ \ \ input\_pass[strcspn(input\_pass,\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00056}00056\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00057}00057\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ \mbox{\hyperlink{hotel_8h_a02a6b6f4ceced7d83cb1a9e8bc5c8da7}{guest\_count}};\ i++)\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00058}00058\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(strcmp(\mbox{\hyperlink{hotel_8h_a091cf57727f888eb32927c39df437392}{guests}}[i].guest\_id,\ input\_id)\ ==\ 0\ \&\&\ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00059}00059\ \ \ \ \ \ \ \ \ \ \ \ strcmp(\mbox{\hyperlink{hotel_8h_a091cf57727f888eb32927c39df437392}{guests}}[i].password,\ input\_pass)\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00060}00060\ \ \ \ \ \ \ \ \ \ \ \ \ strcpy(guest\_id,\ input\_id);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00061}00061\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00062}00062\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00063}00063\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00064}00064\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00065}00065\ \ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00066}00066\ \}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00068}\mbox{\hyperlink{auth_8c_af68fbe85a35957c18f4d3ad0c867b434}{00068}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{auth_8c_af68fbe85a35957c18f4d3ad0c867b434}{adminLogin}}()\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00069}00069\ \ \ \ \ \textcolor{keywordtype}{char}\ username[50],\ password[50];}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00070}00070\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00071}00071\ \ \ \ \ \mbox{\hyperlink{hotel_8h_a548181cf61adb053d53cb228c30b6bee}{printHeader}}(\textcolor{stringliteral}{"{}ADMIN\ LOGIN"{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00072}00072\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00073}00073\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ Admin\ Username:\ "{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00074}00074\ \ \ \ \ fgets(username,\ 50,\ stdin);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00075}00075\ \ \ \ \ username[strcspn(username,\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00076}00076\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00077}00077\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Enter\ Admin\ Password:\ "{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00078}00078\ \ \ \ \ fgets(password,\ 50,\ stdin);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00079}00079\ \ \ \ \ password[strcspn(password,\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}})]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00080}00080\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00081}00081\ \ \ \ \ \textcolor{comment}{//\ Debug\ output}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00082}00082\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)nDEBUG:\ You\ entered\ -\/>\ Username:\ '\%s',\ Password:\ '\%s'\(\backslash\)n"{}},\ username,\ password);}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00083}00083\ \ \ \ \ printf(\textcolor{stringliteral}{"{}DEBUG:\ Expected\ -\/>\ Username:\ 'admin',\ Password:\ 'admin123'\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00084}00084\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00085}00085\ \ \ \ \ \textcolor{keywordflow}{if}(strcmp(username,\ \textcolor{stringliteral}{"{}admin"{}})\ ==\ 0\ \&\&\ strcmp(password,\ \textcolor{stringliteral}{"{}admin123"{}})\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00086}00086\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00087}00087\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00088}00088\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00089}00089\ \ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00090}00090\ \}}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00091}00091\ }
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00092}\mbox{\hyperlink{auth_8c_a1af55df87e37292a150f183f1307ac43}{00092}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{auth_8c_a1af55df87e37292a150f183f1307ac43}{logout}}()\ \{}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00093}00093\ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)nLogging\ out...\(\backslash\)n"{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00094}00094\ \ \ \ \ printf(\textcolor{stringliteral}{"{}Press\ Enter\ to\ continue..."{}});}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00095}00095\ \ \ \ \ getchar();}
+\DoxyCodeLine{\Hypertarget{auth_8c_source_l00096}00096\ \}}
+
+\end{DoxyCode}
